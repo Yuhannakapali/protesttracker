@@ -183,7 +183,7 @@
     },
     {
       "start": "2026-11-01",
-      "count": 526
+      "count": 534
     }
   ],
   "sources": [
@@ -219,21 +219,21 @@
     },
     {
       "name": "The Indian Express",
-      "count": 184,
+      "count": 185,
       "first": "2026-07-24",
-      "last": "2026-11-26"
+      "last": "2026-11-28"
     },
     {
       "name": "India Today",
-      "count": 172,
+      "count": 173,
       "first": "2026-07-15",
-      "last": "2026-11-23"
+      "last": "2026-11-28"
     },
     {
       "name": "Telegraph India",
-      "count": 146,
+      "count": 147,
       "first": "2026-07-18",
-      "last": "2026-11-27"
+      "last": "2026-11-28"
     },
     {
       "name": "Rediff",
@@ -255,15 +255,15 @@
     },
     {
       "name": "ANI News",
-      "count": 99,
+      "count": 100,
       "first": "2026-07-22",
-      "last": "2026-11-25"
+      "last": "2026-11-26"
     },
     {
       "name": "Deccan Herald",
-      "count": 98,
+      "count": 99,
       "first": "2026-06-05",
-      "last": "2026-11-26"
+      "last": "2026-11-28"
     },
     {
       "name": "News18",
@@ -326,16 +326,16 @@
       "last": "2026-11-22"
     },
     {
+      "name": "TheWire.in",
+      "count": 41,
+      "first": "2026-06-30",
+      "last": "2026-11-28"
+    },
+    {
       "name": "Livemint",
       "count": 40,
       "first": "2026-08-16",
       "last": "2026-11-02"
-    },
-    {
-      "name": "TheWire.in",
-      "count": 40,
-      "first": "2026-06-30",
-      "last": "2026-11-26"
     },
     {
       "name": "Mid-Day",
@@ -387,9 +387,9 @@
     },
     {
       "name": "EdexLive",
-      "count": 28,
+      "count": 27,
       "first": "2024-06-18",
-      "last": "2026-11-26"
+      "last": "2026-11-07"
     },
     {
       "name": "Bhaskar English",
@@ -572,6 +572,12 @@
       "last": "2026-10-02"
     },
     {
+      "name": "Asianet Newsable",
+      "count": 11,
+      "first": "2026-08-16",
+      "last": "2026-11-28"
+    },
+    {
       "name": "Bloomberg.com",
       "count": 11,
       "first": "2026-08-10",
@@ -624,12 +630,6 @@
       "count": 11,
       "first": "2026-07-22",
       "last": "2026-11-26"
-    },
-    {
-      "name": "Asianet Newsable",
-      "count": 10,
-      "first": "2026-08-16",
-      "last": "2026-11-22"
     },
     {
       "name": "Business Today",
@@ -974,6 +974,12 @@
       "last": "2026-11-25"
     },
     {
+      "name": "LawStreet Journal",
+      "count": 4,
+      "first": "2026-10-09",
+      "last": "2026-11-28"
+    },
+    {
       "name": "Le Monde.fr",
       "count": 4,
       "first": "2026-09-28",
@@ -1142,12 +1148,6 @@
       "last": "2026-10-21"
     },
     {
-      "name": "LawStreet Journal",
-      "count": 3,
-      "first": "2026-10-09",
-      "last": "2026-10-17"
-    },
-    {
       "name": "Lokmat Times",
       "count": 3,
       "first": "2026-10-17",
@@ -1218,6 +1218,12 @@
       "count": 3,
       "first": "2026-10-21",
       "last": "2026-11-05"
+    },
+    {
+      "name": "The Observer Post",
+      "count": 3,
+      "first": "2026-10-13",
+      "last": "2026-11-28"
     },
     {
       "name": "The Times",
@@ -1560,12 +1566,6 @@
       "count": 2,
       "first": "2026-10-16",
       "last": "2026-10-17"
-    },
-    {
-      "name": "The Observer Post",
-      "count": 2,
-      "first": "2026-10-13",
-      "last": "2026-10-31"
     },
     {
       "name": "The Pamphlet",
