@@ -183,7 +183,7 @@
     },
     {
       "start": "2026-11-01",
-      "count": 537
+      "count": 541
     }
   ],
   "sources": [
@@ -213,15 +213,15 @@
     },
     {
       "name": "The New Indian Express",
-      "count": 215,
+      "count": 216,
       "first": "2026-07-22",
-      "last": "2026-11-28"
+      "last": "2026-11-29"
     },
     {
       "name": "The Indian Express",
       "count": 185,
       "first": "2026-07-24",
-      "last": "2026-11-28"
+      "last": "2026-11-29"
     },
     {
       "name": "India Today",
@@ -231,13 +231,13 @@
     },
     {
       "name": "Telegraph India",
-      "count": 148,
+      "count": 149,
       "first": "2026-07-18",
-      "last": "2026-11-28"
+      "last": "2026-11-29"
     },
     {
       "name": "Rediff",
-      "count": 116,
+      "count": 117,
       "first": "2026-06-07",
       "last": "2026-11-27"
     },
@@ -320,16 +320,16 @@
       "last": "2026-11-27"
     },
     {
+      "name": "TheWire.in",
+      "count": 42,
+      "first": "2026-06-30",
+      "last": "2026-11-28"
+    },
+    {
       "name": "The Tribune",
       "count": 41,
       "first": "2026-08-15",
       "last": "2026-11-22"
-    },
-    {
-      "name": "TheWire.in",
-      "count": 41,
-      "first": "2026-06-30",
-      "last": "2026-11-28"
     },
     {
       "name": "Livemint",
@@ -2685,5 +2685,5 @@
     }
   ],
   "firstDate": "2023-02-06",
-  "lastDate": "2026-11-28"
+  "lastDate": "2026-11-29"
 }
