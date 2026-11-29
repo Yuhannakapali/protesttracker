@@ -451,7 +451,7 @@
     },
     {
       "start": "2022-09-01",
-      "count": 1
+      "count": 2
     },
     {
       "start": "2022-10-01",
@@ -651,15 +651,15 @@
     },
     {
       "start": "2026-11-01",
-      "count": 69
+      "count": 70
     }
   ],
   "sources": [
     {
       "name": "El Ciudadano",
-      "count": 95,
+      "count": 96,
       "first": "2016-08-10",
-      "last": "2026-11-28"
+      "last": "2026-11-29"
     },
     {
       "name": "The Clinic",
@@ -728,6 +728,12 @@
       "last": "2023-07-16"
     },
     {
+      "name": "La Tercera",
+      "count": 7,
+      "first": "2017-07-25",
+      "last": "2025-01-15"
+    },
+    {
       "name": "BioBioChile",
       "count": 6,
       "first": "2014-10-10",
@@ -738,12 +744,6 @@
       "count": 6,
       "first": "2016-07-24",
       "last": "2024-08-17"
-    },
-    {
-      "name": "La Tercera",
-      "count": 6,
-      "first": "2017-07-25",
-      "last": "2025-01-15"
     },
     {
       "name": "Americas Quarterly",
@@ -1905,5 +1905,5 @@
     }
   ],
   "firstDate": "2013-05-01",
-  "lastDate": "2026-11-28"
+  "lastDate": "2026-11-29"
 }
