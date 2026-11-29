@@ -167,7 +167,7 @@
     },
     {
       "start": "2026-07-01",
-      "count": 212
+      "count": 213
     },
     {
       "start": "2026-08-01",
@@ -183,15 +183,15 @@
     },
     {
       "start": "2026-11-01",
-      "count": 541
+      "count": 553
     }
   ],
   "sources": [
     {
       "name": "The Hindu",
-      "count": 403,
+      "count": 404,
       "first": "2026-06-06",
-      "last": "2026-11-27"
+      "last": "2026-11-29"
     },
     {
       "name": "The Times of India",
@@ -201,9 +201,9 @@
     },
     {
       "name": "NDTV",
-      "count": 254,
+      "count": 255,
       "first": "2026-05-12",
-      "last": "2026-11-27"
+      "last": "2026-11-29"
     },
     {
       "name": "Hindustan Times",
@@ -219,7 +219,7 @@
     },
     {
       "name": "The Indian Express",
-      "count": 185,
+      "count": 186,
       "first": "2026-07-24",
       "last": "2026-11-29"
     },
@@ -231,7 +231,7 @@
     },
     {
       "name": "Telegraph India",
-      "count": 149,
+      "count": 150,
       "first": "2026-07-18",
       "last": "2026-11-29"
     },
@@ -243,15 +243,15 @@
     },
     {
       "name": "ThePrint",
-      "count": 116,
+      "count": 117,
       "first": "2026-06-19",
-      "last": "2026-11-26"
+      "last": "2026-11-28"
     },
     {
       "name": "The Economic Times",
-      "count": 109,
+      "count": 110,
       "first": "2026-06-06",
-      "last": "2026-11-25"
+      "last": "2026-11-29"
     },
     {
       "name": "ANI News",
@@ -261,9 +261,9 @@
     },
     {
       "name": "Deccan Herald",
-      "count": 99,
+      "count": 100,
       "first": "2026-06-05",
-      "last": "2026-11-28"
+      "last": "2026-11-29"
     },
     {
       "name": "News18",
@@ -323,7 +323,7 @@
       "name": "TheWire.in",
       "count": 42,
       "first": "2026-06-30",
-      "last": "2026-11-28"
+      "last": "2026-11-29"
     },
     {
       "name": "The Tribune",
@@ -926,6 +926,12 @@
       "last": "2026-10-14"
     },
     {
+      "name": "Careers360",
+      "count": 4,
+      "first": "2026-08-23",
+      "last": "2026-11-29"
+    },
+    {
       "name": "Eastern Mirror",
       "count": 4,
       "first": "2026-08-16",
@@ -948,6 +954,12 @@
       "count": 4,
       "first": "2026-10-10",
       "last": "2026-10-12"
+    },
+    {
+      "name": "Gujarat Samachar",
+      "count": 4,
+      "first": "2026-10-02",
+      "last": "2026-11-29"
     },
     {
       "name": "Gulf News",
@@ -1022,6 +1034,12 @@
       "last": "2026-11-19"
     },
     {
+      "name": "Onmanorama",
+      "count": 4,
+      "first": "2026-11-07",
+      "last": "2026-11-29"
+    },
+    {
       "name": "prameyanews.com",
       "count": 4,
       "first": "2026-08-16",
@@ -1070,12 +1088,6 @@
       "last": "2026-10-17"
     },
     {
-      "name": "Careers360",
-      "count": 3,
-      "first": "2026-08-23",
-      "last": "2026-11-24"
-    },
-    {
       "name": "CNN",
       "count": 3,
       "first": "2026-05-22",
@@ -1106,15 +1118,15 @@
       "last": "2026-10-12"
     },
     {
+      "name": "FlipItMoney",
+      "count": 3,
+      "first": "2026-11-26",
+      "last": "2026-11-29"
+    },
+    {
       "name": "Foej Media",
       "count": 3,
       "first": "2026-08-21",
-      "last": "2026-11-05"
-    },
-    {
-      "name": "Gujarat Samachar",
-      "count": 3,
-      "first": "2026-10-02",
       "last": "2026-11-05"
     },
     {
@@ -1188,12 +1200,6 @@
       "count": 3,
       "first": "2026-08-17",
       "last": "2026-11-12"
-    },
-    {
-      "name": "Onmanorama",
-      "count": 3,
-      "first": "2026-11-07",
-      "last": "2026-11-22"
     },
     {
       "name": "Prothom Alo English",
@@ -1376,12 +1382,6 @@
       "last": "2026-10-08"
     },
     {
-      "name": "FlipItMoney",
-      "count": 2,
-      "first": "2026-11-26",
-      "last": "2026-11-27"
-    },
-    {
       "name": "Genocide Watch",
       "count": 2,
       "first": "2026-06-30",
@@ -1518,6 +1518,12 @@
       "count": 2,
       "first": "2026-10-15",
       "last": "2026-10-19"
+    },
+    {
+      "name": "The Avenue Mail",
+      "count": 2,
+      "first": "2026-11-05",
+      "last": "2026-11-29"
     },
     {
       "name": "The Chenab Times",
@@ -2306,6 +2312,12 @@
       "last": "2026-10-09"
     },
     {
+      "name": "Sakshi Post",
+      "count": 1,
+      "first": "2026-07-21",
+      "last": "2026-07-21"
+    },
+    {
       "name": "Sandesh News",
       "count": 1,
       "first": "2026-09-01",
@@ -2334,12 +2346,6 @@
       "count": 1,
       "first": "2026-11-14",
       "last": "2026-11-14"
-    },
-    {
-      "name": "The Avenue Mail",
-      "count": 1,
-      "first": "2026-11-05",
-      "last": "2026-11-05"
     },
     {
       "name": "The Borgen Project",
