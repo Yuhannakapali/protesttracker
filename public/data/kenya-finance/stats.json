@@ -39,7 +39,7 @@
     },
     {
       "start": "2024-07-01",
-      "count": 44
+      "count": 45
     },
     {
       "start": "2024-08-01",
@@ -204,16 +204,16 @@
       "last": "2026-11-23"
     },
     {
+      "name": "The Standard",
+      "count": 13,
+      "first": "2026-06-22",
+      "last": "2026-11-28"
+    },
+    {
       "name": "DW.com",
       "count": 12,
       "first": "2024-06-21",
       "last": "2026-06-25"
-    },
-    {
-      "name": "The Standard",
-      "count": 12,
-      "first": "2026-06-24",
-      "last": "2026-11-28"
     },
     {
       "name": "Facebook",
@@ -282,12 +282,6 @@
       "last": "2026-06-25"
     },
     {
-      "name": "standardmedia.co.ke",
-      "count": 6,
-      "first": "2026-04-03",
-      "last": "2026-09-14"
-    },
-    {
       "name": "Capital FM",
       "count": 5,
       "first": "2026-04-21",
@@ -298,6 +292,12 @@
       "count": 5,
       "first": "2024-06-26",
       "last": "2026-06-25"
+    },
+    {
+      "name": "standardmedia.co.ke",
+      "count": 5,
+      "first": "2026-04-03",
+      "last": "2026-09-14"
     },
     {
       "name": "Africanews",
@@ -718,6 +718,12 @@
       "count": 1,
       "first": "2025-04-01",
       "last": "2025-04-01"
+    },
+    {
+      "name": "Jacaranda FM",
+      "count": 1,
+      "first": "2024-07-11",
+      "last": "2024-07-11"
     },
     {
       "name": "Jacobin",
