@@ -431,7 +431,7 @@
     },
     {
       "start": "2018-09-01",
-      "count": 7
+      "count": 8
     },
     {
       "start": "2018-10-01",
@@ -655,7 +655,7 @@
     },
     {
       "start": "2023-05-01",
-      "count": 2
+      "count": 3
     },
     {
       "start": "2023-06-01",
@@ -663,7 +663,7 @@
     },
     {
       "start": "2023-07-01",
-      "count": 11
+      "count": 12
     },
     {
       "start": "2023-08-01",
@@ -865,7 +865,7 @@
     },
     {
       "name": "BBC",
-      "count": 42,
+      "count": 43,
       "first": "2018-09-26",
       "last": "2025-12-17"
     },
@@ -972,6 +972,12 @@
       "last": "2026-11-09"
     },
     {
+      "name": "TVC News",
+      "count": 10,
+      "first": "2018-09-27",
+      "last": "2026-10-09"
+    },
+    {
       "name": "Nigeria Labour Congress (NLC)",
       "count": 9,
       "first": "2020-09-22",
@@ -982,12 +988,6 @@
       "count": 9,
       "first": "2024-10-09",
       "last": "2026-11-09"
-    },
-    {
-      "name": "TVC News",
-      "count": 9,
-      "first": "2022-01-31",
-      "last": "2026-10-09"
     },
     {
       "name": "Sahara Reporters",
@@ -1606,6 +1606,12 @@
       "count": 1,
       "first": "2026-10-21",
       "last": "2026-10-21"
+    },
+    {
+      "name": "SolaceBase",
+      "count": 1,
+      "first": "2023-07-31",
+      "last": "2023-07-31"
     },
     {
       "name": "Starconnect Media",
