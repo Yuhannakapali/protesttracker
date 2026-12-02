@@ -31,7 +31,7 @@
     },
     {
       "start": "2024-05-01",
-      "count": 0
+      "count": 1
     },
     {
       "start": "2024-06-01",
@@ -87,7 +87,7 @@
     },
     {
       "start": "2025-07-01",
-      "count": 29
+      "count": 30
     },
     {
       "start": "2025-08-01",
@@ -199,15 +199,9 @@
     },
     {
       "name": "The Star, Kenya",
-      "count": 14,
+      "count": 15,
       "first": "2026-05-25",
       "last": "2026-11-23"
-    },
-    {
-      "name": "The Standard",
-      "count": 13,
-      "first": "2026-06-22",
-      "last": "2026-11-28"
     },
     {
       "name": "DW.com",
@@ -216,10 +210,28 @@
       "last": "2026-06-25"
     },
     {
+      "name": "The Standard",
+      "count": 12,
+      "first": "2026-06-22",
+      "last": "2026-11-28"
+    },
+    {
       "name": "Facebook",
       "count": 11,
       "first": "2026-04-04",
       "last": "2026-10-21"
+    },
+    {
+      "name": "World Socialist Web Site",
+      "count": 11,
+      "first": "2025-06-25",
+      "last": "2026-07-07"
+    },
+    {
+      "name": "The Kenya Times",
+      "count": 10,
+      "first": "2024-05-23",
+      "last": "2026-08-27"
     },
     {
       "name": "the-star.co.ke",
@@ -228,22 +240,10 @@
       "last": "2026-08-25"
     },
     {
-      "name": "World Socialist Web Site",
-      "count": 10,
-      "first": "2025-06-25",
-      "last": "2026-07-07"
-    },
-    {
       "name": "The EastAfrican",
       "count": 9,
       "first": "2024-06-18",
       "last": "2026-06-21"
-    },
-    {
-      "name": "The Kenya Times",
-      "count": 9,
-      "first": "2024-06-24",
-      "last": "2026-08-27"
     },
     {
       "name": "Kenyans.co.ke",

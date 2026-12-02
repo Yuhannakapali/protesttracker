@@ -667,7 +667,7 @@
     },
     {
       "start": "2023-08-01",
-      "count": 27
+      "count": 28
     },
     {
       "start": "2023-09-01",
@@ -824,6 +824,10 @@
     {
       "start": "2026-11-01",
       "count": 85
+    },
+    {
+      "start": "2026-12-01",
+      "count": 3
     }
   ],
   "sources": [
@@ -847,9 +851,9 @@
     },
     {
       "name": "The Guardian Nigeria News",
-      "count": 62,
+      "count": 63,
       "first": "2015-10-02",
-      "last": "2026-11-09"
+      "last": "2026-12-01"
     },
     {
       "name": "Premium Times Nigeria",
@@ -877,9 +881,9 @@
     },
     {
       "name": "Premium Times",
-      "count": 31,
+      "count": 32,
       "first": "2026-09-11",
-      "last": "2026-11-20"
+      "last": "2026-12-02"
     },
     {
       "name": "Ripples Nigeria",
@@ -961,7 +965,7 @@
     },
     {
       "name": "Legit News",
-      "count": 12,
+      "count": 10,
       "first": "2022-01-02",
       "last": "2025-09-16"
     },
@@ -1032,6 +1036,12 @@
       "last": "2026-11-13"
     },
     {
+      "name": "Legit.ng",
+      "count": 5,
+      "first": "2024-08-11",
+      "last": "2024-09-05"
+    },
+    {
       "name": "vanguardngr.com",
       "count": 5,
       "first": "2020-07-16",
@@ -1098,12 +1108,6 @@
       "last": "2026-10-26"
     },
     {
-      "name": "Legit.ng",
-      "count": 3,
-      "first": "2024-08-11",
-      "last": "2024-09-04"
-    },
-    {
       "name": "New Telegraph",
       "count": 3,
       "first": "2024-09-05",
@@ -1158,6 +1162,12 @@
       "last": "2026-10-20"
     },
     {
+      "name": "Facebook",
+      "count": 2,
+      "first": "2023-08-02",
+      "last": "2023-08-02"
+    },
+    {
       "name": "FIJ NG",
       "count": 2,
       "first": "2024-09-04",
@@ -1168,6 +1178,12 @@
       "count": 2,
       "first": "2012-01-10",
       "last": "2012-01-16"
+    },
+    {
+      "name": "Gistlover",
+      "count": 2,
+      "first": "2026-09-17",
+      "last": "2026-12-01"
     },
     {
       "name": "Instagram",
@@ -1422,12 +1438,6 @@
       "last": "2024-07-24"
     },
     {
-      "name": "Facebook",
-      "count": 1,
-      "first": "2023-08-02",
-      "last": "2023-08-02"
-    },
-    {
       "name": "fij.ng",
       "count": 1,
       "first": "2024-11-11",
@@ -1444,12 +1454,6 @@
       "count": 1,
       "first": "2024-05-11",
       "last": "2024-05-11"
-    },
-    {
-      "name": "Gistlover",
-      "count": 1,
-      "first": "2026-09-17",
-      "last": "2026-09-17"
     },
     {
       "name": "Gistmania",
@@ -1717,5 +1721,5 @@
     }
   ],
   "firstDate": "2009-10-30",
-  "lastDate": "2026-11-30"
+  "lastDate": "2026-12-02"
 }
