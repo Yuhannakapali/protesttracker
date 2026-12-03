@@ -39,7 +39,7 @@
     },
     {
       "start": "2024-07-01",
-      "count": 45
+      "count": 48
     },
     {
       "start": "2024-08-01",
@@ -131,7 +131,7 @@
     },
     {
       "start": "2026-06-01",
-      "count": 158
+      "count": 163
     },
     {
       "start": "2026-07-01",
@@ -152,14 +152,18 @@
     {
       "start": "2026-11-01",
       "count": 24
+    },
+    {
+      "start": "2026-12-01",
+      "count": 1
     }
   ],
   "sources": [
     {
       "name": "Daily Nation",
-      "count": 51,
+      "count": 57,
       "first": "2024-06-19",
-      "last": "2026-11-18"
+      "last": "2026-12-02"
     },
     {
       "name": "People Daily",
@@ -199,9 +203,15 @@
     },
     {
       "name": "The Star, Kenya",
-      "count": 15,
+      "count": 14,
       "first": "2026-05-25",
       "last": "2026-11-23"
+    },
+    {
+      "name": "The Kenya Times",
+      "count": 13,
+      "first": "2024-05-23",
+      "last": "2026-08-27"
     },
     {
       "name": "DW.com",
@@ -226,12 +236,6 @@
       "count": 11,
       "first": "2025-06-25",
       "last": "2026-07-07"
-    },
-    {
-      "name": "The Kenya Times",
-      "count": 10,
-      "first": "2024-05-23",
-      "last": "2026-08-27"
     },
     {
       "name": "the-star.co.ke",
@@ -282,6 +286,12 @@
       "last": "2026-06-25"
     },
     {
+      "name": "standardmedia.co.ke",
+      "count": 6,
+      "first": "2026-04-03",
+      "last": "2026-09-14"
+    },
+    {
       "name": "Capital FM",
       "count": 5,
       "first": "2026-04-21",
@@ -292,12 +302,6 @@
       "count": 5,
       "first": "2024-06-26",
       "last": "2026-06-25"
-    },
-    {
-      "name": "standardmedia.co.ke",
-      "count": 5,
-      "first": "2026-04-03",
-      "last": "2026-09-14"
     },
     {
       "name": "Africanews",
@@ -949,5 +953,5 @@
     }
   ],
   "firstDate": "2023-10-20",
-  "lastDate": "2026-11-29"
+  "lastDate": "2026-12-02"
 }

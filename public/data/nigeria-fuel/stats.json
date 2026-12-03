@@ -827,7 +827,7 @@
     },
     {
       "start": "2026-12-01",
-      "count": 3
+      "count": 4
     }
   ],
   "sources": [
@@ -965,21 +965,21 @@
     },
     {
       "name": "Legit News",
-      "count": 10,
+      "count": 11,
       "first": "2022-01-02",
       "last": "2025-09-16"
+    },
+    {
+      "name": "TVC News",
+      "count": 11,
+      "first": "2018-09-27",
+      "last": "2026-12-02"
     },
     {
       "name": "The Nation Newspaper",
       "count": 10,
       "first": "2022-01-10",
       "last": "2026-11-09"
-    },
-    {
-      "name": "TVC News",
-      "count": 10,
-      "first": "2018-09-27",
-      "last": "2026-10-09"
     },
     {
       "name": "Nigeria Labour Congress (NLC)",
@@ -1036,12 +1036,6 @@
       "last": "2026-11-13"
     },
     {
-      "name": "Legit.ng",
-      "count": 5,
-      "first": "2024-08-11",
-      "last": "2024-09-05"
-    },
-    {
       "name": "vanguardngr.com",
       "count": 5,
       "first": "2020-07-16",
@@ -1058,6 +1052,12 @@
       "count": 4,
       "first": "2026-02-03",
       "last": "2026-10-20"
+    },
+    {
+      "name": "Legit.ng",
+      "count": 4,
+      "first": "2024-08-11",
+      "last": "2024-09-05"
     },
     {
       "name": "News Agency of Nigeria",
