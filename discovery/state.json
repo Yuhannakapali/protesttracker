@@ -10269,7 +10269,21 @@
         "stalled",
         "tries",
         "home",
-        "philippines"
+        "philippines",
+        "accountability",
+        "architects",
+        "priest",
+        "seeks",
+        "decoded",
+        "machine",
+        "playbook",
+        "propaganda",
+        "revives",
+        "theyre",
+        "belong",
+        "defense",
+        "courts",
+        "killings"
       ],
       "domains": [
         "manilatimes.net",
@@ -10309,11 +10323,13 @@
         "2026-11-27",
         "2026-11-30",
         "2026-11-28",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-12-01",
+        "2026-12-03"
       ],
-      "articleCount": 178,
+      "articleCount": 190,
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-03",
       "samples": [
         {
           "title": "Ittikar Is Live and Open to New Members | The Manila Times",
@@ -10904,83 +10920,6 @@
         }
       ]
     },
-    "united-kingdom:arsenal-england-explains": {
-      "id": "united-kingdom:arsenal-england-explains",
-      "country": "United Kingdom",
-      "terms": [
-        "arsenal",
-        "england",
-        "explains",
-        "handed",
-        "snub",
-        "thomas",
-        "tuchel",
-        "shock",
-        "star",
-        "calvert",
-        "dominic",
-        "harry",
-        "kane",
-        "lewin",
-        "speaks",
-        "cup",
-        "boo",
-        "responds",
-        "ben",
-        "again",
-        "white",
-        "finest",
-        "seizes",
-        "happy",
-        "moment",
-        "style",
-        "fans",
-        "day"
-      ],
-      "domains": [
-        "aol.co.uk"
-      ],
-      "daysSeen": [
-        "2026-11-06",
-        "2026-11-11",
-        "2026-11-13"
-      ],
-      "articleCount": 16,
-      "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-13",
-      "samples": [
-        {
-          "title": "Thomas Tuchel explains why Arsenal star handed shock England snub",
-          "url": "https://www.aol.co.uk/articles/thomas-tuchel-explains-why-arsenal-120909000.html",
-          "domain": "aol.co.uk",
-          "date": "2026-11-06"
-        },
-        {
-          "title": "Thomas Tuchel explains why Arsenal star handed shock England snub",
-          "url": "https://www.aol.co.uk/articles/thomas-tuchel-explains-why-arsenal-120909000.html",
-          "domain": "aol.co.uk",
-          "date": "2026-11-06"
-        },
-        {
-          "title": "Thomas Tuchel explains why Arsenal star handed shock England snub",
-          "url": "https://www.aol.co.uk/articles/thomas-tuchel-explains-why-arsenal-120909000.html",
-          "domain": "aol.co.uk",
-          "date": "2026-11-06"
-        },
-        {
-          "title": "Dominic Calvert - Lewin speaks out on England World Cup snub and new Harry Kane plan",
-          "url": "https://www.aol.co.uk/articles/dominic-calvert-lewin-speaks-england-060000000.html",
-          "domain": "aol.co.uk",
-          "date": "2026-11-11"
-        },
-        {
-          "title": "Thomas Tuchel explains why Arsenal star handed shock England snub",
-          "url": "https://www.aol.co.uk/articles/thomas-tuchel-explains-why-arsenal-120909000.html",
-          "domain": "aol.co.uk",
-          "date": "2026-11-06"
-        }
-      ]
-    },
     "united-kingdom:a14-bury-collision": {
       "id": "united-kingdom:a14-bury-collision",
       "country": "United Kingdom",
@@ -11087,201 +11026,6 @@
           "url": "http://www.africaleader.com/news/279452544/u-s-stocks-end-mixed-tuesday-dow-gains-426-points-nasdaq-drops-356",
           "domain": "africaleader.com",
           "date": "2026-11-25"
-        }
-      ]
-    },
-    "nigeria:journalism-losing-price": {
-      "id": "nigeria:journalism-losing-price",
-      "country": "Nigeria",
-      "terms": [
-        "journalism",
-        "trusted",
-        "losing",
-        "price",
-        "tinubu"
-      ],
-      "domains": [
-        "punchng.com"
-      ],
-      "daysSeen": [
-        "2026-11-13"
-      ],
-      "articleCount": 3,
-      "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
-      "samples": [
-        {
-          "title": "Tinubu , 2027 and the price of losing trusted journalism",
-          "url": "https://punchng.com/tinubu-2027-and-the-price-of-losing-trusted-journalism/",
-          "domain": "punchng.com",
-          "date": "2026-11-13"
-        },
-        {
-          "title": "Tinubu , 2027 and the price of losing trusted journalism",
-          "url": "https://punchng.com/tinubu-2027-and-the-price-of-losing-trusted-journalism/",
-          "domain": "punchng.com",
-          "date": "2026-11-13"
-        },
-        {
-          "title": "Tinubu , 2027 and the price of losing trusted journalism",
-          "url": "https://punchng.com/tinubu-2027-and-the-price-of-losing-trusted-journalism/",
-          "domain": "punchng.com",
-          "date": "2026-11-13"
-        }
-      ]
-    },
-    "nigeria:admits-blessing-breast": {
-      "id": "nigeria:admits-blessing-breast",
-      "country": "Nigeria",
-      "terms": [
-        "blessing",
-        "breast",
-        "faked",
-        "n13m",
-        "admits",
-        "raise",
-        "cancer",
-        "ceo"
-      ],
-      "domains": [
-        "allafrica.com"
-      ],
-      "daysSeen": [
-        "2026-11-13"
-      ],
-      "articleCount": 2,
-      "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
-      "samples": [
-        {
-          "title": "Nigeria : I Faked Breast Cancer to Raise N13m - Blessing CEO Admits",
-          "url": "https://allafrica.com/stories/202611130519.html",
-          "domain": "allafrica.com",
-          "date": "2026-11-13"
-        },
-        {
-          "title": "Nigeria : I Faked Breast Cancer to Raise N13m - Blessing CEO Admits",
-          "url": "https://allafrica.com/stories/202611130519.html",
-          "domain": "allafrica.com",
-          "date": "2026-11-13"
-        }
-      ]
-    },
-    "united-kingdom:according-art-berger": {
-      "id": "united-kingdom:according-art-berger",
-      "country": "United Kingdom",
-      "terms": [
-        "according",
-        "art",
-        "berger",
-        "critic",
-        "essay",
-        "painting",
-        "buy",
-        "john"
-      ],
-      "domains": [
-        "houseandgarden.co.uk"
-      ],
-      "daysSeen": [
-        "2026-11-13"
-      ],
-      "articleCount": 3,
-      "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
-      "samples": [
-        {
-          "title": "How to buy a painting , according to John Berger : the art critic 1954 essay",
-          "url": "https://www.houseandgarden.co.uk/article/john-berger-1954-how-to-buy-a-picture",
-          "domain": "houseandgarden.co.uk",
-          "date": "2026-11-13"
-        },
-        {
-          "title": "How to buy a painting , according to John Berger : the art critic 1954 essay",
-          "url": "https://www.houseandgarden.co.uk/article/john-berger-1954-how-to-buy-a-picture",
-          "domain": "houseandgarden.co.uk",
-          "date": "2026-11-13"
-        },
-        {
-          "title": "How to buy a painting , according to John Berger : the art critic 1954 essay",
-          "url": "https://www.houseandgarden.co.uk/article/john-berger-1954-how-to-buy-a-picture",
-          "domain": "houseandgarden.co.uk",
-          "date": "2026-11-13"
-        }
-      ]
-    },
-    "united-kingdom:disability-england-learning": {
-      "id": "united-kingdom:disability-england-learning",
-      "country": "United Kingdom",
-      "terms": [
-        "disability",
-        "nurse",
-        "workforce",
-        "learning",
-        "england",
-        "plan"
-      ],
-      "domains": [
-        "nursingtimes.net"
-      ],
-      "daysSeen": [
-        "2026-11-13"
-      ],
-      "articleCount": 3,
-      "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
-      "samples": [
-        {
-          "title": "Call for learning disability nurse workforce plan in England",
-          "url": "https://www.nursingtimes.net/learning-disabilities/call-for-learning-disability-nurse-workforce-plan-in-england-13-11-2026/",
-          "domain": "nursingtimes.net",
-          "date": "2026-11-13"
-        },
-        {
-          "title": "Call for learning disability nurse workforce plan in England",
-          "url": "https://www.nursingtimes.net/learning-disabilities/call-for-learning-disability-nurse-workforce-plan-in-england-13-11-2026/",
-          "domain": "nursingtimes.net",
-          "date": "2026-11-13"
-        },
-        {
-          "title": "Call for learning disability nurse workforce plan in England",
-          "url": "https://www.nursingtimes.net/learning-disabilities/call-for-learning-disability-nurse-workforce-plan-in-england-13-11-2026/",
-          "domain": "nursingtimes.net",
-          "date": "2026-11-13"
-        }
-      ]
-    },
-    "south-africa:bafana-mbokazi-presidential": {
-      "id": "south-africa:bafana-mbokazi-presidential",
-      "country": "South Africa",
-      "terms": [
-        "bafana",
-        "mbokazi",
-        "presidential",
-        "receives",
-        "return"
-      ],
-      "domains": [
-        "kickoff.com"
-      ],
-      "daysSeen": [
-        "2026-11-13"
-      ],
-      "articleCount": 2,
-      "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
-      "samples": [
-        {
-          "title": "Mbokazi Bafana return receives presidential su …",
-          "url": "https://www.kickoff.com/psl/sa-national-teams/danny-jordaan-speaks-on-mbokazi-return",
-          "domain": "kickoff.com",
-          "date": "2026-11-13"
-        },
-        {
-          "title": "Mbokazi Bafana return receives presidential su …",
-          "url": "https://www.kickoff.com/psl/sa-national-teams/danny-jordaan-speaks-on-mbokazi-return",
-          "domain": "kickoff.com",
-          "date": "2026-11-13"
         }
       ]
     },
@@ -11434,43 +11178,6 @@
         }
       ]
     },
-    "united-kingdom:barry-boycott-criticised": {
-      "id": "united-kingdom:barry-boycott-criticised",
-      "country": "United Kingdom",
-      "terms": [
-        "barry",
-        "boycott",
-        "criticised",
-        "district",
-        "minister",
-        "reform",
-        "senedd",
-        "welsh"
-      ],
-      "domains": [
-        "barryanddistrictnews.co.uk"
-      ],
-      "daysSeen": [
-        "2026-11-13"
-      ],
-      "articleCount": 2,
-      "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
-      "samples": [
-        {
-          "title": "Reform united kingdom Senedd boycott criticised by Welsh minister | Barry And District News",
-          "url": "https://www.barryanddistrictnews.co.uk/news/26723052.reform-uk-senedd-boycott-criticised-welsh-minister/",
-          "domain": "barryanddistrictnews.co.uk",
-          "date": "2026-11-13"
-        },
-        {
-          "title": "Reform united kingdom Senedd boycott criticised by Welsh minister | Barry And District News",
-          "url": "https://www.barryanddistrictnews.co.uk/news/26723052.reform-uk-senedd-boycott-criticised-welsh-minister/",
-          "domain": "barryanddistrictnews.co.uk",
-          "date": "2026-11-13"
-        }
-      ]
-    },
     "united-kingdom:administration-enters-gotelee": {
       "id": "united-kingdom:administration-enters-gotelee",
       "country": "United Kingdom",
@@ -11503,35 +11210,6 @@
           "url": "https://www.ipswichstar.co.uk/news/26712512.mezzle-limited-owner-gotelee-enters-administration/",
           "domain": "ipswichstar.co.uk",
           "date": "2026-11-16"
-        }
-      ]
-    },
-    "united-kingdom:china-hospice-intrepid": {
-      "id": "united-kingdom:china-hospice-intrepid",
-      "country": "United Kingdom",
-      "terms": [
-        "china",
-        "hospice",
-        "intrepid",
-        "raise",
-        "trekkers",
-        "worcestershire"
-      ],
-      "domains": [
-        "droitwichstandard.co.uk"
-      ],
-      "daysSeen": [
-        "2026-11-13"
-      ],
-      "articleCount": 1,
-      "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
-      "samples": [
-        {
-          "title": "Intrepid China trekkers raise more than £71 , 000 for Worcestershire hospice",
-          "url": "https://droitwichstandard.co.uk/news/intrepid-china-trekkers-raise-more-than-71000-for-worcestershire-hospice-65960/",
-          "domain": "droitwichstandard.co.uk",
-          "date": "2026-11-13"
         }
       ]
     },
@@ -11568,34 +11246,6 @@
           "url": "https://www.in-cumbria.com/news/26718287.kendal-engineers-launch-whg-consulting-leaving-firm/",
           "domain": "in-cumbria.com",
           "date": "2026-11-16"
-        }
-      ]
-    },
-    "united-kingdom:evolution-nokia-ntt": {
-      "id": "united-kingdom:evolution-nokia-ntt",
-      "country": "United Kingdom",
-      "terms": [
-        "evolution",
-        "nokia",
-        "ntt",
-        "spacex",
-        "what"
-      ],
-      "domains": [
-        "telecomtv.com"
-      ],
-      "daysSeen": [
-        "2026-11-13"
-      ],
-      "articleCount": 1,
-      "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
-      "samples": [
-        {
-          "title": "What up with … Nokia , NTT , SpaceX , 5G Evolution",
-          "url": "https://www.telecomtv.com/content/5g/what-s-up-with-nokia-ntt-spacex-56689/",
-          "domain": "telecomtv.com",
-          "date": "2026-11-13"
         }
       ]
     },
@@ -16180,10 +15830,16 @@
       "daysSeen": [
         "2026-11-28"
       ],
-      "articleCount": 1,
+      "articleCount": 2,
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-11-28",
       "samples": [
+        {
+          "title": "Buklod : Songs of an unfinished struggle",
+          "url": "https://www.rappler.com/people/artists/buklod-songs-unfinished-struggle/",
+          "domain": "rappler.com",
+          "date": "2026-11-28"
+        },
         {
           "title": "Buklod : Songs of an unfinished struggle",
           "url": "https://www.rappler.com/people/artists/buklod-songs-unfinished-struggle/",
@@ -16209,7 +15865,7 @@
         "2026-11-28",
         "2026-11-29"
       ],
-      "articleCount": 2,
+      "articleCount": 3,
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-11-29",
       "samples": [
@@ -16224,6 +15880,12 @@
           "url": "https://tribune.net.ph/topic/bonifacio-day",
           "domain": "tribune.net.ph",
           "date": "2026-11-29"
+        },
+        {
+          "title": "Roads closed on Bonifacio Day",
+          "url": "https://www.philstar.com/nation/2026/11/29/2573395/roads-closed-bonifacio-day",
+          "domain": "philstar.com",
+          "date": "2026-11-28"
         }
       ]
     },
@@ -16362,10 +16024,16 @@
       "daysSeen": [
         "2026-11-30"
       ],
-      "articleCount": 1,
+      "articleCount": 2,
       "firstSeen": "2026-11-30",
       "lastSeen": "2026-11-30",
       "samples": [
+        {
+          "title": "UN relief chief  outraged  by killing of two MSF workers in Gaza clinic strike",
+          "url": "https://www.manilatimes.net/2026/11/30/world/un-news/un-relief-chief-outraged-by-killing-of-two-msf-workers-in-gaza-clinic-strike/2479706",
+          "domain": "manilatimes.net",
+          "date": "2026-11-30"
+        },
         {
           "title": "UN relief chief  outraged  by killing of two MSF workers in Gaza clinic strike",
           "url": "https://www.manilatimes.net/2026/11/30/world/un-news/un-relief-chief-outraged-by-killing-of-two-msf-workers-in-gaza-clinic-strike/2479706",
@@ -16422,10 +16090,16 @@
       "daysSeen": [
         "2026-11-27"
       ],
-      "articleCount": 1,
+      "articleCount": 2,
       "firstSeen": "2026-11-27",
       "lastSeen": "2026-11-27",
       "samples": [
+        {
+          "title": "Taiwan holds local elections as government warns of Beijing interference",
+          "url": "https://www.manilatimes.net/2026/11/28/world/taiwan-holds-local-elections-as-government-warns-of-beijing-interference/2479316",
+          "domain": "manilatimes.net",
+          "date": "2026-11-27"
+        },
         {
           "title": "Taiwan holds local elections as government warns of Beijing interference",
           "url": "https://www.manilatimes.net/2026/11/28/world/taiwan-holds-local-elections-as-government-warns-of-beijing-interference/2479316",
@@ -16475,7 +16149,9 @@
         "houthi",
         "pakistan",
         "troops",
-        "arabia"
+        "arabia",
+        "attacks",
+        "saudi"
       ],
       "domains": [
         "manilatimes.net"
@@ -16483,10 +16159,16 @@
       "daysSeen": [
         "2026-11-29"
       ],
-      "articleCount": 1,
+      "articleCount": 2,
       "firstSeen": "2026-11-29",
       "lastSeen": "2026-11-29",
       "samples": [
+        {
+          "title": "Pakistan will send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+          "url": "https://www.manilatimes.net/2026/11/29/world/pakistan-will-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks/2479570",
+          "domain": "manilatimes.net",
+          "date": "2026-11-29"
+        },
         {
           "title": "Pakistan will send troops to Saudi Arabia to bolster defenses following Houthi attacks",
           "url": "https://www.manilatimes.net/2026/11/29/world/pakistan-will-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks/2479570",
@@ -16566,10 +16248,16 @@
       "daysSeen": [
         "2026-11-27"
       ],
-      "articleCount": 1,
+      "articleCount": 2,
       "firstSeen": "2026-11-27",
       "lastSeen": "2026-11-27",
       "samples": [
+        {
+          "title": "Putin unveils new nuclear submarine",
+          "url": "https://www.manilatimes.net/2026/11/28/world/putin-unveils-new-nuclear-submarine/2479319",
+          "domain": "manilatimes.net",
+          "date": "2026-11-27"
+        },
         {
           "title": "Putin unveils new nuclear submarine",
           "url": "https://www.manilatimes.net/2026/11/28/world/putin-unveils-new-nuclear-submarine/2479319",
@@ -16594,7 +16282,7 @@
         "2026-11-29",
         "2026-11-26"
       ],
-      "articleCount": 2,
+      "articleCount": 3,
       "firstSeen": "2026-11-26",
       "lastSeen": "2026-11-29",
       "samples": [
@@ -16609,6 +16297,12 @@
           "url": "https://tribune.net.ph/topic/calapan",
           "domain": "tribune.net.ph",
           "date": "2026-11-26"
+        },
+        {
+          "title": "Akbayan | Daily Tribune",
+          "url": "https://tribune.net.ph/topic/akbayan",
+          "domain": "tribune.net.ph",
+          "date": "2026-11-29"
         }
       ]
     },
@@ -16659,10 +16353,16 @@
       "daysSeen": [
         "2026-11-29"
       ],
-      "articleCount": 1,
+      "articleCount": 2,
       "firstSeen": "2026-11-29",
       "lastSeen": "2026-11-29",
       "samples": [
+        {
+          "title": "Fake gifts , real losses as AI ads proliferate",
+          "url": "https://www.philstar.com/lifestyle/on-the-radar/2026/11/29/2573488/fake-gifts-real-losses-ai-ads-proliferate",
+          "domain": "philstar.com",
+          "date": "2026-11-29"
+        },
         {
           "title": "Fake gifts , real losses as AI ads proliferate",
           "url": "https://www.philstar.com/lifestyle/on-the-radar/2026/11/29/2573488/fake-gifts-real-losses-ai-ads-proliferate",
@@ -16848,10 +16548,16 @@
       "daysSeen": [
         "2026-11-29"
       ],
-      "articleCount": 1,
+      "articleCount": 2,
       "firstSeen": "2026-11-29",
       "lastSeen": "2026-11-29",
       "samples": [
+        {
+          "title": "Death toll from Myanmar weekend airstrikes rises to 50",
+          "url": "https://www.manilatimes.net/2026/11/29/world/death-toll-from-myanmar-weekend-airstrikes-rises-to-50/2479593",
+          "domain": "manilatimes.net",
+          "date": "2026-11-29"
+        },
         {
           "title": "Death toll from Myanmar weekend airstrikes rises to 50",
           "url": "https://www.manilatimes.net/2026/11/29/world/death-toll-from-myanmar-weekend-airstrikes-rises-to-50/2479593",
@@ -16879,10 +16585,16 @@
       "daysSeen": [
         "2026-11-30"
       ],
-      "articleCount": 1,
+      "articleCount": 2,
       "firstSeen": "2026-11-30",
       "lastSeen": "2026-11-30",
       "samples": [
+        {
+          "title": "Spain conservatives win election , expected to rule with far right",
+          "url": "https://bworldonline.com/world/2026/11/30/797524/spains-conservatives-win-election-expected-to-rule-with-far-right/",
+          "domain": "bworldonline.com",
+          "date": "2026-11-30"
+        },
         {
           "title": "Spain conservatives win election , expected to rule with far right",
           "url": "https://bworldonline.com/world/2026/11/30/797524/spains-conservatives-win-election-expected-to-rule-with-far-right/",
@@ -16968,10 +16680,16 @@
       "daysSeen": [
         "2026-11-28"
       ],
-      "articleCount": 1,
+      "articleCount": 2,
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-11-28",
       "samples": [
+        {
+          "title": "Trump shrugs off voter rebuke , sticks to his agenda",
+          "url": "https://www.manilatimes.net/2026/11/28/world/trump-shrugs-off-voter-rebuke-sticks-to-his-agenda/2479463",
+          "domain": "manilatimes.net",
+          "date": "2026-11-28"
+        },
         {
           "title": "Trump shrugs off voter rebuke , sticks to his agenda",
           "url": "https://www.manilatimes.net/2026/11/28/world/trump-shrugs-off-voter-rebuke-sticks-to-his-agenda/2479463",
@@ -17061,10 +16779,16 @@
       "daysSeen": [
         "2026-11-28"
       ],
-      "articleCount": 1,
+      "articleCount": 2,
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-11-28",
       "samples": [
+        {
+          "title": "The Philippines as the poetry heart of the world : A national aspiration , a universal mission",
+          "url": "https://bworldonline.com/spotlight/2026/11/29/797304/the-philippines-as-the-poetry-heart-of-the-world-a-national-aspiration-a-universal-mission/",
+          "domain": "bworldonline.com",
+          "date": "2026-11-28"
+        },
         {
           "title": "The Philippines as the poetry heart of the world : A national aspiration , a universal mission",
           "url": "https://bworldonline.com/spotlight/2026/11/29/797304/the-philippines-as-the-poetry-heart-of-the-world-a-national-aspiration-a-universal-mission/",
@@ -17144,7 +16868,10 @@
         "hails",
         "law",
         "legarda",
-        "voucher"
+        "voucher",
+        "access",
+        "ease",
+        "education"
       ],
       "domains": [
         "manilatimes.net"
@@ -17152,10 +16879,16 @@
       "daysSeen": [
         "2026-11-29"
       ],
-      "articleCount": 1,
+      "articleCount": 2,
       "firstSeen": "2026-11-29",
       "lastSeen": "2026-11-29",
       "samples": [
+        {
+          "title": "Legarda hails new voucher assistance law to ease classroom congestion , expand education access",
+          "url": "https://www.manilatimes.net/2026/11/29/tmt-newswire/legarda-hails-new-voucher-assistance-law-to-ease-classroom-congestion-expand-education-access/2479569",
+          "domain": "manilatimes.net",
+          "date": "2026-11-29"
+        },
         {
           "title": "Legarda hails new voucher assistance law to ease classroom congestion , expand education access",
           "url": "https://www.manilatimes.net/2026/11/29/tmt-newswire/legarda-hails-new-voucher-assistance-law-to-ease-classroom-congestion-expand-education-access/2479569",
@@ -17183,10 +16916,16 @@
       "daysSeen": [
         "2026-11-27"
       ],
-      "articleCount": 1,
+      "articleCount": 2,
       "firstSeen": "2026-11-27",
       "lastSeen": "2026-11-27",
       "samples": [
+        {
+          "title": "UK Princess Catherine fights back tears over children cancer support",
+          "url": "https://www.manilatimes.net/2026/11/28/world/uks-princess-catherine-fights-back-tears-over-childrens-cancer-support/2479320",
+          "domain": "manilatimes.net",
+          "date": "2026-11-27"
+        },
         {
           "title": "UK Princess Catherine fights back tears over children cancer support",
           "url": "https://www.manilatimes.net/2026/11/28/world/uks-princess-catherine-fights-back-tears-over-childrens-cancer-support/2479320",
@@ -17209,10 +16948,16 @@
       "daysSeen": [
         "2026-11-28"
       ],
-      "articleCount": 1,
+      "articleCount": 2,
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-11-28",
       "samples": [
+        {
+          "title": "Andres Bonifacio , the hero",
+          "url": "https://www.philstar.com/opinion/2026/11/29/2573314/andres-bonifacio-hero",
+          "domain": "philstar.com",
+          "date": "2026-11-28"
+        },
         {
           "title": "Andres Bonifacio , the hero",
           "url": "https://www.philstar.com/opinion/2026/11/29/2573314/andres-bonifacio-hero",
@@ -17410,7 +17155,9 @@
         "endless",
         "love",
         "mike",
-        "vocalist"
+        "vocalist",
+        "hits",
+        "summer"
       ],
       "domains": [
         "rappler.com",
@@ -17420,10 +17167,16 @@
         "2026-11-29",
         "2026-11-30"
       ],
-      "articleCount": 1,
+      "articleCount": 2,
       "firstSeen": "2026-11-29",
       "lastSeen": "2026-11-29",
       "samples": [
+        {
+          "title": "Mike Love , Beach Boy vocalist on classic hits of endless summer , dies at 85",
+          "url": "https://www.rappler.com/people/obituary/mike-love-beach-boys-vocalist-dies/",
+          "domain": "rappler.com",
+          "date": "2026-11-29"
+        },
         {
           "title": "Mike Love , Beach Boy vocalist on classic hits of endless summer , dies at 85",
           "url": "https://www.rappler.com/people/obituary/mike-love-beach-boys-vocalist-dies/",
@@ -17482,10 +17235,16 @@
       "daysSeen": [
         "2026-11-29"
       ],
-      "articleCount": 1,
+      "articleCount": 2,
       "firstSeen": "2026-11-29",
       "lastSeen": "2026-11-29",
       "samples": [
+        {
+          "title": "Food for feed : Fish farming and the struggle to police seafood supply chains",
+          "url": "https://www.rappler.com/environment/food-for-feed-fish-farming-struggle-police-seafood-supply-chains/",
+          "domain": "rappler.com",
+          "date": "2026-11-29"
+        },
         {
           "title": "Food for feed : Fish farming and the struggle to police seafood supply chains",
           "url": "https://www.rappler.com/environment/food-for-feed-fish-farming-struggle-police-seafood-supply-chains/",
@@ -17542,10 +17301,16 @@
       "daysSeen": [
         "2026-11-30"
       ],
-      "articleCount": 1,
+      "articleCount": 2,
       "firstSeen": "2026-11-30",
       "lastSeen": "2026-11-30",
       "samples": [
+        {
+          "title": "Bacoor readies 297 container shelters for fire victims",
+          "url": "https://tribune.net.ph/2026/11/30/bacoor-readies-297-container-shelters-for-fire-victims",
+          "domain": "tribune.net.ph",
+          "date": "2026-11-30"
+        },
         {
           "title": "Bacoor readies 297 container shelters for fire victims",
           "url": "https://tribune.net.ph/2026/11/30/bacoor-readies-297-container-shelters-for-fire-victims",
@@ -17565,7 +17330,8 @@
         "concentrate",
         "mechanical",
         "production",
-        "plant"
+        "plant",
+        "first"
       ],
       "domains": [
         "philippinetimes.com"
@@ -17573,10 +17339,16 @@
       "daysSeen": [
         "2026-11-30"
       ],
-      "articleCount": 1,
+      "articleCount": 2,
       "firstSeen": "2026-11-30",
       "lastSeen": "2026-11-30",
       "samples": [
+        {
+          "title": "BENEFICIATION PLANT MECHANICAL COMPLETION ACHIEVED ; FIRST CONCENTRATE PRODUCTION WEEK COMMENCING 7 DECEMBER 2026",
+          "url": "http://www.philippinetimes.com/news/279474010/beneficiation-plant-mechanical-completion-achieved-first-concentrate-production-week-commencing-7-december-2026",
+          "domain": "philippinetimes.com",
+          "date": "2026-11-30"
+        },
         {
           "title": "BENEFICIATION PLANT MECHANICAL COMPLETION ACHIEVED ; FIRST CONCENTRATE PRODUCTION WEEK COMMENCING 7 DECEMBER 2026",
           "url": "http://www.philippinetimes.com/news/279474010/beneficiation-plant-mechanical-completion-achieved-first-concentrate-production-week-commencing-7-december-2026",
@@ -17600,7 +17372,13 @@
         "named",
         "perpetrators",
         "prosecutors",
-        "eight"
+        "eight",
+        "ceasefire",
+        "hamas",
+        "leaders",
+        "targeted",
+        "alleged",
+        "newspaper"
       ],
       "domains": [
         "canadianinquirer.net"
@@ -17609,10 +17387,22 @@
         "2026-11-28",
         "2026-11-29"
       ],
-      "articleCount": 2,
+      "articleCount": 4,
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-11-29",
       "samples": [
+        {
+          "title": "Israel intensifies targeted killings of Hamas leaders as US pushes Gaza ceasefire - Philippine Canadian Inquirer Nationwide Filipino Newspaper",
+          "url": "https://canadianinquirer.net/2026/11/28/israel-intensifies-targeted-killings-of-hamas-leaders-as-us-pushes-gaza-ceasefire/",
+          "domain": "canadianinquirer.net",
+          "date": "2026-11-28"
+        },
+        {
+          "title": "Duterte ICC trial : Who are the eight alleged co - perpetrators named by prosecutors ? - Philippine Canadian Inquirer Nationwide Filipino Newspaper",
+          "url": "https://canadianinquirer.net/2026/11/29/dutertes-icc-trial-who-are-the-eight-alleged-co-perpetrators-named-by-prosecutors/",
+          "domain": "canadianinquirer.net",
+          "date": "2026-11-29"
+        },
         {
           "title": "Israel intensifies targeted killings of Hamas leaders as US pushes Gaza ceasefire - Philippine Canadian Inquirer Nationwide Filipino Newspaper",
           "url": "https://canadianinquirer.net/2026/11/28/israel-intensifies-targeted-killings-of-hamas-leaders-as-us-pushes-gaza-ceasefire/",
@@ -17694,7 +17484,8 @@
         "fuel",
         "norse",
         "budget",
-        "goes"
+        "goes",
+        "ground"
       ],
       "domains": [
         "philippinetimes.com"
@@ -17702,10 +17493,16 @@
       "daysSeen": [
         "2026-11-30"
       ],
-      "articleCount": 1,
+      "articleCount": 2,
       "firstSeen": "2026-11-30",
       "lastSeen": "2026-11-30",
       "samples": [
+        {
+          "title": "Fuel costs ground Norse Atlantic as budget airline goes bankrupt",
+          "url": "http://www.philippinetimes.com/news/279468279/fuel-costs-ground-norse-atlantic-as-budget-airline-goes-bankrupt",
+          "domain": "philippinetimes.com",
+          "date": "2026-11-30"
+        },
         {
           "title": "Fuel costs ground Norse Atlantic as budget airline goes bankrupt",
           "url": "http://www.philippinetimes.com/news/279468279/fuel-costs-ground-norse-atlantic-as-budget-airline-goes-bankrupt",
@@ -17762,10 +17559,16 @@
       "daysSeen": [
         "2026-11-30"
       ],
-      "articleCount": 1,
+      "articleCount": 2,
       "firstSeen": "2026-11-30",
       "lastSeen": "2026-11-30",
       "samples": [
+        {
+          "title": "North Korean leader Kim Jong Un to visit China",
+          "url": "http://www.philippinetimes.com/news/279474127/north-korean-leader-kim-jong-un-to-visit-china-soon-on-invitation-of-president-xi-jinping",
+          "domain": "philippinetimes.com",
+          "date": "2026-11-30"
+        },
         {
           "title": "North Korean leader Kim Jong Un to visit China",
           "url": "http://www.philippinetimes.com/news/279474127/north-korean-leader-kim-jong-un-to-visit-china-soon-on-invitation-of-president-xi-jinping",
@@ -17823,10 +17626,16 @@
       "daysSeen": [
         "2026-11-28"
       ],
-      "articleCount": 1,
+      "articleCount": 2,
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-11-28",
       "samples": [
+        {
+          "title": "Courts dismiss criminal cases against Italian entrepreneur , co - accused",
+          "url": "https://tribune.net.ph/2026/11/28/courts-dismiss-criminal-cases-against-italian-entrepreneur-co-accused",
+          "domain": "tribune.net.ph",
+          "date": "2026-11-28"
+        },
         {
           "title": "Courts dismiss criminal cases against Italian entrepreneur , co - accused",
           "url": "https://tribune.net.ph/2026/11/28/courts-dismiss-criminal-cases-against-italian-entrepreneur-co-accused",
@@ -17854,10 +17663,16 @@
       "daysSeen": [
         "2026-11-28"
       ],
-      "articleCount": 1,
+      "articleCount": 2,
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-11-28",
       "samples": [
+        {
+          "title": "Philippine corn farmers investigate links between chemical farming and soil erosion",
+          "url": "https://www.bulatlat.com/2026/11/28/philippine-corn-farmers-investigate-links-between-chemical-farming-and-soil-erosion/",
+          "domain": "bulatlat.com",
+          "date": "2026-11-28"
+        },
         {
           "title": "Philippine corn farmers investigate links between chemical farming and soil erosion",
           "url": "https://www.bulatlat.com/2026/11/28/philippine-corn-farmers-investigate-links-between-chemical-farming-and-soil-erosion/",
@@ -21052,6 +20867,319 @@
           "url": "http://www.kenyastar.com/news/279478329/daily-world-briefing-dec-2",
           "domain": "kenyastar.com",
           "date": "2026-12-02"
+        }
+      ]
+    },
+    "philippines:anti-corruption-dec": {
+      "id": "philippines:anti-corruption-dec",
+      "country": "Philippines",
+      "terms": [
+        "anti",
+        "corruption",
+        "dec",
+        "groups",
+        "set"
+      ],
+      "domains": [
+        "manilatimes.net"
+      ],
+      "daysSeen": [
+        "2026-12-03"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "samples": [
+        {
+          "title": "Anti - corruption groups set nationwide protest on Dec . 9",
+          "url": "https://www.manilatimes.net/2026/12/03/news/anti-corruption-groups-set-nationwide-protest-on-dec-9/2482594",
+          "domain": "manilatimes.net",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    "philippines:china-october-orbit": {
+      "id": "philippines:china-october-orbit",
+      "country": "Philippines",
+      "terms": [
+        "october",
+        "orbit",
+        "sources",
+        "space",
+        "tested",
+        "weapon",
+        "china",
+        "say"
+      ],
+      "domains": [
+        "bworldonline.com"
+      ],
+      "daysSeen": [
+        "2026-12-02"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "samples": [
+        {
+          "title": "China tested new space weapon in orbit in October , sources say",
+          "url": "https://bworldonline.com/technology/2026/12/02/798074/china-tested-new-space-weapon-in-orbit-in-october-sources-say/",
+          "domain": "bworldonline.com",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    "philippines:dutertea": {
+      "id": "philippines:dutertea",
+      "country": "Philippines",
+      "terms": [
+        "dutertea"
+      ],
+      "domains": [
+        "philstar.com"
+      ],
+      "daysSeen": [
+        "2026-11-29"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "samples": [
+        {
+          "title": "Duterteâ€™s ICC trial begins",
+          "url": "https://www.philstar.com/headlines/2026/11/30/2573646/dutertes-icc-trial-begins",
+          "domain": "philstar.com",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "philippines:murder": {
+      "id": "philippines:murder",
+      "country": "Philippines",
+      "terms": [
+        "murder"
+      ],
+      "domains": [
+        "interaksyon.philstar.com"
+      ],
+      "daysSeen": [
+        "2026-11-30"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "samples": [
+        {
+          "title": "Duterte faces ICC murder trial",
+          "url": "https://interaksyon.philstar.com/politics-issues/2026/11/30/322704/duterte-faces-icc-murder-trial/",
+          "domain": "interaksyon.philstar.com",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    "philippines:civilian-led-opening": {
+      "id": "philippines:civilian-led-opening",
+      "country": "Philippines",
+      "terms": [
+        "civilian",
+        "led",
+        "opening",
+        "slaughter",
+        "prosecutors",
+        "say"
+      ],
+      "domains": [
+        "interaksyon.philstar.com"
+      ],
+      "daysSeen": [
+        "2026-12-01"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "samples": [
+        {
+          "title": "Duterte led  slaughter of civilian , prosecutors say at ICC trial opening",
+          "url": "https://interaksyon.philstar.com/politics-issues/2026/12/01/322764/duterte-led-slaughter-of-civilians-prosecutors-say-at-icc-trial-opening/",
+          "domain": "interaksyon.philstar.com",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    "philippines:cardinal-confront-conscience": {
+      "id": "philippines:cardinal-confront-conscience",
+      "country": "Philippines",
+      "terms": [
+        "cardinal",
+        "confront",
+        "conscience",
+        "david",
+        "filipinos",
+        "urges"
+      ],
+      "domains": [
+        "philstar.com"
+      ],
+      "daysSeen": [
+        "2026-12-01"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "samples": [
+        {
+          "title": "Cardinal David urges Filipinos to confront conscience as Duterte faces ICC trial",
+          "url": "https://www.philstar.com/headlines/2026/12/01/2573879/cardinal-david-urges-filipinos-confront-conscience-duterte-faces-icc-trial",
+          "domain": "philstar.com",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    "philippines:dopamine-embrace-imaginary": {
+      "id": "philippines:dopamine-embrace-imaginary",
+      "country": "Philippines",
+      "terms": [
+        "dopamine",
+        "embrace",
+        "imaginary",
+        "koreans",
+        "retail",
+        "shopping",
+        "south",
+        "therapy"
+      ],
+      "domains": [
+        "philstar.com"
+      ],
+      "daysSeen": [
+        "2026-12-04"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "samples": [
+        {
+          "title": "Retail therapy ? South Koreans embrace imaginary  dopamine shopping",
+          "url": "https://www.philstar.com/lifestyle/the-budgetarian/2026/12/04/2574579/retail-therapy-south-koreans-embrace-imaginary-dopamine-shopping",
+          "domain": "philstar.com",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    "philippines:caine-cinema-cockney": {
+      "id": "philippines:caine-cinema-cockney",
+      "country": "Philippines",
+      "terms": [
+        "cinema",
+        "coolest",
+        "caine",
+        "cockney",
+        "michael",
+        "conquered",
+        "hollywood",
+        "dies"
+      ],
+      "domains": [
+        "philstar.com",
+        "interaksyon.philstar.com",
+        "bworldonline.com"
+      ],
+      "daysSeen": [
+        "2026-12-02"
+      ],
+      "articleCount": 2,
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "samples": [
+        {
+          "title": "Michael Caine : Cinema coolest Cockney",
+          "url": "https://www.philstar.com/entertainment/2026/12/02/2574124/michael-caine-cinemas-coolest-cockney",
+          "domain": "philstar.com",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Michael Caine , the Cockney who conquered Hollywood , dies at 93",
+          "url": "https://interaksyon.philstar.com/celebrities/2026/12/02/322831/michael-caine-the-cockney-who-conquered-hollywood-dies-at-93/",
+          "domain": "interaksyon.philstar.com",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    "philippines:digong": {
+      "id": "philippines:digong",
+      "country": "Philippines",
+      "terms": [
+        "digong"
+      ],
+      "domains": [
+        "philstar.com"
+      ],
+      "daysSeen": [
+        "2026-11-29"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "samples": [
+        {
+          "title": "Digong on trial",
+          "url": "https://www.philstar.com/opinion/2026/11/30/2573581/digong-trial",
+          "domain": "philstar.com",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "philippines:day": {
+      "id": "philippines:day",
+      "country": "Philippines",
+      "terms": [
+        "day"
+      ],
+      "domains": [
+        "tribune.net.ph"
+      ],
+      "daysSeen": [
+        "2026-11-29"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "samples": [
+        {
+          "title": "bonifacio day",
+          "url": "https://tribune.net.ph/topic/bonifacio-day",
+          "domain": "tribune.net.ph",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "philippines:class-events-indonesia": {
+      "id": "philippines:class-events-indonesia",
+      "country": "Philippines",
+      "terms": [
+        "class",
+        "events",
+        "indonesia",
+        "international",
+        "round",
+        "year",
+        "world"
+      ],
+      "domains": [
+        "philippinetimes.com"
+      ],
+      "daysSeen": [
+        "2026-12-04"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "samples": [
+        {
+          "title": "Indonesia , A Year - Round Stage for World - Class International Events in 2027",
+          "url": "http://www.philippinetimes.com/news/279482584/indonesia-a-year-round-stage-for-world-class-international-events-in-2027",
+          "domain": "philippinetimes.com",
+          "date": "2026-12-04"
         }
       ]
     }
