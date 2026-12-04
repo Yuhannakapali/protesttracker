@@ -155,7 +155,7 @@
     },
     {
       "start": "2026-12-01",
-      "count": 1
+      "count": 2
     }
   ],
   "sources": [
@@ -172,16 +172,16 @@
       "last": "2026-11-23"
     },
     {
+      "name": "Citizen Digital",
+      "count": 42,
+      "first": "2024-06-22",
+      "last": "2026-12-03"
+    },
+    {
       "name": "BBC",
       "count": 41,
       "first": "2024-06-18",
       "last": "2026-10-02"
-    },
-    {
-      "name": "Citizen Digital",
-      "count": 41,
-      "first": "2024-06-22",
-      "last": "2026-11-11"
     },
     {
       "name": "Al Jazeera",
@@ -953,5 +953,5 @@
     }
   ],
   "firstDate": "2023-10-20",
-  "lastDate": "2026-12-02"
+  "lastDate": "2026-12-03"
 }

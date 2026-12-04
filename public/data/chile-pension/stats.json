@@ -223,7 +223,7 @@
     },
     {
       "start": "2017-12-01",
-      "count": 25
+      "count": 26
     },
     {
       "start": "2018-01-01",
@@ -475,7 +475,7 @@
     },
     {
       "start": "2023-03-01",
-      "count": 3
+      "count": 4
     },
     {
       "start": "2023-04-01",
@@ -551,7 +551,7 @@
     },
     {
       "start": "2024-10-01",
-      "count": 0
+      "count": 1
     },
     {
       "start": "2024-11-01",
@@ -563,7 +563,7 @@
     },
     {
       "start": "2025-01-01",
-      "count": 5
+      "count": 6
     },
     {
       "start": "2025-02-01",
@@ -655,7 +655,7 @@
     },
     {
       "start": "2026-12-01",
-      "count": 3
+      "count": 4
     }
   ],
   "sources": [
@@ -667,9 +667,9 @@
     },
     {
       "name": "The Clinic",
-      "count": 63,
+      "count": 64,
       "first": "2016-07-23",
-      "last": "2026-11-27"
+      "last": "2026-12-03"
     },
     {
       "name": "Radio Universidad de Chile",
@@ -696,6 +696,12 @@
       "last": "2025-09-14"
     },
     {
+      "name": "Infobae",
+      "count": 11,
+      "first": "2017-11-28",
+      "last": "2025-12-04"
+    },
+    {
       "name": "Al Jazeera",
       "count": 10,
       "first": "2019-10-26",
@@ -706,12 +712,6 @@
       "count": 10,
       "first": "2016-08-22",
       "last": "2021-12-20"
-    },
-    {
-      "name": "Infobae",
-      "count": 10,
-      "first": "2017-11-28",
-      "last": "2025-12-04"
     },
     {
       "name": "SoyChile.cl",
@@ -1026,6 +1026,12 @@
       "last": "2016-08-19"
     },
     {
+      "name": "RosarioPlus",
+      "count": 2,
+      "first": "2024-09-05",
+      "last": "2024-10-16"
+    },
+    {
       "name": "The Independent",
       "count": 2,
       "first": "2019-11-21",
@@ -1296,6 +1302,12 @@
       "last": "2020-07-20"
     },
     {
+      "name": "El Dínamo",
+      "count": 1,
+      "first": "2025-01-03",
+      "last": "2025-01-03"
+    },
+    {
       "name": "El Grito del Sur",
       "count": 1,
       "first": "2025-06-27",
@@ -1492,6 +1504,12 @@
       "count": 1,
       "first": "2026-04-07",
       "last": "2026-04-07"
+    },
+    {
+      "name": "La Política Online",
+      "count": 1,
+      "first": "2023-03-08",
+      "last": "2023-03-08"
     },
     {
       "name": "La Vanguardia",
@@ -1732,12 +1750,6 @@
       "count": 1,
       "first": "2026-09-24",
       "last": "2026-09-24"
-    },
-    {
-      "name": "RosarioPlus",
-      "count": 1,
-      "first": "2024-09-05",
-      "last": "2024-09-05"
     },
     {
       "name": "Sahara Reporters",
