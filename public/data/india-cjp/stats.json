@@ -187,7 +187,7 @@
     },
     {
       "start": "2026-12-01",
-      "count": 32
+      "count": 34
     }
   ],
   "sources": [
@@ -205,9 +205,9 @@
     },
     {
       "name": "NDTV",
-      "count": 256,
+      "count": 257,
       "first": "2026-05-12",
-      "last": "2026-12-02"
+      "last": "2026-12-04"
     },
     {
       "name": "Hindustan Times",
@@ -415,9 +415,9 @@
     },
     {
       "name": "Mathrubhumi English",
-      "count": 22,
+      "count": 23,
       "first": "2026-08-17",
-      "last": "2026-11-20"
+      "last": "2026-12-04"
     },
     {
       "name": "WION",
@@ -2707,5 +2707,5 @@
     }
   ],
   "firstDate": "2023-02-06",
-  "lastDate": "2026-12-03"
+  "lastDate": "2026-12-04"
 }

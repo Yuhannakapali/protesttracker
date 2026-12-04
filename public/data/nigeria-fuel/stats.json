@@ -827,7 +827,7 @@
     },
     {
       "start": "2026-12-01",
-      "count": 6
+      "count": 12
     }
   ],
   "sources": [
@@ -856,16 +856,16 @@
       "last": "2026-12-01"
     },
     {
+      "name": "Vanguard News",
+      "count": 53,
+      "first": "2012-03-08",
+      "last": "2026-12-02"
+    },
+    {
       "name": "Premium Times Nigeria",
       "count": 52,
       "first": "2013-04-18",
       "last": "2026-10-20"
-    },
-    {
-      "name": "Vanguard News",
-      "count": 52,
-      "first": "2012-03-08",
-      "last": "2026-11-21"
     },
     {
       "name": "BBC",
@@ -911,9 +911,9 @@
     },
     {
       "name": "PM News Nigeria",
-      "count": 20,
+      "count": 21,
       "first": "2012-01-03",
-      "last": "2026-10-09"
+      "last": "2026-12-02"
     },
     {
       "name": "Arise News",
@@ -929,9 +929,9 @@
     },
     {
       "name": "Tribune Online",
-      "count": 18,
+      "count": 19,
       "first": "2021-12-17",
-      "last": "2026-11-08"
+      "last": "2026-12-02"
     },
     {
       "name": "The Whistler Newspaper",
@@ -1036,6 +1036,12 @@
       "last": "2026-11-13"
     },
     {
+      "name": "Politics Nigeria",
+      "count": 5,
+      "first": "2026-09-23",
+      "last": "2026-12-03"
+    },
+    {
       "name": "vanguardngr.com",
       "count": 5,
       "first": "2020-07-16",
@@ -1082,12 +1088,6 @@
       "count": 4,
       "first": "2012-01-13",
       "last": "2026-09-11"
-    },
-    {
-      "name": "Politics Nigeria",
-      "count": 4,
-      "first": "2026-09-23",
-      "last": "2026-10-22"
     },
     {
       "name": "Voice of Nigeria",
@@ -1256,6 +1256,12 @@
       "count": 2,
       "first": "2023-09-29",
       "last": "2025-07-16"
+    },
+    {
+      "name": "The Eagle Online",
+      "count": 2,
+      "first": "2026-10-15",
+      "last": "2026-12-02"
     },
     {
       "name": "The ICIR",
@@ -1636,12 +1642,6 @@
       "last": "2024-03-19"
     },
     {
-      "name": "The Eagle Online",
-      "count": 1,
-      "first": "2026-10-15",
-      "last": "2026-10-15"
-    },
-    {
       "name": "The Nigerian Post",
       "count": 1,
       "first": "2026-10-23",
@@ -1670,6 +1670,12 @@
       "count": 1,
       "first": "2026-11-09",
       "last": "2026-11-09"
+    },
+    {
+      "name": "TheRadar",
+      "count": 1,
+      "first": "2026-12-03",
+      "last": "2026-12-03"
     },
     {
       "name": "thestreetjournal.org",
