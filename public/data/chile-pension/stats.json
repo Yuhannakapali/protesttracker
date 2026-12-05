@@ -275,7 +275,7 @@
     },
     {
       "start": "2019-01-01",
-      "count": 2
+      "count": 3
     },
     {
       "start": "2019-02-01",
@@ -679,13 +679,13 @@
     },
     {
       "name": "La Izquierda Diario",
-      "count": 26,
+      "count": 27,
       "first": "2015-04-23",
       "last": "2026-11-02"
     },
     {
       "name": "La Izquierda Diario Chile",
-      "count": 16,
+      "count": 15,
       "first": "2015-06-19",
       "last": "2025-01-28"
     },
@@ -1314,6 +1314,12 @@
       "last": "2025-06-27"
     },
     {
+      "name": "El Martutino",
+      "count": 1,
+      "first": "2026-11-28",
+      "last": "2026-11-28"
+    },
+    {
       "name": "El Nacional — La voz de todos",
       "count": 1,
       "first": "2022-03-27",
@@ -1324,12 +1330,6 @@
       "count": 1,
       "first": "2022-09-22",
       "last": "2022-09-22"
-    },
-    {
-      "name": "El Observatodo",
-      "count": 1,
-      "first": "2026-11-28",
-      "last": "2026-11-28"
     },
     {
       "name": "El Rancagüino",
@@ -1924,6 +1924,12 @@
       "count": 1,
       "first": "2016-08-22",
       "last": "2016-08-22"
+    },
+    {
+      "name": "YouTube",
+      "count": 1,
+      "first": "2019-01-31",
+      "last": "2019-01-31"
     }
   ],
   "firstDate": "2013-05-01",
