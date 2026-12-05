@@ -179,7 +179,7 @@
     },
     {
       "start": "2026-10-01",
-      "count": 2698
+      "count": 2699
     },
     {
       "start": "2026-11-01",
@@ -187,7 +187,7 @@
     },
     {
       "start": "2026-12-01",
-      "count": 34
+      "count": 36
     }
   ],
   "sources": [
@@ -205,9 +205,9 @@
     },
     {
       "name": "NDTV",
-      "count": 257,
+      "count": 258,
       "first": "2026-05-12",
-      "last": "2026-12-04"
+      "last": "2026-12-05"
     },
     {
       "name": "Hindustan Times",
@@ -331,9 +331,9 @@
     },
     {
       "name": "TheWire.in",
-      "count": 42,
+      "count": 43,
       "first": "2026-06-30",
-      "last": "2026-11-29"
+      "last": "2026-12-01"
     },
     {
       "name": "Livemint",
@@ -349,7 +349,7 @@
     },
     {
       "name": "The Business Standard",
-      "count": 35,
+      "count": 36,
       "first": "2026-08-23",
       "last": "2026-11-26"
     },
@@ -2707,5 +2707,5 @@
     }
   ],
   "firstDate": "2023-02-06",
-  "lastDate": "2026-12-04"
+  "lastDate": "2026-12-05"
 }
