@@ -319,7 +319,7 @@
     },
     {
       "start": "2019-12-01",
-      "count": 16
+      "count": 17
     },
     {
       "start": "2020-01-01",
@@ -467,7 +467,7 @@
     },
     {
       "start": "2023-01-01",
-      "count": 1
+      "count": 2
     },
     {
       "start": "2023-02-01",
@@ -655,7 +655,7 @@
     },
     {
       "start": "2026-12-01",
-      "count": 6
+      "count": 7
     }
   ],
   "sources": [
@@ -673,9 +673,9 @@
     },
     {
       "name": "Radio Universidad de Chile",
-      "count": 46,
+      "count": 47,
       "first": "2026-09-16",
-      "last": "2026-12-03"
+      "last": "2026-12-05"
     },
     {
       "name": "La Izquierda Diario",
@@ -794,7 +794,7 @@
     {
       "name": "World Socialist Web Site",
       "count": 5,
-      "first": "2026-06-11",
+      "first": "2026-06-10",
       "last": "2026-11-18"
     },
     {
@@ -1224,6 +1224,12 @@
       "last": "2019-11-01"
     },
     {
+      "name": "Crónica",
+      "count": 1,
+      "first": "2019-12-05",
+      "last": "2019-12-05"
+    },
+    {
       "name": "Crónica Digital",
       "count": 1,
       "first": "2026-11-15",
@@ -1348,6 +1354,12 @@
       "count": 1,
       "first": "2025-03-31",
       "last": "2025-03-31"
+    },
+    {
+      "name": "El Submarino Jujuy",
+      "count": 1,
+      "first": "2023-01-30",
+      "last": "2023-01-30"
     },
     {
       "name": "eldoce",
@@ -1933,5 +1945,5 @@
     }
   ],
   "firstDate": "2013-05-01",
-  "lastDate": "2026-12-04"
+  "lastDate": "2026-12-05"
 }

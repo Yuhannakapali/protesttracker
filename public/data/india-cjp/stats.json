@@ -179,7 +179,7 @@
     },
     {
       "start": "2026-10-01",
-      "count": 2699
+      "count": 2700
     },
     {
       "start": "2026-11-01",
@@ -187,7 +187,7 @@
     },
     {
       "start": "2026-12-01",
-      "count": 39
+      "count": 43
     }
   ],
   "sources": [
@@ -217,9 +217,9 @@
     },
     {
       "name": "The New Indian Express",
-      "count": 218,
+      "count": 219,
       "first": "2026-07-22",
-      "last": "2026-12-02"
+      "last": "2026-12-05"
     },
     {
       "name": "The Indian Express",
@@ -235,9 +235,9 @@
     },
     {
       "name": "Telegraph India",
-      "count": 152,
+      "count": 153,
       "first": "2026-07-18",
-      "last": "2026-12-02"
+      "last": "2026-12-05"
     },
     {
       "name": "Rediff",
@@ -247,13 +247,13 @@
     },
     {
       "name": "ThePrint",
-      "count": 118,
+      "count": 117,
       "first": "2026-06-19",
       "last": "2026-11-30"
     },
     {
       "name": "The Economic Times",
-      "count": 110,
+      "count": 111,
       "first": "2026-06-06",
       "last": "2026-11-29"
     },
@@ -337,7 +337,7 @@
     },
     {
       "name": "Livemint",
-      "count": 40,
+      "count": 41,
       "first": "2026-08-16",
       "last": "2026-11-02"
     },
@@ -870,6 +870,12 @@
       "last": "2026-11-18"
     },
     {
+      "name": "Onmanorama",
+      "count": 5,
+      "first": "2026-11-07",
+      "last": "2026-12-05"
+    },
+    {
       "name": "Organiser Weekly",
       "count": 5,
       "first": "2026-10-06",
@@ -1042,12 +1048,6 @@
       "count": 4,
       "first": "2026-10-20",
       "last": "2026-11-19"
-    },
-    {
-      "name": "Onmanorama",
-      "count": 4,
-      "first": "2026-11-07",
-      "last": "2026-11-29"
     },
     {
       "name": "prameyanews.com",
@@ -1252,6 +1252,12 @@
       "count": 3,
       "first": "2026-10-13",
       "last": "2026-11-28"
+    },
+    {
+      "name": "The Pioneer",
+      "count": 3,
+      "first": "2026-11-23",
+      "last": "2026-12-05"
     },
     {
       "name": "The Times",
@@ -1606,12 +1612,6 @@
       "count": 2,
       "first": "2026-11-02",
       "last": "2026-11-23"
-    },
-    {
-      "name": "The Pioneer",
-      "count": 2,
-      "first": "2026-11-23",
-      "last": "2026-11-24"
     },
     {
       "name": "The Sunday Guardian",
