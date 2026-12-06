@@ -651,7 +651,7 @@
     },
     {
       "start": "2026-11-01",
-      "count": 70
+      "count": 71
     },
     {
       "start": "2026-12-01",
@@ -834,7 +834,7 @@
       "last": "2026-07-29"
     },
     {
-      "name": "Bloomberg.com",
+      "name": "Bloomberg",
       "count": 3,
       "first": "2019-10-26",
       "last": "2026-11-12"
@@ -1024,6 +1024,12 @@
       "count": 2,
       "first": "2016-07-25",
       "last": "2016-08-19"
+    },
+    {
+      "name": "Reuters Connect",
+      "count": 2,
+      "first": "2025-04-03",
+      "last": "2026-11-28"
     },
     {
       "name": "RosarioPlus",
@@ -1320,6 +1326,12 @@
       "last": "2025-06-27"
     },
     {
+      "name": "El Martutino",
+      "count": 1,
+      "first": "2026-11-28",
+      "last": "2026-11-28"
+    },
+    {
       "name": "El Nacional — La voz de todos",
       "count": 1,
       "first": "2022-03-27",
@@ -1366,12 +1378,6 @@
       "count": 1,
       "first": "2026-05-22",
       "last": "2026-05-22"
-    },
-    {
-      "name": "elmartutino.cl",
-      "count": 1,
-      "first": "2026-11-28",
-      "last": "2026-11-28"
     },
     {
       "name": "eltrecetv",
@@ -1738,12 +1744,6 @@
       "count": 1,
       "first": "2016-11-03",
       "last": "2016-11-03"
-    },
-    {
-      "name": "reutersconnect.com",
-      "count": 1,
-      "first": "2025-04-03",
-      "last": "2025-04-03"
     },
     {
       "name": "Revista Caretas",
