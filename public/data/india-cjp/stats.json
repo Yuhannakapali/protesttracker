@@ -187,7 +187,7 @@
     },
     {
       "start": "2026-12-01",
-      "count": 44
+      "count": 45
     }
   ],
   "sources": [
@@ -247,13 +247,13 @@
     },
     {
       "name": "ThePrint",
-      "count": 117,
+      "count": 118,
       "first": "2026-06-19",
       "last": "2026-11-30"
     },
     {
       "name": "The Economic Times",
-      "count": 111,
+      "count": 110,
       "first": "2026-06-06",
       "last": "2026-11-29"
     },
@@ -415,9 +415,9 @@
     },
     {
       "name": "Mathrubhumi English",
-      "count": 23,
+      "count": 24,
       "first": "2026-08-17",
-      "last": "2026-12-04"
+      "last": "2026-12-06"
     },
     {
       "name": "WION",
@@ -2707,5 +2707,5 @@
     }
   ],
   "firstDate": "2023-02-06",
-  "lastDate": "2026-12-05"
+  "lastDate": "2026-12-06"
 }
