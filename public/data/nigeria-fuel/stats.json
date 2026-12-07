@@ -815,7 +815,7 @@
     },
     {
       "start": "2026-09-01",
-      "count": 165
+      "count": 166
     },
     {
       "start": "2026-10-01",
@@ -827,7 +827,7 @@
     },
     {
       "start": "2026-12-01",
-      "count": 15
+      "count": 16
     }
   ],
   "sources": [
@@ -839,9 +839,9 @@
     },
     {
       "name": "Vanguard",
-      "count": 112,
+      "count": 113,
       "first": "2026-09-02",
-      "last": "2026-12-06"
+      "last": "2026-12-07"
     },
     {
       "name": "Channels Television",
@@ -1108,6 +1108,12 @@
       "last": "2026-10-26"
     },
     {
+      "name": "Instagram",
+      "count": 3,
+      "first": "2026-01-30",
+      "last": "2026-10-09"
+    },
+    {
       "name": "New Telegraph",
       "count": 3,
       "first": "2024-09-05",
@@ -1178,12 +1184,6 @@
       "count": 2,
       "first": "2026-09-17",
       "last": "2026-12-01"
-    },
-    {
-      "name": "Instagram",
-      "count": 2,
-      "first": "2026-01-30",
-      "last": "2026-10-09"
     },
     {
       "name": "Mail & Guardian",
@@ -1727,5 +1727,5 @@
     }
   ],
   "firstDate": "2009-10-30",
-  "lastDate": "2026-12-06"
+  "lastDate": "2026-12-07"
 }
