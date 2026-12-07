@@ -187,7 +187,7 @@
     },
     {
       "start": "2026-12-01",
-      "count": 48
+      "count": 49
     }
   ],
   "sources": [
@@ -564,6 +564,12 @@
       "last": "2026-11-19"
     },
     {
+      "name": "Asianet Newsable",
+      "count": 12,
+      "first": "2026-08-16",
+      "last": "2026-12-07"
+    },
+    {
       "name": "Facebook",
       "count": 12,
       "first": "2026-07-21",
@@ -580,12 +586,6 @@
       "count": 12,
       "first": "2026-06-06",
       "last": "2026-10-02"
-    },
-    {
-      "name": "Asianet Newsable",
-      "count": 11,
-      "first": "2026-08-16",
-      "last": "2026-11-28"
     },
     {
       "name": "Bloomberg.com",
@@ -2707,5 +2707,5 @@
     }
   ],
   "firstDate": "2023-02-06",
-  "lastDate": "2026-12-06"
+  "lastDate": "2026-12-07"
 }
