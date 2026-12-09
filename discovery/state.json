@@ -11048,58 +11048,6 @@
         }
       ]
     },
-    "united-kingdom:amendments-announcement-banking": {
-      "id": "united-kingdom:amendments-announcement-banking",
-      "country": "United Kingdom",
-      "terms": [
-        "amendments",
-        "announcement",
-        "facility",
-        "company",
-        "banking",
-        "update",
-        "trading",
-        "own",
-        "transaction",
-        "shares"
-      ],
-      "domains": [
-        "investegate.co.uk"
-      ],
-      "daysSeen": [
-        "2026-11-06",
-        "2026-11-18"
-      ],
-      "articleCount": 4,
-      "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-18",
-      "samples": [
-        {
-          "title": "Trading Update & Banking Facility Amendments | Company Announcement",
-          "url": "https://www.investegate.co.uk/announcement/rns/lords-group-trading--lord/trading-update-banking-facility-amendments-/9861475",
-          "domain": "investegate.co.uk",
-          "date": "2026-11-06"
-        },
-        {
-          "title": "Trading Update & Banking Facility Amendments | Company Announcement",
-          "url": "https://www.investegate.co.uk/announcement/rns/lords-group-trading--lord/trading-update-banking-facility-amendments-/9861475",
-          "domain": "investegate.co.uk",
-          "date": "2026-11-06"
-        },
-        {
-          "title": "Trading Update & Banking Facility Amendments | Company Announcement",
-          "url": "https://www.investegate.co.uk/announcement/rns/lords-group-trading--lord/trading-update-banking-facility-amendments-/9861475",
-          "domain": "investegate.co.uk",
-          "date": "2026-11-06"
-        },
-        {
-          "title": "Transaction in Own Shares | Company Announcement",
-          "url": "https://www.investegate.co.uk/announcement/prn/aberforth-smaller-companies-trust--asl/transaction-in-own-shares/9882709",
-          "domain": "investegate.co.uk",
-          "date": "2026-11-18"
-        }
-      ]
-    },
     "united-kingdom:a14-bury-collision": {
       "id": "united-kingdom:a14-bury-collision",
       "country": "United Kingdom",
@@ -11206,35 +11154,6 @@
           "url": "http://www.africaleader.com/news/279452544/u-s-stocks-end-mixed-tuesday-dow-gains-426-points-nasdaq-drops-356",
           "domain": "africaleader.com",
           "date": "2026-11-25"
-        }
-      ]
-    },
-    "nigeria:funds-imbroglio-pension": {
-      "id": "nigeria:funds-imbroglio-pension",
-      "country": "Nigeria",
-      "terms": [
-        "funds",
-        "imbroglio",
-        "pension",
-        "resolving",
-        "uncredited",
-        "thisdaylive"
-      ],
-      "domains": [
-        "thisdaylive.com"
-      ],
-      "daysSeen": [
-        "2026-11-18"
-      ],
-      "articleCount": 1,
-      "firstSeen": "2026-11-18",
-      "lastSeen": "2026-11-18",
-      "samples": [
-        {
-          "title": "Resolving Uncredited Pension Funds Imbroglio – THISDAYLIVE",
-          "url": "https://www.thisdaylive.com/2026/11/18/resolving-uncredited-pension-funds-imbroglio/",
-          "domain": "thisdaylive.com",
-          "date": "2026-11-18"
         }
       ]
     },
@@ -11998,36 +11917,6 @@
           "url": "https://www.hexham-courant.co.uk/news/26735974.nostalgia-bitter-winter-1947/",
           "domain": "hexham-courant.co.uk",
           "date": "2026-11-20"
-        }
-      ]
-    },
-    "united-kingdom:airport-bond-famous": {
-      "id": "united-kingdom:airport-bond-famous",
-      "country": "United Kingdom",
-      "terms": [
-        "bond",
-        "famous",
-        "flights",
-        "james",
-        "locations",
-        "stansted",
-        "airport"
-      ],
-      "domains": [
-        "thurrockgazette.co.uk"
-      ],
-      "daysSeen": [
-        "2026-11-18"
-      ],
-      "articleCount": 1,
-      "firstSeen": "2026-11-18",
-      "lastSeen": "2026-11-18",
-      "samples": [
-        {
-          "title": "Stansted Airport flights to famous James Bond locations",
-          "url": "https://www.thurrockgazette.co.uk/news/26739167.stansted-airport-flights-famous-james-bond-locations/",
-          "domain": "thurrockgazette.co.uk",
-          "date": "2026-11-18"
         }
       ]
     },
