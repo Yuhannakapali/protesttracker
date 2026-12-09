@@ -827,7 +827,7 @@
     },
     {
       "start": "2026-12-01",
-      "count": 18
+      "count": 20
     }
   ],
   "sources": [
@@ -839,15 +839,15 @@
     },
     {
       "name": "Vanguard",
-      "count": 113,
+      "count": 114,
       "first": "2026-09-02",
-      "last": "2026-12-07"
+      "last": "2026-12-09"
     },
     {
       "name": "Channels Television",
-      "count": 85,
+      "count": 86,
       "first": "2012-01-04",
-      "last": "2026-12-03"
+      "last": "2026-12-08"
     },
     {
       "name": "The Guardian Nigeria News",
@@ -857,7 +857,7 @@
     },
     {
       "name": "Vanguard News",
-      "count": 56,
+      "count": 55,
       "first": "2012-03-08",
       "last": "2026-12-02"
     },
@@ -964,16 +964,16 @@
       "last": "2026-11-18"
     },
     {
-      "name": "Legit News",
-      "count": 11,
-      "first": "2022-01-02",
-      "last": "2025-09-16"
-    },
-    {
       "name": "TVC News",
       "count": 11,
       "first": "2018-09-27",
       "last": "2026-12-02"
+    },
+    {
+      "name": "Legit News",
+      "count": 10,
+      "first": "2022-01-02",
+      "last": "2025-09-16"
     },
     {
       "name": "The Nation Newspaper",
@@ -1042,6 +1042,12 @@
       "last": "2026-11-13"
     },
     {
+      "name": "Legit.ng",
+      "count": 5,
+      "first": "2024-08-11",
+      "last": "2024-09-06"
+    },
+    {
       "name": "Politics Nigeria",
       "count": 5,
       "first": "2026-09-23",
@@ -1064,12 +1070,6 @@
       "count": 4,
       "first": "2026-02-03",
       "last": "2026-10-20"
-    },
-    {
-      "name": "Legit.ng",
-      "count": 4,
-      "first": "2024-08-11",
-      "last": "2024-09-05"
     },
     {
       "name": "News Agency of Nigeria",
@@ -1214,6 +1214,12 @@
       "count": 2,
       "first": "2026-09-17",
       "last": "2026-10-07"
+    },
+    {
+      "name": "Nigerian NewsDirect",
+      "count": 2,
+      "first": "2026-09-23",
+      "last": "2026-10-15"
     },
     {
       "name": "Per Second News",
@@ -1552,12 +1558,6 @@
       "last": "2026-10-21"
     },
     {
-      "name": "Nigerian NewsDirect",
-      "count": 1,
-      "first": "2026-09-23",
-      "last": "2026-09-23"
-    },
-    {
       "name": "OsunDefender",
       "count": 1,
       "first": "2026-11-08",
@@ -1733,5 +1733,5 @@
     }
   ],
   "firstDate": "2009-10-30",
-  "lastDate": "2026-12-07"
+  "lastDate": "2026-12-09"
 }
