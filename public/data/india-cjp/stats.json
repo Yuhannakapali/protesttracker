@@ -187,27 +187,27 @@
     },
     {
       "start": "2026-12-01",
-      "count": 69
+      "count": 99
     }
   ],
   "sources": [
     {
       "name": "The Hindu",
-      "count": 410,
+      "count": 411,
       "first": "2026-06-06",
-      "last": "2026-12-08"
+      "last": "2026-12-09"
     },
     {
       "name": "The Times of India",
-      "count": 277,
+      "count": 278,
       "first": "2026-06-06",
-      "last": "2026-12-08"
+      "last": "2026-12-09"
     },
     {
       "name": "NDTV",
-      "count": 260,
+      "count": 261,
       "first": "2026-05-12",
-      "last": "2026-12-08"
+      "last": "2026-12-09"
     },
     {
       "name": "Hindustan Times",
@@ -217,39 +217,39 @@
     },
     {
       "name": "The New Indian Express",
-      "count": 219,
+      "count": 221,
       "first": "2026-07-22",
-      "last": "2026-12-05"
+      "last": "2026-12-09"
     },
     {
       "name": "The Indian Express",
-      "count": 190,
+      "count": 191,
       "first": "2026-07-24",
       "last": "2026-12-09"
     },
     {
       "name": "India Today",
-      "count": 176,
+      "count": 178,
       "first": "2026-07-15",
-      "last": "2026-12-08"
+      "last": "2026-12-09"
     },
     {
       "name": "Telegraph India",
-      "count": 154,
+      "count": 156,
       "first": "2026-07-18",
-      "last": "2026-12-08"
+      "last": "2026-12-09"
     },
     {
       "name": "Rediff",
-      "count": 119,
+      "count": 120,
       "first": "2026-06-07",
-      "last": "2026-12-08"
+      "last": "2026-12-09"
     },
     {
       "name": "ThePrint",
-      "count": 118,
+      "count": 119,
       "first": "2026-06-19",
-      "last": "2026-11-30"
+      "last": "2026-12-08"
     },
     {
       "name": "The Economic Times",
@@ -258,16 +258,16 @@
       "last": "2026-12-07"
     },
     {
-      "name": "Deccan Herald",
-      "count": 103,
-      "first": "2026-06-05",
-      "last": "2026-12-08"
+      "name": "ANI News",
+      "count": 102,
+      "first": "2026-07-22",
+      "last": "2026-12-09"
     },
     {
-      "name": "ANI News",
-      "count": 101,
-      "first": "2026-07-22",
-      "last": "2026-11-28"
+      "name": "Deccan Herald",
+      "count": 102,
+      "first": "2026-06-05",
+      "last": "2026-12-02"
     },
     {
       "name": "News18",
@@ -283,9 +283,9 @@
     },
     {
       "name": "moneycontrol.com",
-      "count": 58,
+      "count": 60,
       "first": "2026-08-18",
-      "last": "2026-12-02"
+      "last": "2026-12-09"
     },
     {
       "name": "Deccan Chronicle",
@@ -355,21 +355,21 @@
     },
     {
       "name": "LawBeat",
-      "count": 34,
+      "count": 35,
       "first": "2026-02-07",
-      "last": "2026-11-25"
+      "last": "2026-12-09"
+    },
+    {
+      "name": "Live Law",
+      "count": 33,
+      "first": "2026-07-24",
+      "last": "2026-12-09"
     },
     {
       "name": "DW.com",
       "count": 32,
       "first": "2026-07-21",
       "last": "2026-10-29"
-    },
-    {
-      "name": "Live Law",
-      "count": 32,
-      "first": "2026-07-24",
-      "last": "2026-12-08"
     },
     {
       "name": "Al Jazeera",
@@ -385,15 +385,21 @@
     },
     {
       "name": "The Federal",
-      "count": 29,
+      "count": 30,
       "first": "2026-07-05",
-      "last": "2026-11-28"
+      "last": "2026-12-09"
     },
     {
       "name": "EdexLive",
       "count": 27,
       "first": "2024-06-18",
       "last": "2026-11-07"
+    },
+    {
+      "name": "Scroll.in",
+      "count": 27,
+      "first": "2026-07-26",
+      "last": "2026-12-09"
     },
     {
       "name": "The South First",
@@ -408,16 +414,10 @@
       "last": "2026-10-20"
     },
     {
-      "name": "Scroll.in",
-      "count": 25,
-      "first": "2026-07-26",
-      "last": "2026-11-26"
-    },
-    {
       "name": "Mathrubhumi English",
-      "count": 24,
+      "count": 25,
       "first": "2026-08-17",
-      "last": "2026-12-06"
+      "last": "2026-12-09"
     },
     {
       "name": "WION",
@@ -450,21 +450,21 @@
       "last": "2026-10-26"
     },
     {
-      "name": "The Guardian",
-      "count": 19,
-      "first": "2026-05-21",
-      "last": "2026-11-24"
-    },
-    {
       "name": "Bar and Bench",
-      "count": 18,
+      "count": 19,
       "first": "2026-08-07",
-      "last": "2026-12-02"
+      "last": "2026-12-09"
     },
     {
       "name": "DNA India",
-      "count": 18,
+      "count": 19,
       "first": "2026-07-24",
+      "last": "2026-12-08"
+    },
+    {
+      "name": "The Guardian",
+      "count": 19,
+      "first": "2026-05-21",
       "last": "2026-11-24"
     },
     {
@@ -493,9 +493,15 @@
     },
     {
       "name": "LawChakra",
-      "count": 15,
+      "count": 16,
       "first": "2026-09-10",
-      "last": "2026-11-18"
+      "last": "2026-12-09"
+    },
+    {
+      "name": "MillenniumPost",
+      "count": 15,
+      "first": "2026-09-28",
+      "last": "2026-12-09"
     },
     {
       "name": "Reuters Connect",
@@ -510,10 +516,10 @@
       "last": "2026-10-26"
     },
     {
-      "name": "MillenniumPost",
+      "name": "NewsBytes",
       "count": 14,
-      "first": "2026-09-28",
-      "last": "2026-10-28"
+      "first": "2026-08-20",
+      "last": "2026-12-09"
     },
     {
       "name": "Prabhat Khabar",
@@ -532,12 +538,6 @@
       "count": 13,
       "first": "2026-08-18",
       "last": "2026-09-27"
-    },
-    {
-      "name": "NewsBytes",
-      "count": 13,
-      "first": "2026-08-20",
-      "last": "2026-11-18"
     },
     {
       "name": "Pioneer Daily",
@@ -636,6 +636,12 @@
       "last": "2026-11-05"
     },
     {
+      "name": "The Hans India",
+      "count": 11,
+      "first": "2026-07-23",
+      "last": "2026-12-09"
+    },
+    {
       "name": "Business Today",
       "count": 10,
       "first": "2026-09-04",
@@ -652,12 +658,6 @@
       "count": 10,
       "first": "2026-08-13",
       "last": "2026-11-06"
-    },
-    {
-      "name": "The Hans India",
-      "count": 10,
-      "first": "2026-07-23",
-      "last": "2026-11-07"
     },
     {
       "name": "MorungExpress",
@@ -804,6 +804,12 @@
       "last": "2026-11-24"
     },
     {
+      "name": "The Pioneer",
+      "count": 6,
+      "first": "2026-11-23",
+      "last": "2026-12-09"
+    },
+    {
       "name": "AP News",
       "count": 5,
       "first": "2026-05-21",
@@ -828,6 +834,12 @@
       "last": "2026-11-21"
     },
     {
+      "name": "Hindusthan Samachar English",
+      "count": 5,
+      "first": "2026-08-18",
+      "last": "2026-12-09"
+    },
+    {
       "name": "Kerala Kaumudi",
       "count": 5,
       "first": "2026-09-01",
@@ -850,6 +862,12 @@
       "count": 5,
       "first": "2026-08-21",
       "last": "2026-10-29"
+    },
+    {
+      "name": "Nagaland Post",
+      "count": 5,
+      "first": "2026-08-22",
+      "last": "2026-12-09"
     },
     {
       "name": "NBC News",
@@ -898,12 +916,6 @@
       "count": 5,
       "first": "2026-05-28",
       "last": "2026-10-11"
-    },
-    {
-      "name": "The Pioneer",
-      "count": 5,
-      "first": "2026-11-23",
-      "last": "2026-12-08"
     },
     {
       "name": "The Straits Times",
@@ -1032,12 +1044,6 @@
       "last": "2026-10-14"
     },
     {
-      "name": "Nagaland Post",
-      "count": 4,
-      "first": "2026-08-22",
-      "last": "2026-09-28"
-    },
-    {
       "name": "News On AIR",
       "count": 4,
       "first": "2026-08-20",
@@ -1156,12 +1162,6 @@
       "count": 3,
       "first": "2026-09-24",
       "last": "2026-10-14"
-    },
-    {
-      "name": "Hindusthan Samachar English",
-      "count": 3,
-      "first": "2026-08-18",
-      "last": "2026-10-08"
     },
     {
       "name": "India Legal",

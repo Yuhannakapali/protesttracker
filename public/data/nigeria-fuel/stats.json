@@ -527,7 +527,7 @@
     },
     {
       "start": "2020-09-01",
-      "count": 34
+      "count": 35
     },
     {
       "start": "2020-10-01",
@@ -827,7 +827,7 @@
     },
     {
       "start": "2026-12-01",
-      "count": 20
+      "count": 21
     }
   ],
   "sources": [
@@ -851,9 +851,9 @@
     },
     {
       "name": "The Guardian Nigeria News",
-      "count": 63,
+      "count": 64,
       "first": "2015-10-02",
-      "last": "2026-12-01"
+      "last": "2026-12-09"
     },
     {
       "name": "Vanguard News",
@@ -905,7 +905,7 @@
     },
     {
       "name": "Business News Nigeria",
-      "count": 23,
+      "count": 22,
       "first": "2022-01-21",
       "last": "2026-11-09"
     },
@@ -916,16 +916,16 @@
       "last": "2026-12-02"
     },
     {
+      "name": "Businessday NG",
+      "count": 20,
+      "first": "2020-10-02",
+      "last": "2026-10-12"
+    },
+    {
       "name": "Arise News",
       "count": 19,
       "first": "2020-10-04",
       "last": "2026-11-21"
-    },
-    {
-      "name": "Businessday NG",
-      "count": 19,
-      "first": "2020-10-02",
-      "last": "2026-05-13"
     },
     {
       "name": "Tribune Online",
@@ -1160,6 +1160,12 @@
       "count": 2,
       "first": "2026-09-18",
       "last": "2026-10-20"
+    },
+    {
+      "name": "Daily Times Nigeria News",
+      "count": 2,
+      "first": "2020-09-04",
+      "last": "2026-10-12"
     },
     {
       "name": "FIJ NG",
@@ -1418,12 +1424,6 @@
       "count": 1,
       "first": "2023-08-14",
       "last": "2023-08-14"
-    },
-    {
-      "name": "Daily Times Nigeria News",
-      "count": 1,
-      "first": "2026-10-12",
-      "last": "2026-10-12"
     },
     {
       "name": "dailypost.ng",
