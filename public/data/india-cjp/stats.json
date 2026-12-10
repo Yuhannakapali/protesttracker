@@ -187,19 +187,19 @@
     },
     {
       "start": "2026-12-01",
-      "count": 99
+      "count": 105
     }
   ],
   "sources": [
     {
       "name": "The Hindu",
-      "count": 411,
+      "count": 413,
       "first": "2026-06-06",
-      "last": "2026-12-09"
+      "last": "2026-12-10"
     },
     {
       "name": "The Times of India",
-      "count": 278,
+      "count": 280,
       "first": "2026-06-06",
       "last": "2026-12-09"
     },
@@ -444,16 +444,16 @@
       "last": "2026-11-25"
     },
     {
+      "name": "Bar and Bench",
+      "count": 20,
+      "first": "2026-08-07",
+      "last": "2026-12-09"
+    },
+    {
       "name": "Frontline Magazine",
       "count": 20,
       "first": "2026-07-08",
       "last": "2026-10-26"
-    },
-    {
-      "name": "Bar and Bench",
-      "count": 19,
-      "first": "2026-08-07",
-      "last": "2026-12-09"
     },
     {
       "name": "DNA India",
@@ -499,7 +499,7 @@
     },
     {
       "name": "MillenniumPost",
-      "count": 15,
+      "count": 16,
       "first": "2026-09-28",
       "last": "2026-12-09"
     },
@@ -2725,5 +2725,5 @@
     }
   ],
   "firstDate": "2023-02-06",
-  "lastDate": "2026-12-09"
+  "lastDate": "2026-12-10"
 }

@@ -131,7 +131,7 @@
     },
     {
       "start": "2026-06-01",
-      "count": 211
+      "count": 212
     },
     {
       "start": "2026-07-01",
@@ -161,7 +161,7 @@
   "sources": [
     {
       "name": "Daily Nation",
-      "count": 77,
+      "count": 78,
       "first": "2024-06-19",
       "last": "2026-12-02"
     },
@@ -220,16 +220,16 @@
       "last": "2026-08-27"
     },
     {
-      "name": "DW.com",
-      "count": 12,
-      "first": "2024-06-21",
-      "last": "2026-06-25"
-    },
-    {
       "name": "The Standard",
       "count": 12,
       "first": "2026-06-22",
       "last": "2026-11-28"
+    },
+    {
+      "name": "DW.com",
+      "count": 11,
+      "first": "2024-06-21",
+      "last": "2026-06-23"
     },
     {
       "name": "Facebook",
@@ -650,6 +650,12 @@
       "count": 1,
       "first": "2026-10-29",
       "last": "2026-10-29"
+    },
+    {
+      "name": "Deutsche Welle",
+      "count": 1,
+      "first": "2026-06-25",
+      "last": "2026-06-25"
     },
     {
       "name": "eNCA",

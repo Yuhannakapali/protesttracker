@@ -827,7 +827,7 @@
     },
     {
       "start": "2026-12-01",
-      "count": 21
+      "count": 23
     }
   ],
   "sources": [
@@ -839,15 +839,15 @@
     },
     {
       "name": "Vanguard",
-      "count": 114,
+      "count": 115,
       "first": "2026-09-02",
-      "last": "2026-12-09"
+      "last": "2026-12-10"
     },
     {
       "name": "Channels Television",
-      "count": 86,
+      "count": 87,
       "first": "2012-01-04",
-      "last": "2026-12-08"
+      "last": "2026-12-09"
     },
     {
       "name": "The Guardian Nigeria News",
@@ -905,8 +905,8 @@
     },
     {
       "name": "Business News Nigeria",
-      "count": 22,
-      "first": "2022-01-21",
+      "count": 23,
+      "first": "2022-01-15",
       "last": "2026-11-09"
     },
     {
@@ -916,16 +916,16 @@
       "last": "2026-12-02"
     },
     {
-      "name": "Businessday NG",
-      "count": 20,
-      "first": "2020-10-02",
-      "last": "2026-10-12"
-    },
-    {
       "name": "Arise News",
       "count": 19,
       "first": "2020-10-04",
       "last": "2026-11-21"
+    },
+    {
+      "name": "Businessday NG",
+      "count": 19,
+      "first": "2020-10-02",
+      "last": "2026-10-12"
     },
     {
       "name": "Tribune Online",
@@ -1733,5 +1733,5 @@
     }
   ],
   "firstDate": "2009-10-30",
-  "lastDate": "2026-12-09"
+  "lastDate": "2026-12-10"
 }

@@ -155,11 +155,11 @@
     },
     {
       "start": "2016-07-01",
-      "count": 11
+      "count": 12
     },
     {
       "start": "2016-08-01",
-      "count": 21
+      "count": 22
     },
     {
       "start": "2016-09-01",
@@ -563,7 +563,7 @@
     },
     {
       "start": "2025-01-01",
-      "count": 6
+      "count": 7
     },
     {
       "start": "2025-02-01",
@@ -679,7 +679,7 @@
     },
     {
       "name": "La Izquierda Diario",
-      "count": 32,
+      "count": 35,
       "first": "2015-04-23",
       "last": "2026-11-02"
     },
@@ -709,7 +709,7 @@
     },
     {
       "name": "La Izquierda Diario Chile",
-      "count": 10,
+      "count": 9,
       "first": "2015-06-19",
       "last": "2020-07-20"
     },
@@ -834,7 +834,7 @@
       "last": "2026-07-29"
     },
     {
-      "name": "Bloomberg.com",
+      "name": "Bloomberg",
       "count": 3,
       "first": "2019-10-26",
       "last": "2026-11-12"
@@ -1338,6 +1338,12 @@
       "last": "2022-09-22"
     },
     {
+      "name": "El Observatodo",
+      "count": 1,
+      "first": "2026-11-28",
+      "last": "2026-11-28"
+    },
+    {
       "name": "El Rancagüino",
       "count": 1,
       "first": "2021-05-19",
@@ -1372,12 +1378,6 @@
       "count": 1,
       "first": "2026-05-22",
       "last": "2026-05-22"
-    },
-    {
-      "name": "elobservatodo.cl",
-      "count": 1,
-      "first": "2026-11-28",
-      "last": "2026-11-28"
     },
     {
       "name": "eltrecetv",
@@ -1930,6 +1930,12 @@
       "count": 1,
       "first": "2016-08-22",
       "last": "2016-08-22"
+    },
+    {
+      "name": "Yahoo News Singapore",
+      "count": 1,
+      "first": "2016-08-21",
+      "last": "2016-08-21"
     },
     {
       "name": "YouTube",
