@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T07:22:52.205Z",
+  "lastUpdated": "2026-12-11T01:08:55.647Z",
   "movements": [
     {
       "id": "india-cjp",
@@ -10,8 +10,8 @@
       "location": "India · Delhi & NCR",
       "year": 2026,
       "logged": "2026-05-20",
-      "articleCount": 4897,
-      "updated": "7h ago",
+      "articleCount": 4919,
+      "updated": "1d ago",
       "description": "A youth-led movement over exam scandals and graduate unemployment, centred on Delhi.",
       "latestHeadlines": [
         {
@@ -20,14 +20,14 @@
           "date": "2026-12-10"
         },
         {
-          "title": "With a public apology, JJP chief seeks to reclaim his party’s core base in Haryana",
-          "source": "The Hindu",
+          "title": "CJP leaders seek return of phones seized in Jantar Mantar case, allege possible evidence planting",
+          "source": "Deccan Herald",
           "date": "2026-12-10"
         },
         {
-          "title": "Project 850: Cockroach Janta Party's new push to mobilise Gen Z amid delimitation row",
-          "source": "Mathrubhumi English",
-          "date": "2026-12-09"
+          "title": "Jantar Mantar Case: CJP's Saurav Das, Ashutosh Ranka Move Court Seeking Return Of Phones, Allege Evidence ...",
+          "source": "LawBeat",
+          "date": "2026-12-10"
         }
       ]
     },
@@ -40,10 +40,15 @@
       "location": "Nigeria · Lagos & Abuja",
       "year": 2026,
       "logged": "2026-07-15",
-      "articleCount": 1171,
-      "updated": "7h ago",
+      "articleCount": 1172,
+      "updated": "1d ago",
       "description": "Demonstrations over rising fuel prices and the cost of living following changes to fuel subsidies.",
       "latestHeadlines": [
+        {
+          "title": "Airlines seek fuel subsidy, warn of looming financial crisis",
+          "source": "Vanguard",
+          "date": "2026-12-10"
+        },
         {
           "title": "2027: Atiku vows to tackle hardship, insecurity",
           "source": "Vanguard",
@@ -53,41 +58,36 @@
           "title": "Aborisade urges NLC to mobilise nationwide strike over unpaid allowances",
           "source": "The Guardian Nigeria News",
           "date": "2026-12-09"
-        },
-        {
-          "title": "It Took America 146 Years To Achieve What Tinubu Has Done In Three And A Half Years – Alake",
-          "source": "Channels Television",
-          "date": "2026-12-09"
         }
       ]
     },
     {
       "id": "chile-pension",
       "name": "Pension Reform Protests",
-      "status": "Active",
+      "status": "Escalating",
       "active": true,
       "region": "Americas",
       "location": "Chile · Santiago",
       "year": 2025,
       "logged": "2025-09-15",
-      "articleCount": 639,
-      "updated": "5d ago",
+      "articleCount": 647,
+      "updated": "1h ago",
       "description": "A campaign calling for changes to the country's privately managed pension system.",
       "latestHeadlines": [
         {
-          "title": "Superintendencia de Pensiones publica propuesta normativa para regular el paso a los Fondos Generacionales en 2027",
-          "source": "Radio Universidad de Chile",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "Kast busca frenar auditoría a fondos de pensiones y acciones indemnizatorias contra las AFP: impugna 25 glosas ante el TC",
+          "title": "Luksic, Solari, Matte, Yarur, Angelini y Ponce Lerou concentran el 70,2% de las inversiones de las AFP en grupos económicos de matriz nacional",
           "source": "El Ciudadano",
-          "date": "2026-12-04"
+          "date": "2026-12-11"
         },
         {
-          "title": "Chile’s Kast says 232 special pensions granted after the 2019 protests will end",
-          "source": "www.razonysaber.com",
-          "date": "2026-12-03"
+          "title": "Luksic, Solari, Matte, Yarur, Angelini, and Ponce Lerou Command Over 70% of AFP Investments in National Economic Groups",
+          "source": "El Ciudadano",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "Luksic, Solari, Matte, Yarur, Angelini und Ponce Lerou dominieren mit 70,2 % der AFP-Investitionen in nationale Wirtschaftskonzerne",
+          "source": "El Ciudadano",
+          "date": "2026-12-11"
         }
       ]
     },
@@ -100,24 +100,24 @@
       "location": "Kenya · Nairobi",
       "year": 2024,
       "logged": "2024-06-10",
-      "articleCount": 622,
-      "updated": "1w ago",
+      "articleCount": 627,
+      "updated": "1d ago",
       "description": "A youth-led movement against proposed tax measures that ended when the government withdrew the bill.",
       "latestHeadlines": [
+        {
+          "title": "President Ruto accuses Gachagua of sponsoring 2024 Gen Z protests | Chagua | Know | Choose | Vote",
+          "source": "chagua.co.ke",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Ruto Clashes with Gachagua Over Gen Z Deaths in June 2024 Protests | Chagua | Know | Choose | Vote",
+          "source": "chagua.co.ke",
+          "date": "2026-12-10"
+        },
         {
           "title": "Stakeholders seek clarity on police use of force in protest bill",
           "source": "Citizen Digital",
           "date": "2026-12-03"
-        },
-        {
-          "title": "Generation Z protests | Context, Economics, Asia, Africa, Middle East, Latin America, & New York City",
-          "source": "Britannica",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Aftermath Photos: Kenya's youth-led protest movement leaves Ruto fumbling for a response",
-          "source": "Daily Nation",
-          "date": "2026-12-02"
         }
       ]
     }

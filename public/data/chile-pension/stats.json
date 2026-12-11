@@ -283,7 +283,7 @@
     },
     {
       "start": "2019-03-01",
-      "count": 12
+      "count": 13
     },
     {
       "start": "2019-04-01",
@@ -387,7 +387,7 @@
     },
     {
       "start": "2021-05-01",
-      "count": 6
+      "count": 7
     },
     {
       "start": "2021-06-01",
@@ -655,15 +655,15 @@
     },
     {
       "start": "2026-12-01",
-      "count": 7
+      "count": 13
     }
   ],
   "sources": [
     {
       "name": "El Ciudadano",
-      "count": 98,
+      "count": 102,
       "first": "2016-08-10",
-      "last": "2026-12-04"
+      "last": "2026-12-11"
     },
     {
       "name": "The Clinic",
@@ -673,15 +673,15 @@
     },
     {
       "name": "Radio Universidad de Chile",
-      "count": 47,
+      "count": 49,
       "first": "2026-09-16",
-      "last": "2026-12-05"
+      "last": "2026-12-10"
     },
     {
       "name": "La Izquierda Diario",
-      "count": 35,
+      "count": 34,
       "first": "2015-04-23",
-      "last": "2026-11-02"
+      "last": "2026-06-24"
     },
     {
       "name": "DW.com",
@@ -709,9 +709,9 @@
     },
     {
       "name": "La Izquierda Diario Chile",
-      "count": 9,
+      "count": 10,
       "first": "2015-06-19",
-      "last": "2020-07-20"
+      "last": "2026-11-02"
     },
     {
       "name": "SoyChile.cl",
@@ -744,6 +744,12 @@
       "last": "2023-01-19"
     },
     {
+      "name": "Diario La Quinta",
+      "count": 6,
+      "first": "2018-06-01",
+      "last": "2022-02-14"
+    },
+    {
       "name": "El Mostrador",
       "count": 6,
       "first": "2016-07-24",
@@ -766,12 +772,6 @@
       "count": 5,
       "first": "2017-09-05",
       "last": "2025-05-02"
-    },
-    {
-      "name": "Diario La Quinta",
-      "count": 5,
-      "first": "2018-06-01",
-      "last": "2022-02-14"
     },
     {
       "name": "El Desconcierto",
@@ -816,6 +816,12 @@
       "last": "2026-10-15"
     },
     {
+      "name": "Teletrece",
+      "count": 4,
+      "first": "2016-07-30",
+      "last": "2022-03-31"
+    },
+    {
       "name": "VOA - Voice of America English News",
       "count": 4,
       "first": "2017-04-13",
@@ -834,7 +840,7 @@
       "last": "2026-07-29"
     },
     {
-      "name": "Bloomberg",
+      "name": "Bloomberg.com",
       "count": 3,
       "first": "2019-10-26",
       "last": "2026-11-12"
@@ -874,12 +880,6 @@
       "count": 3,
       "first": "2019-10-23",
       "last": "2022-03-12"
-    },
-    {
-      "name": "Teletrece",
-      "count": 3,
-      "first": "2016-07-30",
-      "last": "2022-03-31"
     },
     {
       "name": "The Guardian",
@@ -1945,5 +1945,5 @@
     }
   ],
   "firstDate": "2013-05-01",
-  "lastDate": "2026-12-05"
+  "lastDate": "2026-12-11"
 }

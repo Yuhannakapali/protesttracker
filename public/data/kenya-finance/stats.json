@@ -131,7 +131,7 @@
     },
     {
       "start": "2026-06-01",
-      "count": 212
+      "count": 213
     },
     {
       "start": "2026-07-01",
@@ -147,21 +147,21 @@
     },
     {
       "start": "2026-10-01",
-      "count": 19
+      "count": 20
     },
     {
       "start": "2026-11-01",
-      "count": 27
+      "count": 28
     },
     {
       "start": "2026-12-01",
-      "count": 3
+      "count": 5
     }
   ],
   "sources": [
     {
       "name": "Daily Nation",
-      "count": 78,
+      "count": 79,
       "first": "2024-06-19",
       "last": "2026-12-02"
     },
@@ -220,16 +220,16 @@
       "last": "2026-08-27"
     },
     {
+      "name": "DW.com",
+      "count": 12,
+      "first": "2024-06-21",
+      "last": "2026-06-25"
+    },
+    {
       "name": "The Standard",
       "count": 12,
       "first": "2026-06-22",
       "last": "2026-11-28"
-    },
-    {
-      "name": "DW.com",
-      "count": 11,
-      "first": "2024-06-21",
-      "last": "2026-06-23"
     },
     {
       "name": "Facebook",
@@ -460,6 +460,12 @@
       "last": "2026-06-25"
     },
     {
+      "name": "chagua.co.ke",
+      "count": 2,
+      "first": "2026-12-10",
+      "last": "2026-12-10"
+    },
+    {
       "name": "Channels Television",
       "count": 2,
       "first": "2026-06-25",
@@ -470,6 +476,12 @@
       "count": 2,
       "first": "2024-06-21",
       "last": "2024-06-26"
+    },
+    {
+      "name": "Geeska",
+      "count": 2,
+      "first": "2025-11-10",
+      "last": "2026-10-14"
     },
     {
       "name": "nation.africa",
@@ -652,12 +664,6 @@
       "last": "2026-10-29"
     },
     {
-      "name": "Deutsche Welle",
-      "count": 1,
-      "first": "2026-06-25",
-      "last": "2026-06-25"
-    },
-    {
       "name": "eNCA",
       "count": 1,
       "first": "2026-06-26",
@@ -674,12 +680,6 @@
       "count": 1,
       "first": "2024-06-27",
       "last": "2024-06-27"
-    },
-    {
-      "name": "Geeska",
-      "count": 1,
-      "first": "2025-11-10",
-      "last": "2025-11-10"
     },
     {
       "name": "Global Bar Magazine",
@@ -868,6 +868,12 @@
       "last": "2026-05-27"
     },
     {
+      "name": "Stiftung Wissenschaft und Politik (SWP)",
+      "count": 1,
+      "first": "2026-11-23",
+      "last": "2026-11-23"
+    },
+    {
       "name": "Taipei Times",
       "count": 1,
       "first": "2026-06-27",
@@ -965,5 +971,5 @@
     }
   ],
   "firstDate": "2023-10-20",
-  "lastDate": "2026-12-03"
+  "lastDate": "2026-12-10"
 }
