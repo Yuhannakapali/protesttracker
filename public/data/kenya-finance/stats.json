@@ -131,7 +131,7 @@
     },
     {
       "start": "2026-06-01",
-      "count": 213
+      "count": 217
     },
     {
       "start": "2026-07-01",
@@ -155,13 +155,13 @@
     },
     {
       "start": "2026-12-01",
-      "count": 5
+      "count": 8
     }
   ],
   "sources": [
     {
       "name": "Daily Nation",
-      "count": 79,
+      "count": 82,
       "first": "2024-06-19",
       "last": "2026-12-02"
     },
@@ -173,9 +173,9 @@
     },
     {
       "name": "Citizen Digital",
-      "count": 42,
+      "count": 44,
       "first": "2024-06-22",
-      "last": "2026-12-03"
+      "last": "2026-12-10"
     },
     {
       "name": "BBC",
@@ -191,7 +191,7 @@
     },
     {
       "name": "The EastAfrican",
-      "count": 22,
+      "count": 23,
       "first": "2024-06-18",
       "last": "2026-09-21"
     },
@@ -226,16 +226,16 @@
       "last": "2026-06-25"
     },
     {
-      "name": "The Standard",
-      "count": 12,
-      "first": "2026-06-22",
-      "last": "2026-11-28"
-    },
-    {
       "name": "Facebook",
       "count": 11,
       "first": "2026-04-04",
       "last": "2026-10-21"
+    },
+    {
+      "name": "The Standard",
+      "count": 11,
+      "first": "2026-08-07",
+      "last": "2026-11-28"
     },
     {
       "name": "World Socialist Web Site",
@@ -286,6 +286,12 @@
       "last": "2026-06-25"
     },
     {
+      "name": "standardmedia.co.ke",
+      "count": 6,
+      "first": "2026-04-03",
+      "last": "2026-09-14"
+    },
+    {
       "name": "Capital FM",
       "count": 5,
       "first": "2026-04-21",
@@ -296,12 +302,6 @@
       "count": 5,
       "first": "2024-06-26",
       "last": "2026-06-25"
-    },
-    {
-      "name": "standardmedia.co.ke",
-      "count": 5,
-      "first": "2026-04-03",
-      "last": "2026-09-14"
     },
     {
       "name": "Africanews",
@@ -494,6 +494,12 @@
       "count": 2,
       "first": "2026-03-23",
       "last": "2026-04-15"
+    },
+    {
+      "name": "Sifa FM Kenya",
+      "count": 2,
+      "first": "2026-11-11",
+      "last": "2026-12-11"
     },
     {
       "name": "Techweez",
@@ -856,12 +862,6 @@
       "last": "2026-07-26"
     },
     {
-      "name": "Sifa FM Kenya",
-      "count": 1,
-      "first": "2026-11-11",
-      "last": "2026-11-11"
-    },
-    {
       "name": "Signs Tv",
       "count": 1,
       "first": "2026-05-27",
@@ -971,5 +971,5 @@
     }
   ],
   "firstDate": "2023-10-20",
-  "lastDate": "2026-12-10"
+  "lastDate": "2026-12-11"
 }

@@ -155,7 +155,7 @@
     },
     {
       "start": "2016-07-01",
-      "count": 12
+      "count": 13
     },
     {
       "start": "2016-08-01",
@@ -732,6 +732,12 @@
       "last": "2023-07-16"
     },
     {
+      "name": "El Mostrador",
+      "count": 7,
+      "first": "2016-07-24",
+      "last": "2024-08-17"
+    },
+    {
       "name": "La Tercera",
       "count": 7,
       "first": "2017-07-25",
@@ -748,12 +754,6 @@
       "count": 6,
       "first": "2018-06-01",
       "last": "2022-02-14"
-    },
-    {
-      "name": "El Mostrador",
-      "count": 6,
-      "first": "2016-07-24",
-      "last": "2024-08-17"
     },
     {
       "name": "Americas Quarterly",
@@ -916,12 +916,6 @@
       "count": 2,
       "first": "2026-05-28",
       "last": "2026-07-27"
-    },
-    {
-      "name": "AP News",
-      "count": 2,
-      "first": "2019-11-15",
-      "last": "2025-03-30"
     },
     {
       "name": "APFDigital",
@@ -1110,6 +1104,12 @@
       "last": "2020-01-22"
     },
     {
+      "name": "AP News",
+      "count": 1,
+      "first": "2025-03-30",
+      "last": "2025-03-30"
+    },
+    {
       "name": "Atacama Noticias",
       "count": 1,
       "first": "2019-12-13",
@@ -1192,6 +1192,12 @@
       "count": 1,
       "first": "2022-04-19",
       "last": "2022-04-19"
+    },
+    {
+      "name": "CityNews Toronto",
+      "count": 1,
+      "first": "2019-11-15",
+      "last": "2019-11-15"
     },
     {
       "name": "CN digital",

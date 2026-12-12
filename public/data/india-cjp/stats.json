@@ -187,15 +187,15 @@
     },
     {
       "start": "2026-12-01",
-      "count": 135
+      "count": 137
     }
   ],
   "sources": [
     {
       "name": "The Hindu",
-      "count": 413,
+      "count": 414,
       "first": "2026-06-06",
-      "last": "2026-12-10"
+      "last": "2026-12-12"
     },
     {
       "name": "The Times of India",
@@ -247,7 +247,7 @@
     },
     {
       "name": "ThePrint",
-      "count": 120,
+      "count": 119,
       "first": "2026-06-19",
       "last": "2026-12-09"
     },
@@ -258,16 +258,16 @@
       "last": "2026-12-08"
     },
     {
-      "name": "Deccan Herald",
-      "count": 103,
-      "first": "2026-06-05",
-      "last": "2026-12-10"
-    },
-    {
       "name": "ANI News",
       "count": 102,
       "first": "2026-07-22",
       "last": "2026-12-09"
+    },
+    {
+      "name": "Deccan Herald",
+      "count": 102,
+      "first": "2026-06-05",
+      "last": "2026-12-02"
     },
     {
       "name": "News18",
@@ -307,9 +307,9 @@
     },
     {
       "name": "The Statesman",
-      "count": 49,
+      "count": 50,
       "first": "2026-08-18",
-      "last": "2026-12-08"
+      "last": "2026-12-11"
     },
     {
       "name": "The Week",
@@ -462,16 +462,16 @@
       "last": "2026-12-08"
     },
     {
+      "name": "DT Next",
+      "count": 19,
+      "first": "2026-08-21",
+      "last": "2026-12-11"
+    },
+    {
       "name": "The Guardian",
       "count": 19,
       "first": "2026-05-21",
       "last": "2026-11-24"
-    },
-    {
-      "name": "DT Next",
-      "count": 18,
-      "first": "2026-08-21",
-      "last": "2026-11-28"
     },
     {
       "name": "Inshorts",
@@ -2274,6 +2274,12 @@
       "last": "2026-10-03"
     },
     {
+      "name": "NENow.in",
+      "count": 1,
+      "first": "2026-12-09",
+      "last": "2026-12-09"
+    },
+    {
       "name": "Nepalnews.com",
       "count": 1,
       "first": "2026-10-13",
@@ -2725,5 +2731,5 @@
     }
   ],
   "firstDate": "2023-02-06",
-  "lastDate": "2026-12-11"
+  "lastDate": "2026-12-12"
 }
