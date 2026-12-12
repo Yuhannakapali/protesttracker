@@ -681,7 +681,7 @@
         "2026-12-08",
         "2026-12-09"
       ],
-      "articleCount": 284,
+      "articleCount": 287,
       "firstSeen": "2026-08-31",
       "lastSeen": "2026-12-09",
       "samples": [
@@ -1199,7 +1199,7 @@
         "2026-12-09",
         "2026-12-07"
       ],
-      "articleCount": 212,
+      "articleCount": 214,
       "firstSeen": "2026-09-05",
       "lastSeen": "2026-12-09",
       "samples": [
@@ -2077,7 +2077,9 @@
         "meth",
         "confirm",
         "header",
-        "usa"
+        "usa",
+        "finance",
+        "national"
       ],
       "domains": [
         "blueprint.ng",
@@ -2160,7 +2162,7 @@
         "2026-12-06",
         "2026-12-09"
       ],
-      "articleCount": 460,
+      "articleCount": 467,
       "firstSeen": "2026-08-30",
       "lastSeen": "2026-12-09",
       "samples": [
@@ -3359,7 +3361,8 @@
         "dredging",
         "kogi",
         "river",
-        "joining"
+        "joining",
+        "make"
       ],
       "domains": [
         "nigerianeye.com",
@@ -3450,7 +3453,7 @@
         "2026-12-09",
         "2026-12-07"
       ],
-      "articleCount": 663,
+      "articleCount": 668,
       "firstSeen": "2026-09-02",
       "lastSeen": "2026-12-09",
       "samples": [
@@ -11439,94 +11442,6 @@
         }
       ]
     },
-    "kenya:concerns-consultative-election": {
-      "id": "kenya:concerns-consultative-election",
-      "country": "Kenya",
-      "terms": [
-        "concerns",
-        "consultative",
-        "leaders",
-        "walk",
-        "election",
-        "meeting",
-        "opposition",
-        "iebc",
-        "battle",
-        "bursts",
-        "electoral",
-        "open",
-        "process",
-        "walks",
-        "gachagua",
-        "kalonzo",
-        "sifuna",
-        "talks",
-        "hits"
-      ],
-      "domains": [
-        "kenya-today.com",
-        "standardmedia.co.ke",
-        "the-star.co.ke"
-      ],
-      "daysSeen": [
-        "2026-11-20",
-        "2026-11-21"
-      ],
-      "articleCount": 3,
-      "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21",
-      "samples": [
-        {
-          "title": "Opposition Leaders Walk Out of IEBC Consultative Meeting Over 2027 Election Concerns",
-          "url": "https://kenya-today.com/report-opposition-leaders-walk-out-of-iebc-consultative-meeting-over-2027-election-concerns-30156/",
-          "domain": "kenya-today.com",
-          "date": "2026-11-20"
-        },
-        {
-          "title": "Battle for 2027 electoral process bursts into open as Opposition walks out of IEBC meeting",
-          "url": "https://www.standardmedia.co.ke/article/2001562639/battle-for-2027-electoral-process-bursts-into-open-as-opposition-walks-out-of-iebc-meeting",
-          "domain": "standardmedia.co.ke",
-          "date": "2026-11-20"
-        },
-        {
-          "title": "IEBC hits out at Gachagua , Kalonzo , Sifuna over walkout from 2027 election talks",
-          "url": "https://www.the-star.co.ke/news/2026-11-21-iebc-hits-out-at-opposition-after-talks-walkout",
-          "domain": "the-star.co.ke",
-          "date": "2026-11-21"
-        }
-      ]
-    },
-    "united-kingdom:acts-commit-hears": {
-      "id": "united-kingdom:acts-commit-hears",
-      "country": "United Kingdom",
-      "terms": [
-        "acts",
-        "commit",
-        "hears",
-        "jennifer",
-        "murderer",
-        "propensity",
-        "symond",
-        "towards"
-      ],
-      "domains": [
-        "henleystandard.co.uk"
-      ],
-      "daysSeen": [
-        "2026-11-21"
-      ],
-      "articleCount": 1,
-      "firstSeen": "2026-11-21",
-      "lastSeen": "2026-11-21",
-      "samples": [
-        {
-          "title": "Jennifer Symond murderer was man with  propensity to commit acts of violence towards women , court hears",
-          "url": "https://www.henleystandard.co.uk/news/crime--courts-and-inquests/710891/jennifer-symonds-murderer-was-man-with-propensity-to-commit-acts-of-violence-towards-women-court-hears.html",
-          "domain": "henleystandard.co.uk",
-          "date": "2026-11-21"
-        }
-      ]
-    },
     "indonesia:jalannya-lokasi-ruas": {
       "id": "indonesia:jalannya-lokasi-ruas",
       "country": "Indonesia",
@@ -11772,42 +11687,6 @@
         }
       ]
     },
-    "indonesia:dhuafa-dompet-gaza": {
-      "id": "indonesia:dhuafa-dompet-gaza",
-      "country": "Indonesia",
-      "terms": [
-        "dhuafa",
-        "dompet",
-        "gaza",
-        "kemanusiaan",
-        "kisah",
-        "menembus",
-        "pejuang"
-      ],
-      "domains": [
-        "news.republika.co.id"
-      ],
-      "daysSeen": [
-        "2026-11-21"
-      ],
-      "articleCount": 2,
-      "firstSeen": "2026-11-21",
-      "lastSeen": "2026-11-21",
-      "samples": [
-        {
-          "title": "Kisah Pejuang Kemanusiaan Dompet Dhuafa Menembus Gaza",
-          "url": "https://news.republika.co.id/berita/toukwe328/kisah-pejuang-kemanusiaan-dompet-dhuafa-menembus-gaza",
-          "domain": "news.republika.co.id",
-          "date": "2026-11-21"
-        },
-        {
-          "title": "Kisah Pejuang Kemanusiaan Dompet Dhuafa Menembus Gaza",
-          "url": "https://news.republika.co.id/berita/toukwe328/kisah-pejuang-kemanusiaan-dompet-dhuafa-menembus-gaza",
-          "domain": "news.republika.co.id",
-          "date": "2026-11-21"
-        }
-      ]
-    },
     "indonesia:dekatkan-kaltim-masyarakat": {
       "id": "indonesia:dekatkan-kaltim-masyarakat",
       "country": "Indonesia",
@@ -11930,43 +11809,6 @@
           "url": "https://koran-jakarta.com/2026-11-24/valbury-tutup-roadshow-2026-lewat-inside-the-market-bahas-arah-industri-dan-inovasi-trading-menuju-2027",
           "domain": "koran-jakarta.com",
           "date": "2026-11-24"
-        }
-      ]
-    },
-    "indonesia:antrean-berulang-ketapang": {
-      "id": "indonesia:antrean-berulang-ketapang",
-      "country": "Indonesia",
-      "terms": [
-        "antrean",
-        "berulang",
-        "ketapang",
-        "mengapa",
-        "pelabuhan",
-        "sejak",
-        "september",
-        "terus"
-      ],
-      "domains": [
-        "merdeka.com"
-      ],
-      "daysSeen": [
-        "2026-11-21"
-      ],
-      "articleCount": 2,
-      "firstSeen": "2026-11-21",
-      "lastSeen": "2026-11-21",
-      "samples": [
-        {
-          "title": "Mengapa Antrean Pelabuhan Ketapang Terus Berulang Sejak September ?",
-          "url": "https://www.merdeka.com/uang/read/8339582/mengapa-antrean-pelabuhan-ketapang-terus-berulang-sejak-september",
-          "domain": "merdeka.com",
-          "date": "2026-11-21"
-        },
-        {
-          "title": "Mengapa Antrean Pelabuhan Ketapang Terus Berulang Sejak September ?",
-          "url": "https://www.merdeka.com/uang/read/8339582/mengapa-antrean-pelabuhan-ketapang-terus-berulang-sejak-september",
-          "domain": "merdeka.com",
-          "date": "2026-11-21"
         }
       ]
     },
@@ -21588,6 +21430,37 @@
           "url": "https://kashmirlife.net/briefing-december-6-12-2026-vol-18-issue-37-464010/",
           "domain": "kashmirlife.net",
           "date": "2026-12-07"
+        }
+      ]
+    },
+    "indonesia:bantu-batu-bisa": {
+      "id": "indonesia:bantu-batu-bisa",
+      "country": "Indonesia",
+      "terms": [
+        "bantu",
+        "batu",
+        "bisa",
+        "global",
+        "ladang",
+        "menabur",
+        "pemanasan",
+        "rem"
+      ],
+      "domains": [
+        "cnnindonesia.com"
+      ],
+      "daysSeen": [
+        "2026-12-09"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-09",
+      "lastSeen": "2026-12-09",
+      "samples": [
+        {
+          "title": "Menabur Serbuk Batu di Ladang Bisa Bantu Rem Pemanasan Global",
+          "url": "https://www.cnnindonesia.com/teknologi/20261209124335-641-1436696/menabur-serbuk-batu-di-ladang-bisa-bantu-rem-pemanasan-global",
+          "domain": "cnnindonesia.com",
+          "date": "2026-12-09"
         }
       ]
     }
