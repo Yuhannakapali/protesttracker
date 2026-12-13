@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T09:11:43.510Z",
+  "lastUpdated": "2026-12-13T01:49:31.629Z",
   "movements": [
     {
       "id": "india-cjp",
@@ -10,8 +10,8 @@
       "location": "India · Delhi & NCR",
       "year": 2026,
       "logged": "2026-05-20",
-      "articleCount": 4929,
-      "updated": "9h ago",
+      "articleCount": 4930,
+      "updated": "1d ago",
       "description": "A youth-led movement over exam scandals and graduate unemployment, centred on Delhi.",
       "latestHeadlines": [
         {
@@ -25,8 +25,8 @@
           "date": "2026-12-11"
         },
         {
-          "title": "CJP leaders seek return of phones seized in Jantar Mantar case, allege possible evidence planting",
-          "source": "DT Next",
+          "title": "CJP warns of statewide stir in Maharashtra, seeks drought relief, crop insurance payments, loan waiver",
+          "source": "The New Indian Express",
           "date": "2026-12-11"
         }
       ]
@@ -40,10 +40,15 @@
       "location": "Nigeria · Lagos & Abuja",
       "year": 2026,
       "logged": "2026-07-15",
-      "articleCount": 1173,
+      "articleCount": 1174,
       "updated": "1d ago",
       "description": "Demonstrations over rising fuel prices and the cost of living following changes to fuel subsidies.",
       "latestHeadlines": [
+        {
+          "title": "Atiku Promises Economic Reforms, Fuel Subsidy Removal At ADC Rally In Rivers",
+          "source": "Channels Television",
+          "date": "2026-12-12"
+        },
         {
           "title": "Petrol prices drop as Nigerian depots reduce rates amid falling global oil prices",
           "source": "Daily Post Nigeria",
@@ -53,25 +58,20 @@
           "title": "Airlines seek fuel subsidy, warn of looming financial crisis",
           "source": "Vanguard",
           "date": "2026-12-10"
-        },
-        {
-          "title": "2027: Atiku vows to tackle hardship, insecurity",
-          "source": "Vanguard",
-          "date": "2026-12-10"
         }
       ]
     },
     {
       "id": "chile-pension",
       "name": "Pension Reform Protests",
-      "status": "Escalating",
+      "status": "Active",
       "active": true,
       "region": "Americas",
       "location": "Chile · Santiago",
       "year": 2025,
       "logged": "2025-09-15",
       "articleCount": 649,
-      "updated": "1d ago",
+      "updated": "2d ago",
       "description": "A campaign calling for changes to the country's privately managed pension system.",
       "latestHeadlines": [
         {
@@ -100,24 +100,24 @@
       "location": "Kenya · Nairobi",
       "year": 2024,
       "logged": "2024-06-10",
-      "articleCount": 634,
+      "articleCount": 637,
       "updated": "1d ago",
       "description": "A youth-led movement against proposed tax measures that ended when the government withdrew the bill.",
       "latestHeadlines": [
         {
+          "title": "President Ruto: We must confront the painful events of the Gen Z protests in 2024",
+          "source": "Daily Nation",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "Ruto lists unga, jobs and education as key 2027 election issues",
+          "source": "Capital FM",
+          "date": "2026-12-12"
+        },
+        {
           "title": "Ruto accuses Gachagua of financing Gen Z protests as Kindiki joins attack on former DP",
           "source": "Sifa FM Kenya",
           "date": "2026-12-11"
-        },
-        {
-          "title": "President Ruto accuses Gachagua of sponsoring 2024 Gen Z protests",
-          "source": "Citizen Digital",
-          "date": "2026-12-10"
-        },
-        {
-          "title": "President Ruto accuses Gachagua of sponsoring 2024 Gen Z protests | Chagua | Know | Choose | Vote",
-          "source": "chagua.co.ke",
-          "date": "2026-12-10"
         }
       ]
     }

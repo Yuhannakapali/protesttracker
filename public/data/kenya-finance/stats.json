@@ -131,7 +131,7 @@
     },
     {
       "start": "2026-06-01",
-      "count": 217
+      "count": 218
     },
     {
       "start": "2026-07-01",
@@ -155,15 +155,15 @@
     },
     {
       "start": "2026-12-01",
-      "count": 8
+      "count": 10
     }
   ],
   "sources": [
     {
       "name": "Daily Nation",
-      "count": 82,
+      "count": 84,
       "first": "2024-06-19",
-      "last": "2026-12-02"
+      "last": "2026-12-12"
     },
     {
       "name": "People Daily",
@@ -280,6 +280,12 @@
       "last": "2026-08-28"
     },
     {
+      "name": "Capital FM",
+      "count": 6,
+      "first": "2026-04-21",
+      "last": "2026-12-12"
+    },
+    {
       "name": "RFI",
       "count": 6,
       "first": "2024-06-26",
@@ -290,12 +296,6 @@
       "count": 6,
       "first": "2026-04-03",
       "last": "2026-09-14"
-    },
-    {
-      "name": "Capital FM",
-      "count": 5,
-      "first": "2026-04-21",
-      "last": "2026-11-09"
     },
     {
       "name": "France 24",
@@ -971,5 +971,5 @@
     }
   ],
   "firstDate": "2023-10-20",
-  "lastDate": "2026-12-11"
+  "lastDate": "2026-12-12"
 }
