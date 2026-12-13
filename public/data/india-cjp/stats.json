@@ -187,15 +187,15 @@
     },
     {
       "start": "2026-12-01",
-      "count": 137
+      "count": 140
     }
   ],
   "sources": [
     {
       "name": "The Hindu",
-      "count": 414,
+      "count": 415,
       "first": "2026-06-06",
-      "last": "2026-12-12"
+      "last": "2026-12-13"
     },
     {
       "name": "The Times of India",
@@ -253,21 +253,21 @@
     },
     {
       "name": "The Economic Times",
-      "count": 113,
+      "count": 112,
       "first": "2026-06-06",
       "last": "2026-12-08"
+    },
+    {
+      "name": "Deccan Herald",
+      "count": 104,
+      "first": "2026-06-05",
+      "last": "2026-12-10"
     },
     {
       "name": "ANI News",
       "count": 102,
       "first": "2026-07-22",
       "last": "2026-12-09"
-    },
-    {
-      "name": "Deccan Herald",
-      "count": 102,
-      "first": "2026-06-05",
-      "last": "2026-12-02"
     },
     {
       "name": "News18",
@@ -882,6 +882,12 @@
       "last": "2026-10-11"
     },
     {
+      "name": "Oherald",
+      "count": 5,
+      "first": "2026-10-20",
+      "last": "2026-12-13"
+    },
+    {
       "name": "Oneindia",
       "count": 5,
       "first": "2026-08-22",
@@ -1054,12 +1060,6 @@
       "count": 4,
       "first": "2026-08-17",
       "last": "2026-08-24"
-    },
-    {
-      "name": "Oherald",
-      "count": 4,
-      "first": "2026-10-20",
-      "last": "2026-11-19"
     },
     {
       "name": "prameyanews.com",
@@ -1432,6 +1432,12 @@
       "count": 2,
       "first": "2026-10-12",
       "last": "2026-10-14"
+    },
+    {
+      "name": "Howl.Link",
+      "count": 2,
+      "first": "2026-12-08",
+      "last": "2026-12-12"
     },
     {
       "name": "Hub News",
@@ -2004,12 +2010,6 @@
       "last": "2026-08-21"
     },
     {
-      "name": "Howl.Link",
-      "count": 1,
-      "first": "2026-12-08",
-      "last": "2026-12-08"
-    },
-    {
       "name": "https://dailyasianage.com/",
       "count": 1,
       "first": "2026-10-04",
@@ -2332,12 +2332,6 @@
       "count": 1,
       "first": "2026-10-07",
       "last": "2026-10-07"
-    },
-    {
-      "name": "Press Trust of India",
-      "count": 1,
-      "first": "2026-12-10",
-      "last": "2026-12-10"
     },
     {
       "name": "PUNE PULSE",
@@ -2731,5 +2725,5 @@
     }
   ],
   "firstDate": "2023-02-06",
-  "lastDate": "2026-12-12"
+  "lastDate": "2026-12-13"
 }

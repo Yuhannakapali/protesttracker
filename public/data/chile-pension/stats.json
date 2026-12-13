@@ -491,7 +491,7 @@
     },
     {
       "start": "2023-07-01",
-      "count": 5
+      "count": 6
     },
     {
       "start": "2023-08-01",
@@ -679,7 +679,7 @@
     },
     {
       "name": "La Izquierda Diario",
-      "count": 33,
+      "count": 32,
       "first": "2015-04-23",
       "last": "2026-06-24"
     },
@@ -690,16 +690,16 @@
       "last": "2025-09-14"
     },
     {
+      "name": "La Izquierda Diario Chile",
+      "count": 12,
+      "first": "2015-06-19",
+      "last": "2026-11-02"
+    },
+    {
       "name": "Infobae",
       "count": 11,
       "first": "2017-11-28",
       "last": "2025-12-04"
-    },
-    {
-      "name": "La Izquierda Diario Chile",
-      "count": 11,
-      "first": "2015-06-19",
-      "last": "2026-11-02"
     },
     {
       "name": "Al Jazeera",
@@ -726,6 +726,12 @@
       "last": "2026-08-05"
     },
     {
+      "name": "La Tercera",
+      "count": 8,
+      "first": "2017-07-25",
+      "last": "2025-01-15"
+    },
+    {
       "name": "Universidad de Chile",
       "count": 8,
       "first": "2017-04-22",
@@ -736,12 +742,6 @@
       "count": 7,
       "first": "2016-07-24",
       "last": "2024-08-17"
-    },
-    {
-      "name": "La Tercera",
-      "count": 7,
-      "first": "2017-07-25",
-      "last": "2025-01-15"
     },
     {
       "name": "BioBioChile",
