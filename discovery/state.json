@@ -11561,46 +11561,6 @@
         }
       ]
     },
-    "indonesia:dekatkan-kaltim-masyarakat": {
-      "id": "indonesia:dekatkan-kaltim-masyarakat",
-      "country": "Indonesia",
-      "terms": [
-        "dekatkan",
-        "kaltim",
-        "masyarakat",
-        "peternakan",
-        "sektor"
-      ],
-      "domains": [
-        "koran-jakarta.com"
-      ],
-      "daysSeen": [
-        "2026-11-23"
-      ],
-      "articleCount": 3,
-      "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
-      "samples": [
-        {
-          "title": "Kaltim Dekatkan Sektor Peternakan ke Masyarakat",
-          "url": "https://koran-jakarta.com/2026-11-24/kaltim-dekatkan-sektor-peternakan-ke-masyarakat",
-          "domain": "koran-jakarta.com",
-          "date": "2026-11-23"
-        },
-        {
-          "title": "Kaltim Dekatkan Sektor Peternakan ke Masyarakat",
-          "url": "https://koran-jakarta.com/2026-11-24/kaltim-dekatkan-sektor-peternakan-ke-masyarakat",
-          "domain": "koran-jakarta.com",
-          "date": "2026-11-23"
-        },
-        {
-          "title": "Kaltim Dekatkan Sektor Peternakan ke Masyarakat",
-          "url": "https://koran-jakarta.com/2026-11-24/kaltim-dekatkan-sektor-peternakan-ke-masyarakat",
-          "domain": "koran-jakarta.com",
-          "date": "2026-11-23"
-        }
-      ]
-    },
     "indonesia:dituntaskan-jlnt-mangkrak": {
       "id": "indonesia:dituntaskan-jlnt-mangkrak",
       "country": "Indonesia",
@@ -12072,36 +12032,6 @@
         }
       ]
     },
-    "south-africa:clean-dakar-morocco": {
-      "id": "south-africa:clean-dakar-morocco",
-      "country": "South Africa",
-      "terms": [
-        "clean",
-        "dakar",
-        "morocco",
-        "run",
-        "team",
-        "through",
-        "toyota"
-      ],
-      "domains": [
-        "roadsafety.co.za"
-      ],
-      "daysSeen": [
-        "2026-11-23"
-      ],
-      "articleCount": 1,
-      "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
-      "samples": [
-        {
-          "title": "Clean run for Toyota SA Dakar team through Stage 2 of the Morocco Rally",
-          "url": "https://www.roadsafety.co.za/2015-10/clean-run-for-toyota-sa-dakar-team-through-stage-2-of-the-morocco-rally/",
-          "domain": "roadsafety.co.za",
-          "date": "2026-11-23"
-        }
-      ]
-    },
     "south-africa:anc-calland-coalition": {
       "id": "south-africa:anc-calland-coalition",
       "country": "South Africa",
@@ -12509,37 +12439,6 @@
           "url": "https://www.politicsweb.co.za/news/the-shifting-sands-of-cape-self-determination",
           "domain": "politicsweb.co.za",
           "date": "2026-11-26"
-        }
-      ]
-    },
-    "south-africa:huang-huge-jensen": {
-      "id": "south-africa:huang-huge-jensen",
-      "country": "South Africa",
-      "terms": [
-        "huang",
-        "huge",
-        "jensen",
-        "nvidia",
-        "reinstatement",
-        "sparks",
-        "street",
-        "wall"
-      ],
-      "domains": [
-        "africaleader.com"
-      ],
-      "daysSeen": [
-        "2026-11-23"
-      ],
-      "articleCount": 1,
-      "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
-      "samples": [
-        {
-          "title": "Jensen Huang reinstatement at Nvidia sparks huge Wall Street rally",
-          "url": "http://www.africaleader.com/news/279451118/jensen-huang-s-reinstatement-at-nvidia-sparks-huge-wall-street-rally",
-          "domain": "africaleader.com",
-          "date": "2026-11-23"
         }
       ]
     },
@@ -18264,35 +18163,6 @@
         }
       ]
     },
-    "united-kingdom:album-folk-johnson": {
-      "id": "united-kingdom:album-folk-johnson",
-      "country": "United Kingdom",
-      "terms": [
-        "folk",
-        "johnson",
-        "reviews",
-        "steve",
-        "album",
-        "november"
-      ],
-      "domains": [
-        "morningstaronline.co.uk"
-      ],
-      "daysSeen": [
-        "2026-11-23"
-      ],
-      "articleCount": 1,
-      "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
-      "samples": [
-        {
-          "title": "Folk album reviews with Steve Johnson : November 23 , 2026",
-          "url": "https://morningstaronline.co.uk/article/folk-album-reviews-steve-johnson-november-23",
-          "domain": "morningstaronline.co.uk",
-          "date": "2026-11-23"
-        }
-      ]
-    },
     "united-kingdom:alone-crate-dark": {
       "id": "united-kingdom:alone-crate-dark",
       "country": "United Kingdom",
@@ -21267,10 +21137,16 @@
       "daysSeen": [
         "2026-12-09"
       ],
-      "articleCount": 1,
+      "articleCount": 2,
       "firstSeen": "2026-12-09",
       "lastSeen": "2026-12-09",
       "samples": [
+        {
+          "title": "Menabur Serbuk Batu di Ladang Bisa Bantu Rem Pemanasan Global",
+          "url": "https://www.cnnindonesia.com/teknologi/20261209124335-641-1436696/menabur-serbuk-batu-di-ladang-bisa-bantu-rem-pemanasan-global",
+          "domain": "cnnindonesia.com",
+          "date": "2026-12-09"
+        },
         {
           "title": "Menabur Serbuk Batu di Ladang Bisa Bantu Rem Pemanasan Global",
           "url": "https://www.cnnindonesia.com/teknologi/20261209124335-641-1436696/menabur-serbuk-batu-di-ladang-bisa-bantu-rem-pemanasan-global",
