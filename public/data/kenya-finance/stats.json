@@ -131,7 +131,7 @@
     },
     {
       "start": "2026-06-01",
-      "count": 220
+      "count": 221
     },
     {
       "start": "2026-07-01",
@@ -161,7 +161,7 @@
   "sources": [
     {
       "name": "Daily Nation",
-      "count": 85,
+      "count": 86,
       "first": "2024-06-19",
       "last": "2026-12-12"
     },
@@ -209,7 +209,7 @@
     },
     {
       "name": "The Star, Kenya",
-      "count": 19,
+      "count": 18,
       "first": "2026-05-25",
       "last": "2026-11-23"
     },
@@ -268,6 +268,12 @@
       "last": "2026-11-29"
     },
     {
+      "name": "standardmedia.co.ke",
+      "count": 7,
+      "first": "2026-04-03",
+      "last": "2026-09-14"
+    },
+    {
       "name": "The Conversation",
       "count": 7,
       "first": "2024-06-22",
@@ -290,12 +296,6 @@
       "count": 6,
       "first": "2024-06-26",
       "last": "2026-06-25"
-    },
-    {
-      "name": "standardmedia.co.ke",
-      "count": 6,
-      "first": "2026-04-03",
-      "last": "2026-09-14"
     },
     {
       "name": "France 24",
