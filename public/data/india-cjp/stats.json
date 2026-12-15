@@ -179,7 +179,7 @@
     },
     {
       "start": "2026-10-01",
-      "count": 2701
+      "count": 2702
     },
     {
       "start": "2026-11-01",
@@ -187,7 +187,7 @@
     },
     {
       "start": "2026-12-01",
-      "count": 142
+      "count": 150
     }
   ],
   "sources": [
@@ -211,13 +211,13 @@
     },
     {
       "name": "Hindustan Times",
-      "count": 226,
+      "count": 227,
       "first": "2026-06-06",
-      "last": "2026-12-10"
+      "last": "2026-12-15"
     },
     {
       "name": "The New Indian Express",
-      "count": 225,
+      "count": 226,
       "first": "2026-07-22",
       "last": "2026-12-11"
     },
@@ -235,9 +235,9 @@
     },
     {
       "name": "Telegraph India",
-      "count": 156,
+      "count": 157,
       "first": "2026-07-18",
-      "last": "2026-12-09"
+      "last": "2026-12-14"
     },
     {
       "name": "Rediff",
@@ -247,9 +247,9 @@
     },
     {
       "name": "ThePrint",
-      "count": 119,
+      "count": 121,
       "first": "2026-06-19",
-      "last": "2026-12-09"
+      "last": "2026-12-15"
     },
     {
       "name": "The Economic Times",
@@ -259,9 +259,9 @@
     },
     {
       "name": "Deccan Herald",
-      "count": 104,
+      "count": 105,
       "first": "2026-06-05",
-      "last": "2026-12-10"
+      "last": "2026-12-14"
     },
     {
       "name": "ANI News",
@@ -379,9 +379,9 @@
     },
     {
       "name": "BBC",
-      "count": 30,
+      "count": 31,
       "first": "2026-05-21",
-      "last": "2026-11-24"
+      "last": "2026-12-15"
     },
     {
       "name": "The Federal",
@@ -1746,6 +1746,12 @@
       "last": "2026-07-27"
     },
     {
+      "name": "BOOM Fact Check",
+      "count": 1,
+      "first": "2026-12-14",
+      "last": "2026-12-14"
+    },
+    {
       "name": "Britannica",
       "count": 1,
       "first": "2026-10-23",
@@ -2086,6 +2092,12 @@
       "count": 1,
       "first": "2026-10-23",
       "last": "2026-10-23"
+    },
+    {
+      "name": "International Bar Association | IBA",
+      "count": 1,
+      "first": "2026-12-11",
+      "last": "2026-12-11"
     },
     {
       "name": "International Service for Human Rights",
@@ -2731,5 +2743,5 @@
     }
   ],
   "firstDate": "2023-02-06",
-  "lastDate": "2026-12-13"
+  "lastDate": "2026-12-15"
 }
