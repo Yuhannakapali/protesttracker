@@ -179,7 +179,7 @@
     },
     {
       "start": "2026-10-01",
-      "count": 2703
+      "count": 2704
     },
     {
       "start": "2026-11-01",
@@ -187,7 +187,7 @@
     },
     {
       "start": "2026-12-01",
-      "count": 194
+      "count": 198
     }
   ],
   "sources": [
@@ -265,9 +265,9 @@
     },
     {
       "name": "ANI News",
-      "count": 103,
+      "count": 104,
       "first": "2026-07-22",
-      "last": "2026-12-11"
+      "last": "2026-12-16"
     },
     {
       "name": "News18",
@@ -420,16 +420,16 @@
       "last": "2026-12-15"
     },
     {
+      "name": "Bar and Bench",
+      "count": 22,
+      "first": "2026-08-07",
+      "last": "2026-12-16"
+    },
+    {
       "name": "WION",
       "count": 22,
       "first": "2026-07-23",
       "last": "2026-10-22"
-    },
-    {
-      "name": "Bar and Bench",
-      "count": 21,
-      "first": "2026-08-07",
-      "last": "2026-12-10"
     },
     {
       "name": "OpIndia",
@@ -492,6 +492,12 @@
       "last": "2026-11-06"
     },
     {
+      "name": "Reuters Connect",
+      "count": 17,
+      "first": "2026-08-29",
+      "last": "2026-12-09"
+    },
+    {
       "name": "LawChakra",
       "count": 16,
       "first": "2026-09-10",
@@ -502,12 +508,6 @@
       "count": 16,
       "first": "2026-09-28",
       "last": "2026-12-09"
-    },
-    {
-      "name": "Reuters Connect",
-      "count": 16,
-      "first": "2026-08-29",
-      "last": "2026-12-05"
     },
     {
       "name": "NewsBytes",
@@ -576,6 +576,12 @@
       "last": "2026-11-19"
     },
     {
+      "name": "CNBC TV18",
+      "count": 12,
+      "first": "2026-07-30",
+      "last": "2026-11-25"
+    },
+    {
       "name": "Facebook",
       "count": 12,
       "first": "2026-07-21",
@@ -604,12 +610,6 @@
       "count": 11,
       "first": "2026-08-10",
       "last": "2026-10-22"
-    },
-    {
-      "name": "CNBC TV18",
-      "count": 11,
-      "first": "2026-07-30",
-      "last": "2026-11-25"
     },
     {
       "name": "Dawn",
@@ -1410,6 +1410,12 @@
       "last": "2026-10-21"
     },
     {
+      "name": "dandc.eu",
+      "count": 2,
+      "first": "2026-07-06",
+      "last": "2026-12-01"
+    },
+    {
       "name": "Dubai Eye 103.8",
       "count": 2,
       "first": "2026-10-02",
@@ -1828,12 +1834,6 @@
       "count": 1,
       "first": "2026-10-02",
       "last": "2026-10-02"
-    },
-    {
-      "name": "dandc.eu",
-      "count": 1,
-      "first": "2026-07-06",
-      "last": "2026-07-06"
     },
     {
       "name": "Democracy Now!",
