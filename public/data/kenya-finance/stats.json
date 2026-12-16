@@ -131,7 +131,7 @@
     },
     {
       "start": "2026-06-01",
-      "count": 222
+      "count": 226
     },
     {
       "start": "2026-07-01",
@@ -155,13 +155,13 @@
     },
     {
       "start": "2026-12-01",
-      "count": 12
+      "count": 13
     }
   ],
   "sources": [
     {
       "name": "Daily Nation",
-      "count": 87,
+      "count": 89,
       "first": "2024-06-19",
       "last": "2026-12-12"
     },
@@ -197,7 +197,7 @@
     },
     {
       "name": "The Eastleigh Voice",
-      "count": 22,
+      "count": 23,
       "first": "2024-07-03",
       "last": "2026-12-14"
     },
@@ -298,6 +298,12 @@
       "last": "2026-06-25"
     },
     {
+      "name": "Business Daily",
+      "count": 5,
+      "first": "2024-06-18",
+      "last": "2026-06-04"
+    },
+    {
       "name": "France 24",
       "count": 5,
       "first": "2024-06-26",
@@ -308,12 +314,6 @@
       "count": 4,
       "first": "2024-08-13",
       "last": "2026-06-25"
-    },
-    {
-      "name": "Business Daily",
-      "count": 4,
-      "first": "2024-06-18",
-      "last": "2026-06-04"
     },
     {
       "name": "CNN",
@@ -344,6 +344,12 @@
       "count": 4,
       "first": "2024-06-24",
       "last": "2026-01-05"
+    },
+    {
+      "name": "Livenow Africa",
+      "count": 4,
+      "first": "2026-08-03",
+      "last": "2026-12-11"
     },
     {
       "name": "Modern Ghana",
@@ -410,12 +416,6 @@
       "count": 3,
       "first": "2026-04-24",
       "last": "2026-06-25"
-    },
-    {
-      "name": "Livenow Africa",
-      "count": 3,
-      "first": "2026-08-03",
-      "last": "2026-10-01"
     },
     {
       "name": "MalindiKenya.net",
@@ -544,7 +544,7 @@
       "last": "2026-09-12"
     },
     {
-      "name": "5050 Markets Kenya",
+      "name": "5050 Markets",
       "count": 1,
       "first": "2026-11-23",
       "last": "2026-11-23"

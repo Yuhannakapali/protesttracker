@@ -823,7 +823,7 @@
     },
     {
       "start": "2026-11-01",
-      "count": 85
+      "count": 87
     },
     {
       "start": "2026-12-01",
@@ -857,7 +857,7 @@
     },
     {
       "name": "Vanguard News",
-      "count": 56,
+      "count": 55,
       "first": "2012-03-08",
       "last": "2026-12-02"
     },
@@ -875,9 +875,9 @@
     },
     {
       "name": "Punch Newspapers",
-      "count": 38,
+      "count": 40,
       "first": "2020-09-04",
-      "last": "2026-10-20"
+      "last": "2026-11-13"
     },
     {
       "name": "Premium Times",
@@ -1042,12 +1042,6 @@
       "last": "2024-06-03"
     },
     {
-      "name": "Head Topics",
-      "count": 5,
-      "first": "2026-08-28",
-      "last": "2026-11-13"
-    },
-    {
       "name": "Politics Nigeria",
       "count": 5,
       "first": "2026-09-23",
@@ -1070,6 +1064,12 @@
       "count": 4,
       "first": "2026-02-03",
       "last": "2026-10-20"
+    },
+    {
+      "name": "Head Topics",
+      "count": 4,
+      "first": "2026-08-28",
+      "last": "2026-11-09"
     },
     {
       "name": "News Agency of Nigeria",
@@ -1220,6 +1220,12 @@
       "count": 2,
       "first": "2026-09-17",
       "last": "2026-10-07"
+    },
+    {
+      "name": "Nigerian NewsDirect",
+      "count": 2,
+      "first": "2026-09-23",
+      "last": "2026-10-15"
     },
     {
       "name": "Per Second News",
@@ -1414,6 +1420,12 @@
       "last": "2026-10-13"
     },
     {
+      "name": "Daily Nigerian",
+      "count": 1,
+      "first": "2026-11-09",
+      "last": "2026-11-09"
+    },
+    {
       "name": "DAILY TIMES Nigeria",
       "count": 1,
       "first": "2023-08-14",
@@ -1550,12 +1562,6 @@
       "count": 1,
       "first": "2026-10-21",
       "last": "2026-10-21"
-    },
-    {
-      "name": "Nigerian NewsDirect",
-      "count": 1,
-      "first": "2026-09-23",
-      "last": "2026-09-23"
     },
     {
       "name": "OsunDefender",
