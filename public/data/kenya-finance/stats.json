@@ -155,7 +155,7 @@
     },
     {
       "start": "2026-12-01",
-      "count": 13
+      "count": 14
     }
   ],
   "sources": [
@@ -262,6 +262,12 @@
       "last": "2024-12-30"
     },
     {
+      "name": "Capital FM",
+      "count": 7,
+      "first": "2026-04-21",
+      "last": "2026-12-16"
+    },
+    {
       "name": "Capital FM Africa",
       "count": 7,
       "first": "2026-04-20",
@@ -284,12 +290,6 @@
       "count": 6,
       "first": "2025-07-09",
       "last": "2026-08-28"
-    },
-    {
-      "name": "Capital FM",
-      "count": 6,
-      "first": "2026-04-21",
-      "last": "2026-12-12"
     },
     {
       "name": "RFI",
@@ -965,5 +965,5 @@
     }
   ],
   "firstDate": "2023-10-20",
-  "lastDate": "2026-12-15"
+  "lastDate": "2026-12-16"
 }
