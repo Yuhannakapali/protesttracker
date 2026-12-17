@@ -819,7 +819,7 @@
     },
     {
       "start": "2026-10-01",
-      "count": 246
+      "count": 247
     },
     {
       "start": "2026-11-01",
@@ -833,7 +833,7 @@
   "sources": [
     {
       "name": "Daily Post Nigeria",
-      "count": 149,
+      "count": 150,
       "first": "2012-01-05",
       "last": "2026-12-16"
     },
@@ -898,16 +898,16 @@
       "last": "2026-11-09"
     },
     {
+      "name": "Business News Nigeria",
+      "count": 25,
+      "first": "2022-01-15",
+      "last": "2026-11-09"
+    },
+    {
       "name": "TheCable",
       "count": 25,
       "first": "2020-09-15",
       "last": "2026-10-22"
-    },
-    {
-      "name": "Business News Nigeria",
-      "count": 24,
-      "first": "2022-01-15",
-      "last": "2026-11-09"
     },
     {
       "name": "PM News Nigeria",
@@ -929,7 +929,7 @@
     },
     {
       "name": "Businessday NG",
-      "count": 18,
+      "count": 17,
       "first": "2020-10-02",
       "last": "2026-05-13"
     },
@@ -976,6 +976,12 @@
       "last": "2026-11-09"
     },
     {
+      "name": "Legit.ng",
+      "count": 9,
+      "first": "2024-08-11",
+      "last": "2025-09-16"
+    },
+    {
       "name": "Nigeria Labour Congress (NLC)",
       "count": 9,
       "first": "2020-09-22",
@@ -988,22 +994,10 @@
       "last": "2026-12-05"
     },
     {
-      "name": "Legit.ng",
-      "count": 8,
-      "first": "2024-08-11",
-      "last": "2024-11-05"
-    },
-    {
       "name": "Peoples Gazette Nigeria",
       "count": 8,
       "first": "2024-10-09",
       "last": "2026-11-09"
-    },
-    {
-      "name": "Legit News",
-      "count": 7,
-      "first": "2022-01-02",
-      "last": "2025-09-16"
     },
     {
       "name": "The Guardian",
@@ -1016,6 +1010,12 @@
       "count": 6,
       "first": "2023-07-31",
       "last": "2026-10-05"
+    },
+    {
+      "name": "Legit News",
+      "count": 6,
+      "first": "2022-01-02",
+      "last": "2025-06-25"
     },
     {
       "name": "Reuters",
