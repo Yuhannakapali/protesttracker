@@ -819,7 +819,7 @@
     },
     {
       "start": "2026-10-01",
-      "count": 247
+      "count": 248
     },
     {
       "start": "2026-11-01",
@@ -827,7 +827,7 @@
     },
     {
       "start": "2026-12-01",
-      "count": 30
+      "count": 31
     }
   ],
   "sources": [
@@ -857,15 +857,15 @@
     },
     {
       "name": "Vanguard News",
-      "count": 57,
+      "count": 58,
       "first": "2012-03-08",
       "last": "2026-12-02"
     },
     {
       "name": "Premium Times Nigeria",
-      "count": 51,
+      "count": 50,
       "first": "2013-04-18",
-      "last": "2026-10-20"
+      "last": "2026-09-30"
     },
     {
       "name": "BBC",
@@ -940,12 +940,6 @@
       "last": "2026-10-21"
     },
     {
-      "name": "THISDAYLIVE",
-      "count": 15,
-      "first": "2023-01-26",
-      "last": "2026-11-10"
-    },
-    {
       "name": "Al Jazeera",
       "count": 14,
       "first": "2012-01-04",
@@ -959,13 +953,19 @@
     },
     {
       "name": "LEADERSHIP Newspapers",
-      "count": 13,
+      "count": 14,
       "first": "2023-07-28",
-      "last": "2026-11-18"
+      "last": "2026-12-08"
+    },
+    {
+      "name": "THISDAYLIVE",
+      "count": 14,
+      "first": "2023-01-26",
+      "last": "2026-11-10"
     },
     {
       "name": "TVC News",
-      "count": 11,
+      "count": 12,
       "first": "2018-09-27",
       "last": "2026-12-02"
     },
@@ -988,16 +988,16 @@
       "last": "2026-06-03"
     },
     {
+      "name": "Peoples Gazette Nigeria",
+      "count": 9,
+      "first": "2024-10-09",
+      "last": "2026-11-09"
+    },
+    {
       "name": "Sahara Reporters",
       "count": 9,
       "first": "2020-09-10",
       "last": "2026-12-05"
-    },
-    {
-      "name": "Peoples Gazette Nigeria",
-      "count": 8,
-      "first": "2024-10-09",
-      "last": "2026-11-09"
     },
     {
       "name": "The Guardian",
