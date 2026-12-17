@@ -179,7 +179,7 @@
     },
     {
       "start": "2026-10-01",
-      "count": 2706
+      "count": 2708
     },
     {
       "start": "2026-11-01",
@@ -187,7 +187,7 @@
     },
     {
       "start": "2026-12-01",
-      "count": 202
+      "count": 203
     }
   ],
   "sources": [
@@ -217,13 +217,13 @@
     },
     {
       "name": "The New Indian Express",
-      "count": 229,
+      "count": 230,
       "first": "2026-07-22",
       "last": "2026-12-16"
     },
     {
       "name": "The Indian Express",
-      "count": 194,
+      "count": 195,
       "first": "2026-07-24",
       "last": "2026-12-16"
     },
@@ -2050,6 +2050,12 @@
       "count": 1,
       "first": "2026-10-13",
       "last": "2026-10-13"
+    },
+    {
+      "name": "HW News English",
+      "count": 1,
+      "first": "2026-10-02",
+      "last": "2026-10-02"
     },
     {
       "name": "Hyderabad Mail",
