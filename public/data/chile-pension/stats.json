@@ -163,7 +163,7 @@
     },
     {
       "start": "2016-09-01",
-      "count": 4
+      "count": 5
     },
     {
       "start": "2016-10-01",
@@ -655,7 +655,7 @@
     },
     {
       "start": "2026-12-01",
-      "count": 14
+      "count": 15
     }
   ],
   "sources": [
@@ -673,19 +673,19 @@
     },
     {
       "name": "Radio Universidad de Chile",
-      "count": 49,
+      "count": 50,
       "first": "2026-09-16",
-      "last": "2026-12-10"
+      "last": "2026-12-16"
     },
     {
       "name": "La Izquierda Diario",
-      "count": 29,
+      "count": 30,
       "first": "2015-04-23",
       "last": "2026-06-24"
     },
     {
       "name": "La Izquierda Diario Chile",
-      "count": 15,
+      "count": 14,
       "first": "2015-06-19",
       "last": "2026-11-02"
     },
@@ -912,6 +912,12 @@
       "last": "2019-11-25"
     },
     {
+      "name": "www.diarioeldia.cl",
+      "count": 3,
+      "first": "2016-09-04",
+      "last": "2019-03-21"
+    },
+    {
       "name": "ADN Radio",
       "count": 2,
       "first": "2014-04-23",
@@ -940,12 +946,6 @@
       "count": 2,
       "first": "2025-03-31",
       "last": "2026-11-17"
-    },
-    {
-      "name": "diarioeldia.cl",
-      "count": 2,
-      "first": "2018-04-19",
-      "last": "2019-03-21"
     },
     {
       "name": "El Miércoles Digital",
