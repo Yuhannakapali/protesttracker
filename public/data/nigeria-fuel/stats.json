@@ -827,21 +827,21 @@
     },
     {
       "start": "2026-12-01",
-      "count": 31
+      "count": 33
     }
   ],
   "sources": [
     {
       "name": "Daily Post Nigeria",
-      "count": 150,
+      "count": 151,
       "first": "2012-01-05",
-      "last": "2026-12-16"
+      "last": "2026-12-18"
     },
     {
       "name": "Vanguard",
-      "count": 119,
+      "count": 120,
       "first": "2026-09-02",
-      "last": "2026-12-15"
+      "last": "2026-12-18"
     },
     {
       "name": "Channels Television",
@@ -857,15 +857,15 @@
     },
     {
       "name": "Vanguard News",
-      "count": 58,
+      "count": 57,
       "first": "2012-03-08",
       "last": "2026-12-02"
     },
     {
       "name": "Premium Times Nigeria",
-      "count": 50,
+      "count": 51,
       "first": "2013-04-18",
-      "last": "2026-09-30"
+      "last": "2026-10-20"
     },
     {
       "name": "BBC",
@@ -940,6 +940,12 @@
       "last": "2026-10-21"
     },
     {
+      "name": "THISDAYLIVE",
+      "count": 15,
+      "first": "2023-01-26",
+      "last": "2026-11-10"
+    },
+    {
       "name": "Al Jazeera",
       "count": 14,
       "first": "2012-01-04",
@@ -956,12 +962,6 @@
       "count": 14,
       "first": "2023-07-28",
       "last": "2026-12-08"
-    },
-    {
-      "name": "THISDAYLIVE",
-      "count": 14,
-      "first": "2023-01-26",
-      "last": "2026-11-10"
     },
     {
       "name": "TVC News",
@@ -988,16 +988,16 @@
       "last": "2026-06-03"
     },
     {
-      "name": "Peoples Gazette Nigeria",
-      "count": 9,
-      "first": "2024-10-09",
-      "last": "2026-11-09"
-    },
-    {
       "name": "Sahara Reporters",
       "count": 9,
       "first": "2020-09-10",
       "last": "2026-12-05"
+    },
+    {
+      "name": "Peoples Gazette Nigeria",
+      "count": 8,
+      "first": "2024-10-09",
+      "last": "2026-11-09"
     },
     {
       "name": "The Guardian",
@@ -1739,5 +1739,5 @@
     }
   ],
   "firstDate": "2009-10-30",
-  "lastDate": "2026-12-16"
+  "lastDate": "2026-12-18"
 }

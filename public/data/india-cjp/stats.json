@@ -179,7 +179,7 @@
     },
     {
       "start": "2026-10-01",
-      "count": 2708
+      "count": 2709
     },
     {
       "start": "2026-11-01",
@@ -187,13 +187,13 @@
     },
     {
       "start": "2026-12-01",
-      "count": 203
+      "count": 209
     }
   ],
   "sources": [
     {
       "name": "The Hindu",
-      "count": 419,
+      "count": 418,
       "first": "2026-06-06",
       "last": "2026-12-16"
     },
@@ -205,9 +205,9 @@
     },
     {
       "name": "NDTV",
-      "count": 263,
+      "count": 264,
       "first": "2026-05-12",
-      "last": "2026-12-10"
+      "last": "2026-12-18"
     },
     {
       "name": "Hindustan Times",
@@ -223,9 +223,9 @@
     },
     {
       "name": "The Indian Express",
-      "count": 195,
+      "count": 198,
       "first": "2026-07-24",
-      "last": "2026-12-16"
+      "last": "2026-12-18"
     },
     {
       "name": "India Today",
@@ -265,7 +265,7 @@
     },
     {
       "name": "ANI News",
-      "count": 104,
+      "count": 105,
       "first": "2026-07-22",
       "last": "2026-12-16"
     },
@@ -295,9 +295,9 @@
     },
     {
       "name": "Outlook India",
-      "count": 57,
+      "count": 58,
       "first": "2026-08-17",
-      "last": "2026-12-11"
+      "last": "2026-12-18"
     },
     {
       "name": "ETV Bharat",
@@ -348,15 +348,15 @@
       "last": "2026-12-16"
     },
     {
-      "name": "Live Law",
+      "name": "LawBeat",
       "count": 38,
-      "first": "2026-07-24",
+      "first": "2026-02-07",
       "last": "2026-12-16"
     },
     {
-      "name": "LawBeat",
-      "count": 37,
-      "first": "2026-02-07",
+      "name": "Live Law",
+      "count": 38,
+      "first": "2026-07-24",
       "last": "2026-12-16"
     },
     {
@@ -1224,6 +1224,12 @@
       "last": "2026-10-03"
     },
     {
+      "name": "Newsband",
+      "count": 3,
+      "first": "2026-09-28",
+      "last": "2026-12-18"
+    },
+    {
       "name": "NewsDrum",
       "count": 3,
       "first": "2026-10-21",
@@ -1498,12 +1504,6 @@
       "count": 2,
       "first": "2026-11-21",
       "last": "2026-11-22"
-    },
-    {
-      "name": "Newsband",
-      "count": 2,
-      "first": "2026-09-28",
-      "last": "2026-10-15"
     },
     {
       "name": "newstodaynet.com",
@@ -2755,5 +2755,5 @@
     }
   ],
   "firstDate": "2023-02-06",
-  "lastDate": "2026-12-16"
+  "lastDate": "2026-12-18"
 }
