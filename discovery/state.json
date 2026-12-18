@@ -10337,7 +10337,79 @@
         "added",
         "meat",
         "nitrites",
-        "processed"
+        "processed",
+        "civil",
+        "examiners",
+        "servants",
+        "told",
+        "behind",
+        "consulate",
+        "probably",
+        "synagogues",
+        "bungie",
+        "easy",
+        "edition",
+        "marathon",
+        "players",
+        "point",
+        "beer",
+        "popular",
+        "recall",
+        "ages",
+        "start",
+        "bill",
+        "driveway",
+        "january",
+        "urged",
+        "administration",
+        "plunges",
+        "seaside",
+        "brierley",
+        "flat",
+        "hill",
+        "knifeman",
+        "multiple",
+        "development",
+        "draconian",
+        "gay",
+        "global",
+        "museveni",
+        "repeal",
+        "getting",
+        "seven",
+        "12pm",
+        "announce",
+        "england",
+        "interest",
+        "personal",
+        "best",
+        "central",
+        "ear",
+        "eastern",
+        "inner",
+        "always",
+        "fail",
+        "label",
+        "mediation",
+        "parading",
+        "838k",
+        "pub",
+        "crafted",
+        "finely",
+        "rheingold",
+        "victorian",
+        "zurich",
+        "heard",
+        "adult",
+        "bone",
+        "brittle",
+        "disease",
+        "reform",
+        "form",
+        "lso",
+        "noseda",
+        "prokofiev",
+        "shostakovich"
       ],
       "domains": [
         "bournemouthecho.co.uk",
@@ -10559,7 +10631,11 @@
         "in-cumbria.com",
         "shetnews.co.uk",
         "constructionnews.co.uk",
-        "foodmanufacture.co.uk"
+        "foodmanufacture.co.uk",
+        "eurogamer.net",
+        "thequietus.com",
+        "morningadvertiser.co.uk",
+        "seenandheard-international.com"
       ],
       "daysSeen": [
         "2026-09-05",
@@ -10620,11 +10696,12 @@
         "2026-12-16",
         "2026-12-12",
         "2026-12-14",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-17"
       ],
-      "articleCount": 960,
+      "articleCount": 1008,
       "firstSeen": "2026-09-05",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "samples": [
         {
           "title": "Black - clad masked  stop the boat protesters block roads in Dover",
@@ -11610,74 +11687,6 @@
         }
       ]
     },
-    "south-africa:cannons-korsten-mount": {
-      "id": "south-africa:cannons-korsten-mount",
-      "country": "South Africa",
-      "terms": [
-        "cannons",
-        "korsten",
-        "mount",
-        "questions",
-        "use",
-        "water"
-      ],
-      "domains": [
-        "theherald.co.za"
-      ],
-      "daysSeen": [
-        "2026-11-27"
-      ],
-      "articleCount": 1,
-      "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
-      "samples": [
-        {
-          "title": "Questions mount over police use of water cannons against Korsten demonstrators",
-          "url": "https://theherald.co.za/opinion/columnists/2026-11-27-korsten-is-not-a-no-go-zone-people-of-city-deserve-better/",
-          "domain": "theherald.co.za",
-          "date": "2026-11-27"
-        }
-      ]
-    },
-    "south-africa:claims-cocaine-defamation": {
-      "id": "south-africa:claims-cocaine-defamation",
-      "country": "South Africa",
-      "terms": [
-        "claims",
-        "cocaine",
-        "defamation",
-        "mazzotti",
-        "trial",
-        "kunene",
-        "malema",
-        "high"
-      ],
-      "domains": [
-        "dailymaverick.co.za",
-        "politicsweb.co.za"
-      ],
-      "daysSeen": [
-        "2026-11-27",
-        "2026-11-26"
-      ],
-      "articleCount": 2,
-      "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-27",
-      "samples": [
-        {
-          "title": "Kunene vs Malema :  Mazzotti  and  cocaine  defamation claims go to trial",
-          "url": "https://www.dailymaverick.co.za/article/2026-11-27-kunene-vs-malema-mazzotti-and-cocaine-defamation-claims-go-to-trial/",
-          "domain": "dailymaverick.co.za",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "Malema vs Kunene : The High Court judgment",
-          "url": "https://www.politicsweb.co.za/news/malema-vs-kunene-the-high-court-judgment",
-          "domain": "politicsweb.co.za",
-          "date": "2026-11-26"
-        }
-      ]
-    },
     "south-africa:baboons-cost-deciding": {
       "id": "south-africa:baboons-cost-deciding",
       "country": "South Africa",
@@ -11709,37 +11718,6 @@
         }
       ]
     },
-    "south-africa:budget-deal-france": {
-      "id": "south-africa:budget-deal-france",
-      "country": "South Africa",
-      "terms": [
-        "budget",
-        "deal",
-        "france",
-        "germany",
-        "next",
-        "pen",
-        "proof",
-        "ukraine"
-      ],
-      "domains": [
-        "dailymaverick.co.za"
-      ],
-      "daysSeen": [
-        "2026-11-27"
-      ],
-      "articleCount": 1,
-      "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
-      "samples": [
-        {
-          "title": "France and Germany want deal by year - end to  Le Pen - proof  next EU budget , Ukraine",
-          "url": "https://www.dailymaverick.co.za/article/2026-11-27-france-and-germany-want-deal-by-year-end-to-le-pen-proof-next-eu-budget-and/",
-          "domain": "dailymaverick.co.za",
-          "date": "2026-11-27"
-        }
-      ]
-    },
     "south-africa:joburg-johannesburg-metropolitan": {
       "id": "south-africa:joburg-johannesburg-metropolitan",
       "country": "South Africa",
@@ -11765,65 +11743,6 @@
           "url": "https://www.joburg.org.za/joburg-open/",
           "domain": "joburg.org.za",
           "date": "2026-11-28"
-        }
-      ]
-    },
-    "south-africa:bitcoin-btc-missed": {
-      "id": "south-africa:bitcoin-btc-missed",
-      "country": "South Africa",
-      "terms": [
-        "bitcoin",
-        "btc",
-        "missed",
-        "rebound",
-        "trade"
-      ],
-      "domains": [
-        "memeburn.com"
-      ],
-      "daysSeen": [
-        "2026-11-27"
-      ],
-      "articleCount": 1,
-      "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
-      "samples": [
-        {
-          "title": "Bitcoin vs the AI Trade : Why BTC Missed the 2026 Rebound",
-          "url": "https://memeburn.com/bitcoin-pump-and-fell-back-after-ai-trade-recovery/",
-          "domain": "memeburn.com",
-          "date": "2026-11-27"
-        }
-      ]
-    },
-    "south-africa:actionsa-anc-claim": {
-      "id": "south-africa:actionsa-anc-claim",
-      "country": "South Africa",
-      "terms": [
-        "actionsa",
-        "claim",
-        "cold",
-        "leaving",
-        "manoeuvres",
-        "mashaba",
-        "win",
-        "anc"
-      ],
-      "domains": [
-        "dailymaverick.co.za"
-      ],
-      "daysSeen": [
-        "2026-11-27"
-      ],
-      "articleCount": 1,
-      "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
-      "samples": [
-        {
-          "title": "Mashaba manoeuvres win the day as ANC - ActionSA claim Gauteng , leaving DA in the cold",
-          "url": "https://www.dailymaverick.co.za/article/2026-11-27-mashabas-manoeuvres-win-the-day-as-anc-actionsa-claim-gauteng-leaving-da-in-the-cold/",
-          "domain": "dailymaverick.co.za",
-          "date": "2026-11-27"
         }
       ]
     },
@@ -12064,49 +11983,6 @@
         }
       ]
     },
-    "kenya:claims-disable-flagged": {
-      "id": "kenya:claims-disable-flagged",
-      "country": "Kenya",
-      "terms": [
-        "disable",
-        "flagged",
-        "gulf",
-        "oman",
-        "palau",
-        "vessel",
-        "violation",
-        "claims"
-      ],
-      "domains": [
-        "kenyastar.com"
-      ],
-      "daysSeen": [
-        "2026-11-27"
-      ],
-      "articleCount": 3,
-      "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
-      "samples": [
-        {
-          "title": "US claims to disable Palau - flagged vessel in Gulf of Oman over blockade violation",
-          "url": "http://www.kenyastar.com/news/279468475/us-claims-to-disable-palau-flagged-vessel-in-gulf-of-oman-over-blockade-violation",
-          "domain": "kenyastar.com",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "US claims to disable Palau - flagged vessel in Gulf of Oman over blockade violation",
-          "url": "http://www.kenyastar.com/news/279468475/us-claims-to-disable-palau-flagged-vessel-in-gulf-of-oman-over-blockade-violation",
-          "domain": "kenyastar.com",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "US claims to disable Palau - flagged vessel in Gulf of Oman over blockade violation",
-          "url": "http://www.kenyastar.com/news/279468475/us-claims-to-disable-palau-flagged-vessel-in-gulf-of-oman-over-blockade-violation",
-          "domain": "kenyastar.com",
-          "date": "2026-11-27"
-        }
-      ]
-    },
     "kenya:infrastructure-physical-upgrade": {
       "id": "kenya:infrastructure-physical-upgrade",
       "country": "Kenya",
@@ -12322,51 +12198,6 @@
         }
       ]
     },
-    "kenya:break-control-esmaeil": {
-      "id": "kenya:break-control-esmaeil",
-      "country": "Kenya",
-      "terms": [
-        "break",
-        "control",
-        "esmaeil",
-        "full",
-        "hormuz",
-        "kowsari",
-        "strait",
-        "vows",
-        "naval",
-        "iran"
-      ],
-      "domains": [
-        "kenyastar.com"
-      ],
-      "daysSeen": [
-        "2026-11-27"
-      ],
-      "articleCount": 3,
-      "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
-      "samples": [
-        {
-          "title": "Iran vows to break US naval blockade , claims full control over Strait of Hormuz : MP Esmaeil Kowsari",
-          "url": "http://www.kenyastar.com/news/279464412/iran-vows-to-break-us-naval-blockade-claims-full-control-over-strait-of-hormuz-mp-esmaeil-kowsari",
-          "domain": "kenyastar.com",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "Iran vows to break US naval blockade , claims full control over Strait of Hormuz : MP Esmaeil Kowsari",
-          "url": "http://www.kenyastar.com/news/279464412/iran-vows-to-break-us-naval-blockade-claims-full-control-over-strait-of-hormuz-mp-esmaeil-kowsari",
-          "domain": "kenyastar.com",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "Iran vows to break US naval blockade , claims full control over Strait of Hormuz : MP Esmaeil Kowsari",
-          "url": "http://www.kenyastar.com/news/279464412/iran-vows-to-break-us-naval-blockade-claims-full-control-over-strait-of-hormuz-mp-esmaeil-kowsari",
-          "domain": "kenyastar.com",
-          "date": "2026-11-27"
-        }
-      ]
-    },
     "kenya:announces-banner-karua": {
       "id": "kenya:announces-banner-karua",
       "country": "Kenya",
@@ -12493,44 +12324,6 @@
         }
       ]
     },
-    "kenya:aussie-dropped-home": {
-      "id": "kenya:aussie-dropped-home",
-      "country": "Kenya",
-      "terms": [
-        "aussie",
-        "dropped",
-        "home",
-        "lyon",
-        "nathan",
-        "reportedly",
-        "set",
-        "squad",
-        "tests"
-      ],
-      "domains": [
-        "kenyastar.com"
-      ],
-      "daysSeen": [
-        "2026-11-27"
-      ],
-      "articleCount": 2,
-      "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
-      "samples": [
-        {
-          "title": "Nathan Lyon reportedly set to be dropped from Aussie squad for home Tests against NZ",
-          "url": "http://www.kenyastar.com/news/279464558/nathan-lyon-reportedly-set-to-be-dropped-from-aussie-squad-for-home-tests-against-nz",
-          "domain": "kenyastar.com",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "Nathan Lyon reportedly set to be dropped from Aussie squad for home Tests against NZ",
-          "url": "http://www.kenyastar.com/news/279464558/nathan-lyon-reportedly-set-to-be-dropped-from-aussie-squad-for-home-tests-against-nz",
-          "domain": "kenyastar.com",
-          "date": "2026-11-27"
-        }
-      ]
-    },
     "kenya:abuse-botswana-child": {
       "id": "kenya:abuse-botswana-child",
       "country": "Kenya",
@@ -12614,183 +12407,6 @@
           "url": "https://kenya-today.com/report-kenya-mining-licences-mired-in-disputes-over-delays-and-alleged-favoritism-34652/",
           "domain": "kenya-today.com",
           "date": "2026-11-28"
-        }
-      ]
-    },
-    "kenya:armies-battlefield-casualty": {
-      "id": "kenya:armies-battlefield-casualty",
-      "country": "Kenya",
-      "terms": [
-        "armies",
-        "battlefield",
-        "casualty",
-        "conduct",
-        "drills",
-        "exercise",
-        "harimau",
-        "malaysian",
-        "management"
-      ],
-      "domains": [
-        "kenyastar.com"
-      ],
-      "daysSeen": [
-        "2026-11-27"
-      ],
-      "articleCount": 3,
-      "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
-      "samples": [
-        {
-          "title": "India , Malaysian armies conduct battlefield casualty management drills during Exercise HARIMAU SHAKTI 2026",
-          "url": "http://www.kenyastar.com/news/279462817/india-malaysian-armies-conduct-battlefield-casualty-management-drills-during-exercise-harimau-shakti-2026",
-          "domain": "kenyastar.com",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "India , Malaysian armies conduct battlefield casualty management drills during Exercise HARIMAU SHAKTI 2026",
-          "url": "http://www.kenyastar.com/news/279462817/india-malaysian-armies-conduct-battlefield-casualty-management-drills-during-exercise-harimau-shakti-2026",
-          "domain": "kenyastar.com",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "India , Malaysian armies conduct battlefield casualty management drills during Exercise HARIMAU SHAKTI 2026",
-          "url": "http://www.kenyastar.com/news/279462817/india-malaysian-armies-conduct-battlefield-casualty-management-drills-during-exercise-harimau-shakti-2026",
-          "domain": "kenyastar.com",
-          "date": "2026-11-27"
-        }
-      ]
-    },
-    "kenya:attack-battle-brussels": {
-      "id": "kenya:attack-battle-brussels",
-      "country": "Kenya",
-      "terms": [
-        "attack",
-        "battle",
-        "brussels",
-        "exposed",
-        "freezes",
-        "libya",
-        "machine",
-        "merz",
-        "propaganda",
-        "stories",
-        "usaid",
-        "zelensky"
-      ],
-      "domains": [
-        "kenyastar.com"
-      ],
-      "daysSeen": [
-        "2026-11-27"
-      ],
-      "articleCount": 3,
-      "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
-      "samples": [
-        {
-          "title": "Zelensky Libya attack , Merz freezes battle in Brussels , the USAID propaganda machine exposed : RT top stories of the week",
-          "url": "http://www.kenyastar.com/news/279468536/zelensky-libya-attack-merz-freezes-battle-in-brussels-the-usaid-propaganda-machine-exposed-rt-top-stories-of-the-week",
-          "domain": "kenyastar.com",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "Zelensky Libya attack , Merz freezes battle in Brussels , the USAID propaganda machine exposed : RT top stories of the week",
-          "url": "http://www.kenyastar.com/news/279468536/zelensky-libya-attack-merz-freezes-battle-in-brussels-the-usaid-propaganda-machine-exposed-rt-top-stories-of-the-week",
-          "domain": "kenyastar.com",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "Zelensky Libya attack , Merz freezes battle in Brussels , the USAID propaganda machine exposed : RT top stories of the week",
-          "url": "http://www.kenyastar.com/news/279468536/zelensky-libya-attack-merz-freezes-battle-in-brussels-the-usaid-propaganda-machine-exposed-rt-top-stories-of-the-week",
-          "domain": "kenyastar.com",
-          "date": "2026-11-27"
-        }
-      ]
-    },
-    "kenya:africa-clean-drive": {
-      "id": "kenya:africa-clean-drive",
-      "country": "Kenya",
-      "terms": [
-        "clean",
-        "drive",
-        "energy",
-        "investment",
-        "private",
-        "push",
-        "africa",
-        "urges"
-      ],
-      "domains": [
-        "kenyastar.com"
-      ],
-      "daysSeen": [
-        "2026-11-27"
-      ],
-      "articleCount": 3,
-      "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
-      "samples": [
-        {
-          "title": "Kenya urges private investment to drive Africa clean energy push",
-          "url": "http://www.kenyastar.com/news/279460965/kenya-urges-private-investment-to-drive-africa-clean-energy-push",
-          "domain": "kenyastar.com",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "Kenya urges private investment to drive Africa clean energy push",
-          "url": "http://www.kenyastar.com/news/279460965/kenya-urges-private-investment-to-drive-africa-clean-energy-push",
-          "domain": "kenyastar.com",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "Kenya urges private investment to drive Africa clean energy push",
-          "url": "http://www.kenyastar.com/news/279460965/kenya-urges-private-investment-to-drive-africa-clean-energy-push",
-          "domain": "kenyastar.com",
-          "date": "2026-11-27"
-        }
-      ]
-    },
-    "kenya:announces-china-faces": {
-      "id": "kenya:announces-china-faces",
-      "country": "Kenya",
-      "terms": [
-        "china",
-        "fresh",
-        "highest",
-        "raft",
-        "rate",
-        "tariffs",
-        "announces",
-        "faces"
-      ],
-      "domains": [
-        "kenyastar.com"
-      ],
-      "daysSeen": [
-        "2026-11-27"
-      ],
-      "articleCount": 3,
-      "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
-      "samples": [
-        {
-          "title": "China faces highest rate as US announces fresh raft of tariffs",
-          "url": "http://www.kenyastar.com/news/279454307/china-faces-highest-rate-as-us-announces-fresh-raft-of-tariffs",
-          "domain": "kenyastar.com",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "China faces highest rate as US announces fresh raft of tariffs",
-          "url": "http://www.kenyastar.com/news/279454307/china-faces-highest-rate-as-us-announces-fresh-raft-of-tariffs",
-          "domain": "kenyastar.com",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "China faces highest rate as US announces fresh raft of tariffs",
-          "url": "http://www.kenyastar.com/news/279454307/china-faces-highest-rate-as-us-announces-fresh-raft-of-tariffs",
-          "domain": "kenyastar.com",
-          "date": "2026-11-27"
         }
       ]
     },
@@ -13334,41 +12950,6 @@
         }
       ]
     },
-    "philippines:beijing-elections-interference": {
-      "id": "philippines:beijing-elections-interference",
-      "country": "Philippines",
-      "terms": [
-        "interference",
-        "local",
-        "beijing",
-        "taiwan",
-        "elections",
-        "warns"
-      ],
-      "domains": [
-        "manilatimes.net"
-      ],
-      "daysSeen": [
-        "2026-11-27"
-      ],
-      "articleCount": 2,
-      "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
-      "samples": [
-        {
-          "title": "Taiwan holds local elections as government warns of Beijing interference",
-          "url": "https://www.manilatimes.net/2026/11/28/world/taiwan-holds-local-elections-as-government-warns-of-beijing-interference/2479316",
-          "domain": "manilatimes.net",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "Taiwan holds local elections as government warns of Beijing interference",
-          "url": "https://www.manilatimes.net/2026/11/28/world/taiwan-holds-local-elections-as-government-warns-of-beijing-interference/2479316",
-          "domain": "manilatimes.net",
-          "date": "2026-11-27"
-        }
-      ]
-    },
     "philippines:arabia-bolster-defenses": {
       "id": "philippines:arabia-bolster-defenses",
       "country": "Philippines",
@@ -13417,39 +12998,6 @@
           "url": "https://www.manilatimes.net/2026/11/29/world/pakistan-will-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks/2479570",
           "domain": "manilatimes.net",
           "date": "2026-11-29"
-        }
-      ]
-    },
-    "philippines:nuclear-putin-submarine": {
-      "id": "philippines:nuclear-putin-submarine",
-      "country": "Philippines",
-      "terms": [
-        "putin",
-        "submarine",
-        "nuclear",
-        "unveils"
-      ],
-      "domains": [
-        "manilatimes.net"
-      ],
-      "daysSeen": [
-        "2026-11-27"
-      ],
-      "articleCount": 2,
-      "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
-      "samples": [
-        {
-          "title": "Putin unveils new nuclear submarine",
-          "url": "https://www.manilatimes.net/2026/11/28/world/putin-unveils-new-nuclear-submarine/2479319",
-          "domain": "manilatimes.net",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "Putin unveils new nuclear submarine",
-          "url": "https://www.manilatimes.net/2026/11/28/world/putin-unveils-new-nuclear-submarine/2479319",
-          "domain": "manilatimes.net",
-          "date": "2026-11-27"
         }
       ]
     },
@@ -13537,46 +13085,6 @@
           "url": "https://www.philstar.com/lifestyle/on-the-radar/2026/11/29/2573488/fake-gifts-real-losses-ai-ads-proliferate",
           "domain": "philstar.com",
           "date": "2026-11-29"
-        }
-      ]
-    },
-    "philippines:coast-east-hits": {
-      "id": "philippines:coast-east-hits",
-      "country": "Philippines",
-      "terms": [
-        "coast",
-        "parade",
-        "postpones",
-        "york",
-        "hits",
-        "storm",
-        "thanksgiving",
-        "east",
-        "day",
-        "major"
-      ],
-      "domains": [
-        "manilatimes.net"
-      ],
-      "daysSeen": [
-        "2026-11-27",
-        "2026-11-26"
-      ],
-      "articleCount": 2,
-      "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-27",
-      "samples": [
-        {
-          "title": "New York postpones Thanksgiving parade as storm hits US East Coast",
-          "url": "https://www.manilatimes.net/2026/11/27/world/americas-emea/new-york-postpones-thanksgiving-parade-as-storm-hits-us-east-coast/2478811",
-          "domain": "manilatimes.net",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "New York postpones Thanksgiving Day parade over major storm",
-          "url": "https://www.manilatimes.net/2026/11/26/world/americas-emea/new-york-postpones-thanksgiving-day-parade-over-major-storm/2478392",
-          "domain": "manilatimes.net",
-          "date": "2026-11-26"
         }
       ]
     },
@@ -13673,35 +13181,6 @@
           "url": "https://bworldonline.com/world/2026/11/30/797524/spains-conservatives-win-election-expected-to-rule-with-far-right/",
           "domain": "bworldonline.com",
           "date": "2026-11-30"
-        }
-      ]
-    },
-    "philippines:can-feast-keep": {
-      "id": "philippines:can-feast-keep",
-      "country": "Philippines",
-      "terms": [
-        "stomach",
-        "can",
-        "keep",
-        "must",
-        "feast",
-        "your"
-      ],
-      "domains": [
-        "philstar.com"
-      ],
-      "daysSeen": [
-        "2026-11-27"
-      ],
-      "articleCount": 1,
-      "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
-      "samples": [
-        {
-          "title": "The feast must go on : Can your stomach keep up ?",
-          "url": "https://www.philstar.com/lifestyle/health-and-family/2026/11/27/2572783/feast-must-go-on-can-your-stomach-keep-up",
-          "domain": "philstar.com",
-          "date": "2026-11-27"
         }
       ]
     },
@@ -13838,43 +13317,6 @@
           "url": "https://www.manilatimes.net/2026/11/29/tmt-newswire/legarda-hails-new-voucher-assistance-law-to-ease-classroom-congestion-expand-education-access/2479569",
           "domain": "manilatimes.net",
           "date": "2026-11-29"
-        }
-      ]
-    },
-    "philippines:back-cancer-catherine": {
-      "id": "philippines:back-cancer-catherine",
-      "country": "Philippines",
-      "terms": [
-        "catherine",
-        "fights",
-        "princess",
-        "tears",
-        "cancer",
-        "children",
-        "support",
-        "back"
-      ],
-      "domains": [
-        "manilatimes.net"
-      ],
-      "daysSeen": [
-        "2026-11-27"
-      ],
-      "articleCount": 2,
-      "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
-      "samples": [
-        {
-          "title": "UK Princess Catherine fights back tears over children cancer support",
-          "url": "https://www.manilatimes.net/2026/11/28/world/uks-princess-catherine-fights-back-tears-over-childrens-cancer-support/2479320",
-          "domain": "manilatimes.net",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "UK Princess Catherine fights back tears over children cancer support",
-          "url": "https://www.manilatimes.net/2026/11/28/world/uks-princess-catherine-fights-back-tears-over-childrens-cancer-support/2479320",
-          "domain": "manilatimes.net",
-          "date": "2026-11-27"
         }
       ]
     },
@@ -14595,45 +14037,6 @@
         }
       ]
     },
-    "united-kingdom:cross-grad-harvard": {
-      "id": "united-kingdom:cross-grad-harvard",
-      "country": "United Kingdom",
-      "terms": [
-        "cross",
-        "grad",
-        "harvard",
-        "house",
-        "incoming",
-        "never",
-        "orientation",
-        "picket",
-        "democrats",
-        "snub"
-      ],
-      "domains": [
-        "ibtimes.co.uk"
-      ],
-      "daysSeen": [
-        "2026-11-27"
-      ],
-      "articleCount": 2,
-      "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
-      "samples": [
-        {
-          "title": "53 Incoming House Democrats Snub Harvard Orientation Over Grad Student Strike to  Never Cross a Picket Line",
-          "url": "https://www.ibtimes.co.uk/house-democrats-boycott-harvard-orientation-graduate-workers-strike-1835081",
-          "domain": "ibtimes.co.uk",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "53 Incoming House Democrats Snub Harvard Orientation Over Grad Student Strike to  Never Cross a Picket Line",
-          "url": "https://www.ibtimes.co.uk/house-democrats-boycott-harvard-orientation-graduate-workers-strike-1835081",
-          "domain": "ibtimes.co.uk",
-          "date": "2026-11-27"
-        }
-      ]
-    },
     "united-kingdom:dictator-former-glorifying": {
       "id": "united-kingdom:dictator-former-glorifying",
       "country": "United Kingdom",
@@ -14744,38 +14147,6 @@
           "url": "https://www.aol.co.uk/articles/arsenal-penalty-agreement-viktor-gyokeres-215133000.html",
           "domain": "aol.co.uk",
           "date": "2026-11-24"
-        }
-      ]
-    },
-    "united-kingdom:industry-lost-reflecting": {
-      "id": "united-kingdom:industry-lost-reflecting",
-      "country": "United Kingdom",
-      "terms": [
-        "industry",
-        "reflecting",
-        "lost"
-      ],
-      "domains": [
-        "palatinate.org.uk"
-      ],
-      "daysSeen": [
-        "2026-11-27"
-      ],
-      "articleCount": 2,
-      "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
-      "samples": [
-        {
-          "title": "Reflecting on a lost industry",
-          "url": "https://www.palatinate.org.uk/reflecting-on-a-lost-industry/",
-          "domain": "palatinate.org.uk",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "Reflecting on a lost industry",
-          "url": "https://www.palatinate.org.uk/reflecting-on-a-lost-industry/",
-          "domain": "palatinate.org.uk",
-          "date": "2026-11-27"
         }
       ]
     },
@@ -15141,43 +14512,6 @@
         }
       ]
     },
-    "united-kingdom:captain-charity-misconduct": {
-      "id": "united-kingdom:captain-charity-misconduct",
-      "country": "United Kingdom",
-      "terms": [
-        "misconduct",
-        "mismanagement",
-        "register",
-        "repeated",
-        "struck",
-        "charity",
-        "tom",
-        "captain"
-      ],
-      "domains": [
-        "manchestereveningnews.co.uk"
-      ],
-      "daysSeen": [
-        "2026-11-27"
-      ],
-      "articleCount": 2,
-      "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
-      "samples": [
-        {
-          "title": "Captain Tom charity struck off register after  repeated  misconduct and mismanagement",
-          "url": "https://www.manchestereveningnews.co.uk/news/uk-news/captain-tom-charity-struck-register-34979286",
-          "domain": "manchestereveningnews.co.uk",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "Captain Tom charity struck off register after  repeated  misconduct and mismanagement",
-          "url": "https://www.manchestereveningnews.co.uk/news/uk-news/captain-tom-charity-struck-register-34979286",
-          "domain": "manchestereveningnews.co.uk",
-          "date": "2026-11-27"
-        }
-      ]
-    },
     "united-kingdom:azaz-boss-disrespectful": {
       "id": "united-kingdom:azaz-boss-disrespectful",
       "country": "United Kingdom",
@@ -15213,44 +14547,6 @@
           "url": "https://www.aol.co.uk/articles/spygate-drama-takes-fresh-twist-101015000.html",
           "domain": "aol.co.uk",
           "date": "2026-11-28"
-        }
-      ]
-    },
-    "united-kingdom:biggest-booked-boomtown": {
-      "id": "united-kingdom:biggest-booked-boomtown",
-      "country": "United Kingdom",
-      "terms": [
-        "biggest",
-        "booked",
-        "boomtown",
-        "ever",
-        "lineup",
-        "names",
-        "releases",
-        "some",
-        "theyve"
-      ],
-      "domains": [
-        "dailystar.co.uk"
-      ],
-      "daysSeen": [
-        "2026-11-27"
-      ],
-      "articleCount": 2,
-      "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
-      "samples": [
-        {
-          "title": "Boomtown releases 2027 lineup with some of the biggest names theyve ever booked",
-          "url": "https://www.dailystar.co.uk/showbiz/boomtown-releases-2027-lineup-biggest-37920694",
-          "domain": "dailystar.co.uk",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "Boomtown releases 2027 lineup with some of the biggest names theyve ever booked",
-          "url": "https://www.dailystar.co.uk/showbiz/boomtown-releases-2027-lineup-biggest-37920694",
-          "domain": "dailystar.co.uk",
-          "date": "2026-11-27"
         }
       ]
     },
@@ -15297,45 +14593,6 @@
           "url": "https://www.nme.com/news/music/metallica-writing-new-music-soon-robert-trujillo-it-feels-right-3977213",
           "domain": "nme.com",
           "date": "2026-11-29"
-        }
-      ]
-    },
-    "united-kingdom:adopted-bevin-bid": {
-      "id": "united-kingdom:adopted-bevin-bid",
-      "country": "United Kingdom",
-      "terms": [
-        "adopted",
-        "bevin",
-        "bid",
-        "fees",
-        "legal",
-        "loses",
-        "matt",
-        "ordered",
-        "retroactive",
-        "child"
-      ],
-      "domains": [
-        "ibtimes.co.uk"
-      ],
-      "daysSeen": [
-        "2026-11-27"
-      ],
-      "articleCount": 2,
-      "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
-      "samples": [
-        {
-          "title": "Matt Bevin Ordered to Pay $47 , 216 in Legal Fees After Adopted Son Loses Bid for Retroactive Child Support",
-          "url": "https://www.ibtimes.co.uk/matt-bevin-ordered-pay-son-legal-fees-1835073",
-          "domain": "ibtimes.co.uk",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "Matt Bevin Ordered to Pay $47 , 216 in Legal Fees After Adopted Son Loses Bid for Retroactive Child Support",
-          "url": "https://www.ibtimes.co.uk/matt-bevin-ordered-pay-son-legal-fees-1835073",
-          "domain": "ibtimes.co.uk",
-          "date": "2026-11-27"
         }
       ]
     },
@@ -15511,44 +14768,6 @@
           "url": "https://www.theguardian.com/global-development/2026/nov/28/un-lana-nusseibeh-united-nations-secretary-general-security-council-sudan-darfur-genocide-uae",
           "domain": "theguardian.com",
           "date": "2026-11-28"
-        }
-      ]
-    },
-    "united-kingdom:alone-crate-dark": {
-      "id": "united-kingdom:alone-crate-dark",
-      "country": "United Kingdom",
-      "terms": [
-        "alone",
-        "crate",
-        "dark",
-        "had",
-        "interest",
-        "lived",
-        "loving",
-        "narla",
-        "zero"
-      ],
-      "domains": [
-        "lancashiretelegraph.co.uk"
-      ],
-      "daysSeen": [
-        "2026-11-27"
-      ],
-      "articleCount": 2,
-      "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
-      "samples": [
-        {
-          "title": "Loving Narla who lived alone in dark crate has had  zero interest",
-          "url": "https://www.lancashiretelegraph.co.uk/news/26764793.loving-narla-lived-alone-dark-crate-zero-interest/",
-          "domain": "lancashiretelegraph.co.uk",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "Loving Narla who lived alone in dark crate has had  zero interest",
-          "url": "https://www.lancashiretelegraph.co.uk/news/26764793.loving-narla-lived-alone-dark-crate-zero-interest/",
-          "domain": "lancashiretelegraph.co.uk",
-          "date": "2026-11-27"
         }
       ]
     },
@@ -15832,41 +15051,6 @@
           "url": "https://saharareporters.com/2026/11/28/daura-residents-katsina-cheer-suspended-emir-umar-faruk-during-fridays-jumaat-prayer",
           "domain": "saharareporters.com",
           "date": "2026-11-28"
-        }
-      ]
-    },
-    "nigeria:alia-factories-igumale": {
-      "id": "nigeria:alia-factories-igumale",
-      "country": "Nigeria",
-      "terms": [
-        "alia",
-        "factories",
-        "igumale",
-        "otukpo",
-        "revival",
-        "plans"
-      ],
-      "domains": [
-        "punchng.com"
-      ],
-      "daysSeen": [
-        "2026-11-27"
-      ],
-      "articleCount": 2,
-      "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
-      "samples": [
-        {
-          "title": "Alia plans revival of Otukpo , Igumale factories",
-          "url": "https://punchng.com/alia-plans-revival-of-otukpo-igumale-factories/",
-          "domain": "punchng.com",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "Alia plans revival of Otukpo , Igumale factories",
-          "url": "https://punchng.com/alia-plans-revival-of-otukpo-igumale-factories/",
-          "domain": "punchng.com",
-          "date": "2026-11-27"
         }
       ]
     },
@@ -16312,41 +15496,6 @@
         }
       ]
     },
-    "nigeria:finale-finalemarc-marquez": {
-      "id": "nigeria:finale-finalemarc-marquez",
-      "country": "Nigeria",
-      "terms": [
-        "finale",
-        "finalemarc",
-        "marquez",
-        "motogp",
-        "retire",
-        "valencia"
-      ],
-      "domains": [
-        "leadership.ng"
-      ],
-      "daysSeen": [
-        "2026-11-27"
-      ],
-      "articleCount": 2,
-      "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
-      "samples": [
-        {
-          "title": "Marquez To Retire From MotoGP After Valencia FinaleMarc Marquez To Retire After Valencia MotoGP Finale",
-          "url": "https://leadership.ng/marquez-to-retire-from-motogp-after-valencia-finale/",
-          "domain": "leadership.ng",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "Marquez To Retire From MotoGP After Valencia FinaleMarc Marquez To Retire After Valencia MotoGP Finale",
-          "url": "https://leadership.ng/marquez-to-retire-from-motogp-after-valencia-finale/",
-          "domain": "leadership.ng",
-          "date": "2026-11-27"
-        }
-      ]
-    },
     "nigeria:charges-deepen-driven": {
       "id": "nigeria:charges-deepen-driven",
       "country": "Nigeria",
@@ -16426,113 +15575,6 @@
           "url": "https://allafrica.com/stories/202611300092.html",
           "domain": "allafrica.com",
           "date": "2026-11-30"
-        }
-      ]
-    },
-    "nigeria:aussie-dropped-home": {
-      "id": "nigeria:aussie-dropped-home",
-      "country": "Nigeria",
-      "terms": [
-        "aussie",
-        "dropped",
-        "home",
-        "lyon",
-        "nathan",
-        "squad",
-        "tests",
-        "reportedly"
-      ],
-      "domains": [
-        "nigeriasun.com",
-        "kenyastar.com"
-      ],
-      "daysSeen": [
-        "2026-11-27"
-      ],
-      "articleCount": 2,
-      "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
-      "samples": [
-        {
-          "title": "Nathan Lyon reportedly set to be dropped from Aussie squad for home Tests against NZ",
-          "url": "http://www.nigeriasun.com/news/279464558/nathan-lyon-reportedly-set-to-be-dropped-from-aussie-squad-for-home-tests-against-nz",
-          "domain": "nigeriasun.com",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "Nathan Lyon reportedly set to be dropped from Aussie squad for home Tests against NZ",
-          "url": "http://www.nigeriasun.com/news/279464558/nathan-lyon-reportedly-set-to-be-dropped-from-aussie-squad-for-home-tests-against-nz",
-          "domain": "nigeriasun.com",
-          "date": "2026-11-27"
-        }
-      ]
-    },
-    "nigeria:daura-emir-god": {
-      "id": "nigeria:daura-emir-god",
-      "country": "Nigeria",
-      "terms": [
-        "god",
-        "hand",
-        "daura",
-        "emir"
-      ],
-      "domains": [
-        "punchng.com"
-      ],
-      "daysSeen": [
-        "2026-11-27"
-      ],
-      "articleCount": 2,
-      "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
-      "samples": [
-        {
-          "title": "Emir of Daura and the Hand of God",
-          "url": "https://punchng.com/emir-of-daura-and-the-hand-of-god/",
-          "domain": "punchng.com",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "Emir of Daura and the Hand of God",
-          "url": "https://punchng.com/emir-of-daura-and-the-hand-of-god/",
-          "domain": "punchng.com",
-          "date": "2026-11-27"
-        }
-      ]
-    },
-    "nigeria:boosts-devices-digital": {
-      "id": "nigeria:boosts-devices-digital",
-      "country": "Nigeria",
-      "terms": [
-        "boosts",
-        "devices",
-        "digital",
-        "equips",
-        "learning",
-        "ndstep",
-        "students"
-      ],
-      "domains": [
-        "statehouse.gov.ng"
-      ],
-      "daysSeen": [
-        "2026-11-27"
-      ],
-      "articleCount": 2,
-      "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27",
-      "samples": [
-        {
-          "title": "NDSTEP : FG EQUIPS STUDENTS WITH 1 , 000 DIGITAL DEVICES , BOOSTS E - LEARNING",
-          "url": "https://statehouse.gov.ng/ndstep-fg-equips-students-with-1000-digital-devices-boosts-e-learning/",
-          "domain": "statehouse.gov.ng",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "NDSTEP : FG EQUIPS STUDENTS WITH 1 , 000 DIGITAL DEVICES , BOOSTS E - LEARNING",
-          "url": "https://statehouse.gov.ng/ndstep-fg-equips-students-with-1000-digital-devices-boosts-e-learning/",
-          "domain": "statehouse.gov.ng",
-          "date": "2026-11-27"
         }
       ]
     },
@@ -18187,10 +17229,16 @@
       "daysSeen": [
         "2026-12-15"
       ],
-      "articleCount": 2,
+      "articleCount": 3,
       "firstSeen": "2026-12-15",
       "lastSeen": "2026-12-15",
       "samples": [
+        {
+          "title": "ANALYSIS | Autonomous drone race accelerates as year draws to a close",
+          "url": "https://www.timeslive.co.za/opinion/2026-12-15-analysis-autonomous-drone-race-accelerates-as-year-draws-to-a-close/",
+          "domain": "timeslive.co.za",
+          "date": "2026-12-15"
+        },
         {
           "title": "ANALYSIS | Autonomous drone race accelerates as year draws to a close",
           "url": "https://www.timeslive.co.za/opinion/2026-12-15-analysis-autonomous-drone-race-accelerates-as-year-draws-to-a-close/",
@@ -18223,10 +17271,16 @@
       "daysSeen": [
         "2026-12-14"
       ],
-      "articleCount": 2,
+      "articleCount": 3,
       "firstSeen": "2026-12-14",
       "lastSeen": "2026-12-14",
       "samples": [
+        {
+          "title": "NPA unable to trace Batohi Chauke referral to IDAC",
+          "url": "https://sundayworld.co.za/news/npa-cant-trace-chauke-big-5-referral-batohi-allegedly-personally-handed-to-idacs-johnson/",
+          "domain": "sundayworld.co.za",
+          "date": "2026-12-14"
+        },
         {
           "title": "NPA unable to trace Batohi Chauke referral to IDAC",
           "url": "https://sundayworld.co.za/news/npa-cant-trace-chauke-big-5-referral-batohi-allegedly-personally-handed-to-idacs-johnson/",
@@ -18261,10 +17315,16 @@
       "daysSeen": [
         "2026-12-14"
       ],
-      "articleCount": 2,
+      "articleCount": 3,
       "firstSeen": "2026-12-14",
       "lastSeen": "2026-12-14",
       "samples": [
+        {
+          "title": "Energy Capital & Power / Press release | Bridge Konekt and Energy Capital & Power Invite African Energy Projects to Connect with Partners at Invest in African Energy 2027 in Paris",
+          "url": "https://energycapitalandpower.africa-newsroom.com/press/bridge-konekt-and-energy-capital-and-power-invite-african-energy-projects-to-connect-with-partners-at-invest-in-african-energy-2027-in-paris",
+          "domain": "energycapitalandpower.africa-newsroom.com",
+          "date": "2026-12-14"
+        },
         {
           "title": "Energy Capital & Power / Press release | Bridge Konekt and Energy Capital & Power Invite African Energy Projects to Connect with Partners at Invest in African Energy 2027 in Paris",
           "url": "https://energycapitalandpower.africa-newsroom.com/press/bridge-konekt-and-energy-capital-and-power-invite-african-energy-projects-to-connect-with-partners-at-invest-in-african-energy-2027-in-paris",
@@ -18422,7 +17482,8 @@
         "reviews",
         "subsidy",
         "supplier",
-        "sustainable"
+        "sustainable",
+        "fuel"
       ],
       "domains": [
         "financial-news.co.uk"
@@ -18430,10 +17491,16 @@
       "daysSeen": [
         "2026-12-13"
       ],
-      "articleCount": 1,
+      "articleCount": 2,
       "firstSeen": "2026-12-13",
       "lastSeen": "2026-12-13",
       "samples": [
+        {
+          "title": "CMA unit reviews £14 . 1bn sustainable aviation fuel subsidy funded by fuel supplier levy",
+          "url": "https://www.financial-news.co.uk/cma-unit-reviews-14-1bn-sustainable-aviation-fuel-subsidy-funded/",
+          "domain": "financial-news.co.uk",
+          "date": "2026-12-13"
+        },
         {
           "title": "CMA unit reviews £14 . 1bn sustainable aviation fuel subsidy funded by fuel supplier levy",
           "url": "https://www.financial-news.co.uk/cma-unit-reviews-14-1bn-sustainable-aviation-fuel-subsidy-funded/",
@@ -18550,10 +17617,16 @@
       "daysSeen": [
         "2026-12-16"
       ],
-      "articleCount": 1,
+      "articleCount": 2,
       "firstSeen": "2026-12-16",
       "lastSeen": "2026-12-16",
       "samples": [
+        {
+          "title": "How much longer can we afford these foolish socialist policies ?",
+          "url": "https://www.heraldscotland.com/opinion/26821250.much-longer-can-afford-foolish-socialist-policies/",
+          "domain": "heraldscotland.com",
+          "date": "2026-12-16"
+        },
         {
           "title": "How much longer can we afford these foolish socialist policies ?",
           "url": "https://www.heraldscotland.com/opinion/26821250.much-longer-can-afford-foolish-socialist-policies/",
@@ -18611,10 +17684,16 @@
       "daysSeen": [
         "2026-12-16"
       ],
-      "articleCount": 1,
+      "articleCount": 2,
       "firstSeen": "2026-12-16",
       "lastSeen": "2026-12-16",
       "samples": [
+        {
+          "title": "Southend  sickening  vandalism at Sir David Amess memorial",
+          "url": "https://www.echo-news.co.uk/news/26820116.southend-sickening-vandalism-sir-david-amess-memorial/",
+          "domain": "echo-news.co.uk",
+          "date": "2026-12-16"
+        },
         {
           "title": "Southend  sickening  vandalism at Sir David Amess memorial",
           "url": "https://www.echo-news.co.uk/news/26820116.southend-sickening-vandalism-sir-david-amess-memorial/",
@@ -18642,10 +17721,16 @@
       "daysSeen": [
         "2026-12-15"
       ],
-      "articleCount": 1,
+      "articleCount": 2,
       "firstSeen": "2026-12-15",
       "lastSeen": "2026-12-15",
       "samples": [
+        {
+          "title": "David Warner reveals mental toll of sandpapergate as he accuses Cricket Australia of creating  narrative",
+          "url": "https://www.aol.co.uk/articles/david-warner-reveals-mental-toll-032316000.html",
+          "domain": "aol.co.uk",
+          "date": "2026-12-15"
+        },
         {
           "title": "David Warner reveals mental toll of sandpapergate as he accuses Cricket Australia of creating  narrative",
           "url": "https://www.aol.co.uk/articles/david-warner-reveals-mental-toll-032316000.html",
@@ -18673,10 +17758,16 @@
       "daysSeen": [
         "2026-12-12"
       ],
-      "articleCount": 1,
+      "articleCount": 2,
       "firstSeen": "2026-12-12",
       "lastSeen": "2026-12-12",
       "samples": [
+        {
+          "title": "80s supermodel Paulina Porizkova , 61 , wows in mesh bodysuit for daring new photoshoot",
+          "url": "https://www.hellomagazine.com/us/940512/80s-supermodel-paulina-porizkova-61-wows-in-mesh-bodysuit-for-daring-new-photoshoot/",
+          "domain": "hellomagazine.com",
+          "date": "2026-12-12"
+        },
         {
           "title": "80s supermodel Paulina Porizkova , 61 , wows in mesh bodysuit for daring new photoshoot",
           "url": "https://www.hellomagazine.com/us/940512/80s-supermodel-paulina-porizkova-61-wows-in-mesh-bodysuit-for-daring-new-photoshoot/",
@@ -18703,10 +17794,16 @@
       "daysSeen": [
         "2026-12-15"
       ],
-      "articleCount": 1,
+      "articleCount": 2,
       "firstSeen": "2026-12-15",
       "lastSeen": "2026-12-15",
       "samples": [
+        {
+          "title": "Former Alumasc CEO not dismissed for misconduct , solicitors confirm",
+          "url": "https://www.buildersmerchantsnews.co.uk/news/suppliers/former-alumasc-ceo-dismissed-misconduct-solicitors-confirm",
+          "domain": "buildersmerchantsnews.co.uk",
+          "date": "2026-12-15"
+        },
         {
           "title": "Former Alumasc CEO not dismissed for misconduct , solicitors confirm",
           "url": "https://www.buildersmerchantsnews.co.uk/news/suppliers/former-alumasc-ceo-dismissed-misconduct-solicitors-confirm",
@@ -18726,7 +17823,8 @@
         "johar",
         "k3g",
         "karan",
-        "madame"
+        "madame",
+        "london"
       ],
       "domains": [
         "theuknews.com"
@@ -18734,10 +17832,16 @@
       "daysSeen": [
         "2026-12-14"
       ],
-      "articleCount": 1,
+      "articleCount": 2,
       "firstSeen": "2026-12-14",
       "lastSeen": "2026-12-14",
       "samples": [
+        {
+          "title": "Karan Johar unveils K3G star wax figures at Madame Tussauds London to mark film 25th anniversary",
+          "url": "http://www.theuknews.com/news/279503125/karan-johar-unveils-k3g-stars-wax-figures-at-madame-tussauds-london-to-mark-film-25th-anniversary",
+          "domain": "theuknews.com",
+          "date": "2026-12-14"
+        },
         {
           "title": "Karan Johar unveils K3G star wax figures at Madame Tussauds London to mark film 25th anniversary",
           "url": "http://www.theuknews.com/news/279503125/karan-johar-unveils-k3g-stars-wax-figures-at-madame-tussauds-london-to-mark-film-25th-anniversary",
@@ -18763,10 +17867,16 @@
       "daysSeen": [
         "2026-12-12"
       ],
-      "articleCount": 1,
+      "articleCount": 2,
       "firstSeen": "2026-12-12",
       "lastSeen": "2026-12-12",
       "samples": [
+        {
+          "title": "Armed Fantasia Is Looking for a New Publisher After 505 Games Pulls Out",
+          "url": "https://powerupgaming.co.uk/2026/12/12/armed-fantasia-new-publisher-505-games/",
+          "domain": "powerupgaming.co.uk",
+          "date": "2026-12-12"
+        },
         {
           "title": "Armed Fantasia Is Looking for a New Publisher After 505 Games Pulls Out",
           "url": "https://powerupgaming.co.uk/2026/12/12/armed-fantasia-new-publisher-505-games/",
@@ -18864,6 +17974,161 @@
           "url": "https://www.hindustantimes.com/lifestyle/fashion/i-bought-these-black-chelsea-ankle-boots-for-4-500-and-theyre-so-comfortable-101796888378031.html",
           "domain": "hindustantimes.com",
           "date": "2026-12-13"
+        }
+      ]
+    },
+    "kenya:abigael-aspirant-babu": {
+      "id": "kenya:abigael-aspirant-babu",
+      "country": "Kenya",
+      "terms": [
+        "abigael",
+        "aspirant",
+        "babu",
+        "embakasi",
+        "gikonyo",
+        "gilgil",
+        "owino",
+        "sh300"
+      ],
+      "domains": [
+        "kenya-today.com"
+      ],
+      "daysSeen": [
+        "2026-12-17"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "samples": [
+        {
+          "title": "Embakasi East MP Babu Owino Gives Sh300 , 000 to Gilgil Aspirant Abigael Gikonyo",
+          "url": "https://kenya-today.com/report-embakasi-east-mp-babu-owino-gives-sh300000-to-gilgil-aspirant-abigael-gikonyo-44341/",
+          "domain": "kenya-today.com",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    "kenya:11th-council-deadlocked": {
+      "id": "kenya:11th-council-deadlocked",
+      "country": "Kenya",
+      "terms": [
+        "11th",
+        "council",
+        "deadlocked",
+        "general",
+        "informal",
+        "secretary",
+        "security",
+        "vote"
+      ],
+      "domains": [
+        "kenya-today.com"
+      ],
+      "daysSeen": [
+        "2026-12-17"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "samples": [
+        {
+          "title": "UN Security Council deadlocked in 11th informal vote on next Secretary ‑ General",
+          "url": "https://kenya-today.com/report-un-security-council-deadlocked-in-11th-informal-vote-on-next-secretarygeneral-44271/",
+          "domain": "kenya-today.com",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    "kenya:activists-arrest-badge": {
+      "id": "kenya:activists-arrest-badge",
+      "country": "Kenya",
+      "terms": [
+        "activists",
+        "arrest",
+        "badge",
+        "coalition",
+        "decries",
+        "defenders",
+        "forum",
+        "human"
+      ],
+      "domains": [
+        "kenya-today.com"
+      ],
+      "daysSeen": [
+        "2026-12-17"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "samples": [
+        {
+          "title": "Defenders Coalition decries arrest and badge seizure of 14 human ‑ rights activists at Nairobi IGF forum",
+          "url": "https://kenya-today.com/report-defenders-coalition-decries-arrest-and-badge-seizure-of-14-humanrights-activists-at-nairobi-igf-forum-44327/",
+          "domain": "kenya-today.com",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    "kenya:fire-four-golan": {
+      "id": "kenya:fire-four-golan",
+      "country": "Kenya",
+      "terms": [
+        "fire",
+        "four",
+        "golan",
+        "israeli",
+        "killed",
+        "nepalese",
+        "peacekeepers",
+        "position"
+      ],
+      "domains": [
+        "kenya-today.com"
+      ],
+      "daysSeen": [
+        "2026-12-17"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "samples": [
+        {
+          "title": "Four Nepalese UN peacekeepers killed in Israeli fire on Golan position",
+          "url": "https://kenya-today.com/report-four-nepalese-un-peacekeepers-killed-in-israeli-fire-on-golan-position-44234/",
+          "domain": "kenya-today.com",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    "united-kingdom:frick-heard-international": {
+      "id": "united-kingdom:frick-heard-international",
+      "country": "United Kingdom",
+      "terms": [
+        "frick",
+        "kolesnikov",
+        "meaning",
+        "returning",
+        "tsoy",
+        "heard",
+        "international",
+        "seen"
+      ],
+      "domains": [
+        "seenandheard-international.com"
+      ],
+      "daysSeen": [
+        "2026-12-16"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "samples": [
+        {
+          "title": "Kolesnikov and Tsoy at the Frick : the meaning of returning – Seen and Heard International",
+          "url": "https://seenandheard-international.com/2026/12/kolesnikov-and-tsoy-at-the-frick-the-meaning-of-returning/",
+          "domain": "seenandheard-international.com",
+          "date": "2026-12-16"
         }
       ]
     }
