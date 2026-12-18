@@ -3,7 +3,7 @@
   "buckets": [
     {
       "start": "1970-01-01",
-      "count": 3
+      "count": 2
     },
     {
       "start": "1970-02-01",
@@ -2711,7 +2711,7 @@
     },
     {
       "start": "2026-06-01",
-      "count": 232
+      "count": 234
     },
     {
       "start": "2026-07-01",
@@ -2735,13 +2735,13 @@
     },
     {
       "start": "2026-12-01",
-      "count": 16
+      "count": 17
     }
   ],
   "sources": [
     {
       "name": "Daily Nation",
-      "count": 98,
+      "count": 99,
       "first": "1970-01-01",
       "last": "2026-12-12"
     },
@@ -2772,7 +2772,7 @@
     {
       "name": "The EastAfrican",
       "count": 24,
-      "first": "1970-01-01",
+      "first": "2024-06-18",
       "last": "2026-09-21"
     },
     {
@@ -2800,6 +2800,12 @@
       "last": "2026-08-27"
     },
     {
+      "name": "The Standard",
+      "count": 13,
+      "first": "2026-08-07",
+      "last": "2026-12-15"
+    },
+    {
       "name": "DW.com",
       "count": 12,
       "first": "2024-06-21",
@@ -2810,12 +2816,6 @@
       "count": 12,
       "first": "2026-04-04",
       "last": "2026-10-21"
-    },
-    {
-      "name": "The Standard",
-      "count": 12,
-      "first": "2026-08-07",
-      "last": "2026-12-15"
     },
     {
       "name": "the-star.co.ke",
