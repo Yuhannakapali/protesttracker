@@ -187,7 +187,7 @@
     },
     {
       "start": "2026-12-01",
-      "count": 214
+      "count": 216
     }
   ],
   "sources": [
@@ -462,16 +462,16 @@
       "last": "2026-12-08"
     },
     {
+      "name": "DT Next",
+      "count": 19,
+      "first": "2026-08-21",
+      "last": "2026-12-19"
+    },
+    {
       "name": "The Guardian",
       "count": 19,
       "first": "2026-05-21",
       "last": "2026-11-24"
-    },
-    {
-      "name": "DT Next",
-      "count": 18,
-      "first": "2026-08-21",
-      "last": "2026-11-28"
     },
     {
       "name": "Inshorts",
@@ -756,6 +756,12 @@
       "last": "2026-11-24"
     },
     {
+      "name": "Open Magazine",
+      "count": 7,
+      "first": "2026-10-08",
+      "last": "2026-12-19"
+    },
+    {
       "name": "The News Minute",
       "count": 7,
       "first": "2026-08-22",
@@ -802,12 +808,6 @@
       "count": 6,
       "first": "2026-10-20",
       "last": "2026-12-16"
-    },
-    {
-      "name": "Open Magazine",
-      "count": 6,
-      "first": "2026-10-08",
-      "last": "2026-11-01"
     },
     {
       "name": "Supreme Court Observer",

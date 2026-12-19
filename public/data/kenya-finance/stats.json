@@ -2711,7 +2711,7 @@
     },
     {
       "start": "2026-06-01",
-      "count": 237
+      "count": 239
     },
     {
       "start": "2026-07-01",
@@ -2735,13 +2735,13 @@
     },
     {
       "start": "2026-12-01",
-      "count": 18
+      "count": 19
     }
   ],
   "sources": [
     {
       "name": "Daily Nation",
-      "count": 100,
+      "count": 101,
       "first": "1970-01-01",
       "last": "2026-12-12"
     },
@@ -2830,6 +2830,12 @@
       "last": "2026-07-07"
     },
     {
+      "name": "Capital FM Africa",
+      "count": 8,
+      "first": "2026-04-20",
+      "last": "2026-12-11"
+    },
+    {
       "name": "Kenyans.co.ke",
       "count": 8,
       "first": "2026-05-02",
@@ -2846,12 +2852,6 @@
       "count": 7,
       "first": "2026-04-21",
       "last": "2026-12-16"
-    },
-    {
-      "name": "Capital FM Africa",
-      "count": 7,
-      "first": "2026-04-20",
-      "last": "2026-11-29"
     },
     {
       "name": "standardmedia.co.ke",
@@ -3064,6 +3064,12 @@
       "last": "2026-06-27"
     },
     {
+      "name": "Daily Monitor",
+      "count": 2,
+      "first": "2026-06-04",
+      "last": "2026-06-04"
+    },
+    {
       "name": "Friedrich Naumann Foundation",
       "count": 2,
       "first": "2024-06-21",
@@ -3242,12 +3248,6 @@
       "count": 1,
       "first": "2026-06-25",
       "last": "2026-06-25"
-    },
-    {
-      "name": "Daily Monitor",
-      "count": 1,
-      "first": "2026-06-04",
-      "last": "2026-06-04"
     },
     {
       "name": "DAILY POST",
