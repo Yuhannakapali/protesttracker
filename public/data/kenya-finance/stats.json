@@ -2735,7 +2735,7 @@
     },
     {
       "start": "2026-12-01",
-      "count": 17
+      "count": 18
     }
   ],
   "sources": [
@@ -2890,6 +2890,12 @@
       "last": "2026-06-25"
     },
     {
+      "name": "Nairobi Leo",
+      "count": 5,
+      "first": "2026-06-23",
+      "last": "2026-12-10"
+    },
+    {
       "name": "Africanews",
       "count": 4,
       "first": "2024-08-13",
@@ -2936,12 +2942,6 @@
       "count": 4,
       "first": "2025-11-20",
       "last": "2026-06-25"
-    },
-    {
-      "name": "Nairobi Leo",
-      "count": 4,
-      "first": "2026-06-23",
-      "last": "2026-11-23"
     },
     {
       "name": "The Kenyan Wallstreet",
