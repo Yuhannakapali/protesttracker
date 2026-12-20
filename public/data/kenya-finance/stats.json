@@ -2711,7 +2711,7 @@
     },
     {
       "start": "2026-06-01",
-      "count": 241
+      "count": 242
     },
     {
       "start": "2026-07-01",
@@ -2735,7 +2735,7 @@
     },
     {
       "start": "2026-12-01",
-      "count": 19
+      "count": 20
     }
   ],
   "sources": [
@@ -2764,16 +2764,16 @@
       "last": "2026-10-01"
     },
     {
+      "name": "The EastAfrican",
+      "count": 25,
+      "first": "2024-06-18",
+      "last": "2026-09-21"
+    },
+    {
       "name": "Al Jazeera",
       "count": 24,
       "first": "2024-06-18",
       "last": "2026-06-27"
-    },
-    {
-      "name": "The EastAfrican",
-      "count": 24,
-      "first": "2024-06-18",
-      "last": "2026-09-21"
     },
     {
       "name": "The Eastleigh Voice",
@@ -2890,6 +2890,12 @@
       "last": "2026-06-25"
     },
     {
+      "name": "LiveNow Africa",
+      "count": 5,
+      "first": "2026-08-03",
+      "last": "2026-12-20"
+    },
+    {
       "name": "Nairobi Leo",
       "count": 5,
       "first": "2026-06-23",
@@ -2930,12 +2936,6 @@
       "count": 4,
       "first": "2024-06-24",
       "last": "2026-01-05"
-    },
-    {
-      "name": "LiveNow Africa",
-      "count": 4,
-      "first": "2026-08-03",
-      "last": "2026-12-11"
     },
     {
       "name": "Modern Ghana",
@@ -3551,5 +3551,5 @@
     }
   ],
   "firstDate": "1970-01-01",
-  "lastDate": "2026-12-17"
+  "lastDate": "2026-12-20"
 }
