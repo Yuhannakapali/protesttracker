@@ -187,15 +187,15 @@
     },
     {
       "start": "2026-12-01",
-      "count": 220
+      "count": 222
     }
   ],
   "sources": [
     {
       "name": "The Hindu",
-      "count": 420,
+      "count": 421,
       "first": "2026-06-06",
-      "last": "2026-12-19"
+      "last": "2026-12-20"
     },
     {
       "name": "The Times of India",
@@ -282,15 +282,15 @@
       "last": "2026-11-22"
     },
     {
+      "name": "Deccan Chronicle",
+      "count": 62,
+      "first": "2026-08-16",
+      "last": "2026-12-20"
+    },
+    {
       "name": "moneycontrol.com",
       "count": 62,
       "first": "2026-08-18",
-      "last": "2026-12-16"
-    },
-    {
-      "name": "Deccan Chronicle",
-      "count": 61,
-      "first": "2026-08-16",
       "last": "2026-12-16"
     },
     {
@@ -2755,5 +2755,5 @@
     }
   ],
   "firstDate": "2023-02-06",
-  "lastDate": "2026-12-19"
+  "lastDate": "2026-12-20"
 }
