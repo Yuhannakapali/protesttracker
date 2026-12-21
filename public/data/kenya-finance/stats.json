@@ -2719,7 +2719,7 @@
     },
     {
       "start": "2026-08-01",
-      "count": 26
+      "count": 28
     },
     {
       "start": "2026-09-01",
@@ -2735,7 +2735,7 @@
     },
     {
       "start": "2026-12-01",
-      "count": 20
+      "count": 25
     }
   ],
   "sources": [
@@ -2747,7 +2747,7 @@
     },
     {
       "name": "People Daily",
-      "count": 51,
+      "count": 52,
       "first": "2025-11-02",
       "last": "2026-11-23"
     },
@@ -2795,15 +2795,15 @@
     },
     {
       "name": "The Kenya Times",
-      "count": 13,
+      "count": 14,
       "first": "2024-05-23",
-      "last": "2026-08-27"
+      "last": "2026-12-21"
     },
     {
       "name": "The Standard",
-      "count": 13,
+      "count": 14,
       "first": "2026-08-07",
-      "last": "2026-12-15"
+      "last": "2026-12-21"
     },
     {
       "name": "DW.com",
@@ -2831,15 +2831,15 @@
     },
     {
       "name": "Capital FM Africa",
-      "count": 8,
+      "count": 10,
       "first": "2026-04-20",
-      "last": "2026-12-11"
+      "last": "2026-12-21"
     },
     {
       "name": "Kenyans.co.ke",
-      "count": 8,
+      "count": 10,
       "first": "2026-05-02",
-      "last": "2026-07-28"
+      "last": "2026-12-21"
     },
     {
       "name": "VOA - Voice of America English News",
@@ -3557,5 +3557,5 @@
     }
   ],
   "firstDate": "1970-01-01",
-  "lastDate": "2026-12-20"
+  "lastDate": "2026-12-21"
 }

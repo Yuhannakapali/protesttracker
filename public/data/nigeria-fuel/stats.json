@@ -111,7 +111,7 @@
     },
     {
       "start": "2012-01-01",
-      "count": 40
+      "count": 41
     },
     {
       "start": "2012-02-01",
@@ -827,15 +827,15 @@
     },
     {
       "start": "2026-12-01",
-      "count": 39
+      "count": 40
     }
   ],
   "sources": [
     {
       "name": "Daily Post Nigeria",
-      "count": 154,
+      "count": 155,
       "first": "2012-01-05",
-      "last": "2026-12-20"
+      "last": "2026-12-21"
     },
     {
       "name": "Vanguard",
@@ -1102,6 +1102,12 @@
       "last": "2026-10-21"
     },
     {
+      "name": "France 24",
+      "count": 3,
+      "first": "2012-01-10",
+      "last": "2012-01-16"
+    },
+    {
       "name": "Galaxy Television",
       "count": 3,
       "first": "2026-10-09",
@@ -1190,12 +1196,6 @@
       "count": 2,
       "first": "2024-09-04",
       "last": "2024-09-05"
-    },
-    {
-      "name": "France 24",
-      "count": 2,
-      "first": "2012-01-10",
-      "last": "2012-01-16"
     },
     {
       "name": "Gistlover",
@@ -1745,5 +1745,5 @@
     }
   ],
   "firstDate": "2009-10-30",
-  "lastDate": "2026-12-20"
+  "lastDate": "2026-12-21"
 }

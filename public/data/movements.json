@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T04:06:00.856Z",
+  "lastUpdated": "2026-12-21T14:19:58.544Z",
   "movements": [
     {
       "id": "india-cjp",
@@ -10,40 +10,45 @@
       "location": "India · Delhi & NCR",
       "year": 2026,
       "logged": "2026-05-20",
-      "articleCount": 5027,
-      "updated": "1d ago",
+      "articleCount": 5030,
+      "updated": "14h ago",
       "description": "A youth-led movement over exam scandals and graduate unemployment, centred on Delhi.",
       "latestHeadlines": [
         {
-          "title": "CJP to join ongoing protest against proposed Vadhvan mega port project in Palghar",
-          "source": "The New Indian Express",
-          "date": "2026-12-20"
+          "title": "CJP to join protest against proposed Vadhvan Port",
+          "source": "Rediff.com",
+          "date": "2026-12-21"
         },
         {
-          "title": "CJP Says It Will Take Part In Ongoing Stir Against Proposed Vadhvan Mega Port In Palghar",
-          "source": "ETV Bharat",
-          "date": "2026-12-20"
+          "title": "CJP to join ongoing stir against proposed Vadhvan port in Palghar | India News",
+          "source": "Hindustan Times",
+          "date": "2026-12-21"
         },
         {
-          "title": "SIR, Constitution Amendment Bill Exposed PM Modi, BJP: CJP Leader Saurav Das",
-          "source": "Deccan Chronicle",
-          "date": "2026-12-20"
+          "title": "Ashutosh Ranka On 'London To Tihar' Autobiography, 'Rang De Basanti Moment', & 'Cynicism Over CJP'",
+          "source": "The Times of India",
+          "date": "2026-12-21"
         }
       ]
     },
     {
       "id": "nigeria-fuel",
       "name": "Fuel Subsidy Protests",
-      "status": "Active",
+      "status": "Escalating",
       "active": true,
       "region": "Africa",
       "location": "Nigeria · Lagos & Abuja",
       "year": 2026,
       "logged": "2026-07-15",
-      "articleCount": 1197,
-      "updated": "1d ago",
+      "articleCount": 1199,
+      "updated": "14h ago",
       "description": "Demonstrations over rising fuel prices and the cost of living following changes to fuel subsidies.",
       "latestHeadlines": [
+        {
+          "title": "BREAKING: NNPC reduces petrol price again by N31",
+          "source": "Daily Post Nigeria",
+          "date": "2026-12-21"
+        },
         {
           "title": "Dangote Refinery reduces petrol price by N106 per litre in one month",
           "source": "Daily Post Nigeria",
@@ -52,11 +57,6 @@
         {
           "title": "NNPC reduces fuel price by N110 per litre in three weeks",
           "source": "Daily Post Nigeria",
-          "date": "2026-12-20"
-        },
-        {
-          "title": "[VIDEO] 2027: I Was Called By God For Liberation Of Oyo People, Says NDP’s Taiwo Otegbeye",
-          "source": "Channels Television",
           "date": "2026-12-20"
         }
       ]
@@ -70,24 +70,24 @@
       "location": "Chile · Santiago",
       "year": 2025,
       "logged": "2025-09-15",
-      "articleCount": 663,
-      "updated": "5d ago",
+      "articleCount": 665,
+      "updated": "14h ago",
       "description": "A campaign calling for changes to the country's privately managed pension system.",
       "latestHeadlines": [
+        {
+          "title": "CEO de Anglo American compromete frenar descargas de Los Bronces tras suspensión de la SMA",
+          "source": "Radio Universidad de Chile",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "Río Mapocho: Autoridades garantizan consumo del agua potable y mantienen suspensión de riego",
+          "source": "Radio Universidad de Chile",
+          "date": "2026-12-21"
+        },
         {
           "title": "“Revisaron carpetas y no personas”: víctimas del estallido exigen suspender revocación de pensiones de gracia",
           "source": "Radio Universidad de Chile",
           "date": "2026-12-16"
-        },
-        {
-          "title": "EXEED VX llega a Chile con suspensión CDC, AWD vectorial y mayor presencia en el segmento SUV",
-          "source": "The Clinic",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "Luksic, Solari, Matte, Yarur, Angelini y Ponce Lerou concentran el 70,2% de las inversiones de las AFP en grupos económicos de matriz nacional",
-          "source": "El Ciudadano",
-          "date": "2026-12-11"
         }
       ]
     },
@@ -100,24 +100,24 @@
       "location": "Kenya · Nairobi",
       "year": 2024,
       "logged": "2024-06-10",
-      "articleCount": 677,
-      "updated": "1d ago",
+      "articleCount": 684,
+      "updated": "14h ago",
       "description": "A youth-led movement against proposed tax measures that ended when the government withdrew the bill.",
       "latestHeadlines": [
         {
-          "title": "Ruto Orders Compensation for Protest Victims by June",
-          "source": "LiveNow Africa",
-          "date": "2026-12-20"
+          "title": "Ruto Warns Opposition Over January Protests, Responds to Gen Z Shooting Claims",
+          "source": "Kenyans.co.ke",
+          "date": "2026-12-21"
         },
         {
-          "title": "Against Necropolitics: The Youth Protests in Kenya",
-          "source": "www.accord.org.za",
-          "date": "2026-12-17"
+          "title": "‘Show me where I said Gen Z should be shot,’ Ruto challenges critics",
+          "source": "Capital FM Africa",
+          "date": "2026-12-21"
         },
         {
-          "title": "TIFA Survey: Unemployment, Poverty and High Cost of Living Top Kenyans’ Concerns",
-          "source": "Capital FM",
-          "date": "2026-12-16"
+          "title": "Ruto Breaks Silence On Gachagua's Planned January Protests, Makes Fresh Promise",
+          "source": "The Kenya Times",
+          "date": "2026-12-21"
         }
       ]
     }

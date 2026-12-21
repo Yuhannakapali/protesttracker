@@ -187,7 +187,7 @@
     },
     {
       "start": "2026-12-01",
-      "count": 224
+      "count": 227
     }
   ],
   "sources": [
@@ -199,9 +199,9 @@
     },
     {
       "name": "The Times of India",
-      "count": 282,
+      "count": 283,
       "first": "2026-06-06",
-      "last": "2026-12-19"
+      "last": "2026-12-21"
     },
     {
       "name": "NDTV",
@@ -211,9 +211,9 @@
     },
     {
       "name": "Hindustan Times",
-      "count": 231,
+      "count": 232,
       "first": "2026-06-06",
-      "last": "2026-12-16"
+      "last": "2026-12-21"
     },
     {
       "name": "The New Indian Express",
@@ -241,9 +241,9 @@
     },
     {
       "name": "Rediff",
-      "count": 121,
+      "count": 122,
       "first": "2026-06-07",
-      "last": "2026-12-11"
+      "last": "2026-12-21"
     },
     {
       "name": "ThePrint",
@@ -2761,5 +2761,5 @@
     }
   ],
   "firstDate": "2023-02-06",
-  "lastDate": "2026-12-20"
+  "lastDate": "2026-12-21"
 }
