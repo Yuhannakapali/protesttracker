@@ -2615,7 +2615,7 @@
     },
     {
       "start": "2024-06-01",
-      "count": 71
+      "count": 70
     },
     {
       "start": "2024-07-01",
@@ -2711,7 +2711,7 @@
     },
     {
       "start": "2026-06-01",
-      "count": 243
+      "count": 246
     },
     {
       "start": "2026-07-01",
@@ -2735,13 +2735,13 @@
     },
     {
       "start": "2026-12-01",
-      "count": 25
+      "count": 26
     }
   ],
   "sources": [
     {
       "name": "Daily Nation",
-      "count": 102,
+      "count": 104,
       "first": "1970-01-01",
       "last": "2026-12-12"
     },
@@ -2880,7 +2880,7 @@
     {
       "name": "Business Daily",
       "count": 5,
-      "first": "2024-06-18",
+      "first": "2025-11-25",
       "last": "2026-06-16"
     },
     {
@@ -3344,6 +3344,12 @@
       "count": 1,
       "first": "2026-08-28",
       "last": "2026-08-28"
+    },
+    {
+      "name": "KBC Digital",
+      "count": 1,
+      "first": "2026-12-21",
+      "last": "2026-12-21"
     },
     {
       "name": "Kroc Institute for International Peace Studies",
