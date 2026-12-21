@@ -1,6 +1,267 @@
 {
-  "generated": "2026-12-20T09:26:49.799Z",
+  "generated": "2026-12-21T10:33:54.229Z",
   "candidates": [
+    {
+      "key": "wd-Q135264147",
+      "source": "wikidata",
+      "confidence": "high",
+      "country": "United States",
+      "countries": [
+        "United States"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/2025_District_Council_33_strike",
+      "needsName": false,
+      "suggested": {
+        "id": "united-states-district-council-33-strike",
+        "name": "2025 District Council 33 strike",
+        "region": "Americas",
+        "location": "United States",
+        "year": 2025,
+        "description": "2025 union action by municipal workers in Philadelphia",
+        "keywords": [
+          "district",
+          "council",
+          "united states",
+          "protest"
+        ],
+        "strictKeywords": [
+          "district",
+          "council"
+        ],
+        "feeds": [
+          "https://news.google.com/rss/search?q=2025%20District%20Council%2033%20strike&hl=en-US&gl=US&ceid=US%3Aen",
+          "https://news.google.com/rss/search?q=United%20States%20protest&hl=en-US&gl=US&ceid=US%3Aen"
+        ],
+        "manualStatus": null,
+        "_source": {
+          "wikidata": "Q135264147",
+          "wikipedia": "https://en.wikipedia.org/wiki/2025_District_Council_33_strike"
+        }
+      }
+    },
+    {
+      "key": "wd-Q135314745",
+      "source": "wikidata",
+      "confidence": "high",
+      "country": "Spain",
+      "countries": [
+        "Spain"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/2025_Torre-Pacheco_unrest",
+      "needsName": false,
+      "suggested": {
+        "id": "spain-torre-pacheco-unrest",
+        "name": "Torre-Pacheco unrest",
+        "region": "Europe",
+        "location": "Spain",
+        "year": 2026,
+        "description": "2025 ethnic riots in Torre-Pacheco, Spain",
+        "keywords": [
+          "torre",
+          "pacheco",
+          "spain",
+          "protest"
+        ],
+        "strictKeywords": [
+          "torre",
+          "pacheco"
+        ],
+        "feeds": [
+          "https://news.google.com/rss/search?q=Torre-Pacheco%20unrest&hl=en-ES&gl=ES&ceid=ES%3Aen",
+          "https://news.google.com/rss/search?q=Spain%20protest&hl=en-ES&gl=ES&ceid=ES%3Aen"
+        ],
+        "manualStatus": null,
+        "_source": {
+          "wikidata": "Q135314745",
+          "wikipedia": "https://en.wikipedia.org/wiki/2025_Torre-Pacheco_unrest"
+        }
+      }
+    },
+    {
+      "key": "wd-Q135441954",
+      "source": "wikidata",
+      "confidence": "high",
+      "country": "Ukraine",
+      "countries": [
+        "Ukraine"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/2025_anti-corruption_protests_in_Ukraine",
+      "needsName": false,
+      "suggested": {
+        "id": "ukraine-ukrainian-protests",
+        "name": "2025 Ukrainian protests",
+        "region": "Europe",
+        "location": "Ukraine",
+        "year": 2025,
+        "description": "Protests against legislation limiting anti-corruption agencies",
+        "keywords": [
+          "ukrainian",
+          "ukraine",
+          "protest"
+        ],
+        "strictKeywords": [
+          "ukrainian"
+        ],
+        "feeds": [
+          "https://news.google.com/rss/search?q=2025%20Ukrainian%20protests&hl=en-UA&gl=UA&ceid=UA%3Aen",
+          "https://news.google.com/rss/search?q=Ukraine%20protest&hl=en-UA&gl=UA&ceid=UA%3Aen"
+        ],
+        "manualStatus": null,
+        "_source": {
+          "wikidata": "Q135441954",
+          "wikipedia": "https://en.wikipedia.org/wiki/2025_anti-corruption_protests_in_Ukraine"
+        }
+      }
+    },
+    {
+      "key": "wd-Q135741899",
+      "source": "wikidata",
+      "confidence": "high",
+      "country": "Mexico",
+      "countries": [
+        "Mexico"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Protests_against_gentrification_in_Mexico_City",
+      "needsName": false,
+      "suggested": {
+        "id": "mexico-protests-against-gentrification-in-mexico-city",
+        "name": "Protests against gentrification in Mexico City",
+        "region": "Americas",
+        "location": "Mexico",
+        "year": 2026,
+        "description": "2025 protests in Mexico",
+        "keywords": [
+          "gentrification",
+          "mexico",
+          "city",
+          "protest"
+        ],
+        "strictKeywords": [
+          "gentrification",
+          "mexico",
+          "city"
+        ],
+        "feeds": [
+          "https://news.google.com/rss/search?q=Protests%20against%20gentrification%20in%20Mexico%20City&hl=en-MX&gl=MX&ceid=MX%3Aen",
+          "https://news.google.com/rss/search?q=Mexico%20protest&hl=en-MX&gl=MX&ceid=MX%3Aen"
+        ],
+        "manualStatus": null,
+        "_source": {
+          "wikidata": "Q135741899",
+          "wikipedia": "https://en.wikipedia.org/wiki/Protests_against_gentrification_in_Mexico_City"
+        }
+      }
+    },
+    {
+      "key": "wd-Q135775281",
+      "source": "wikidata",
+      "confidence": "high",
+      "country": "Indonesia",
+      "countries": [
+        "Indonesia"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/2025_Pati_demonstrations",
+      "needsName": false,
+      "suggested": {
+        "id": "indonesia-pati-demonstrations",
+        "name": "2025 Pati demonstrations",
+        "region": "Asia",
+        "location": "Indonesia",
+        "year": 2025,
+        "description": "protest on government of Pati's policy on August 2025",
+        "keywords": [
+          "pati",
+          "indonesia",
+          "protest"
+        ],
+        "strictKeywords": [
+          "pati"
+        ],
+        "feeds": [
+          "https://news.google.com/rss/search?q=2025%20Pati%20demonstrations&hl=en-ID&gl=ID&ceid=ID%3Aen",
+          "https://news.google.com/rss/search?q=Indonesia%20protest&hl=en-ID&gl=ID&ceid=ID%3Aen"
+        ],
+        "manualStatus": null,
+        "_source": {
+          "wikidata": "Q135775281",
+          "wikipedia": "https://en.wikipedia.org/wiki/2025_Pati_demonstrations"
+        }
+      }
+    },
+    {
+      "key": "wd-Q135989908",
+      "source": "wikidata",
+      "confidence": "high",
+      "country": "Indonesia",
+      "countries": [
+        "Indonesia"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/August_2025_Indonesian_protests",
+      "needsName": false,
+      "suggested": {
+        "id": "indonesia-august-september-indonesian-protests",
+        "name": "August–September 2025 Indonesian protests",
+        "region": "Asia",
+        "location": "Indonesia",
+        "year": 2025,
+        "description": "protests in Indonesia since August 2025",
+        "keywords": [
+          "indonesian",
+          "indonesia",
+          "protest"
+        ],
+        "strictKeywords": [
+          "indonesian"
+        ],
+        "feeds": [
+          "https://news.google.com/rss/search?q=August%E2%80%93September%202025%20Indonesian%20protests&hl=en-ID&gl=ID&ceid=ID%3Aen",
+          "https://news.google.com/rss/search?q=Indonesia%20protest&hl=en-ID&gl=ID&ceid=ID%3Aen"
+        ],
+        "manualStatus": null,
+        "_source": {
+          "wikidata": "Q135989908",
+          "wikipedia": "https://en.wikipedia.org/wiki/August_2025_Indonesian_protests"
+        }
+      }
+    },
+    {
+      "key": "wd-Q136160164",
+      "source": "wikidata",
+      "confidence": "high",
+      "country": "Nepal",
+      "countries": [
+        "Nepal"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/2025_Nepalese_Gen_Z_protests",
+      "needsName": false,
+      "suggested": {
+        "id": "nepal-nepalese-gen-z-protests",
+        "name": "2025 Nepalese Gen Z protests",
+        "region": "Asia",
+        "location": "Nepal",
+        "year": 2025,
+        "description": "anti-government protests in Nepal",
+        "keywords": [
+          "nepalese",
+          "gen",
+          "nepal",
+          "protest"
+        ],
+        "strictKeywords": [
+          "nepalese",
+          "gen"
+        ],
+        "feeds": [
+          "https://news.google.com/rss/search?q=2025%20Nepalese%20Gen%20Z%20protests&hl=en-NP&gl=NP&ceid=NP%3Aen",
+          "https://news.google.com/rss/search?q=Nepal%20protest&hl=en-NP&gl=NP&ceid=NP%3Aen"
+        ],
+        "manualStatus": null,
+        "_source": {
+          "wikidata": "Q136160164",
+          "wikipedia": "https://en.wikipedia.org/wiki/2025_Nepalese_Gen_Z_protests"
+        }
+      }
+    },
     {
       "key": "wd-Q136682955",
       "source": "wikidata",
@@ -716,209 +977,22 @@
       }
     },
     {
-      "key": "wd-Q135264147",
-      "source": "wikidata",
-      "confidence": "high",
-      "country": "United States",
-      "countries": [
-        "United States"
-      ],
-      "wikipedia": "https://en.wikipedia.org/wiki/2025_District_Council_33_strike",
-      "needsName": false,
-      "suggested": {
-        "id": "united-states-district-council-33-strike",
-        "name": "2025 District Council 33 strike",
-        "region": "Americas",
-        "location": "United States",
-        "year": 2025,
-        "description": "2025 union action by municipal workers in Philadelphia",
-        "keywords": [
-          "district",
-          "council",
-          "united states",
-          "protest"
-        ],
-        "strictKeywords": [
-          "district",
-          "council"
-        ],
-        "feeds": [
-          "https://news.google.com/rss/search?q=2025%20District%20Council%2033%20strike&hl=en-US&gl=US&ceid=US%3Aen",
-          "https://news.google.com/rss/search?q=United%20States%20protest&hl=en-US&gl=US&ceid=US%3Aen"
-        ],
-        "manualStatus": null,
-        "_source": {
-          "wikidata": "Q135264147",
-          "wikipedia": "https://en.wikipedia.org/wiki/2025_District_Council_33_strike"
-        }
-      }
-    },
-    {
-      "key": "wd-Q135314745",
-      "source": "wikidata",
-      "confidence": "high",
-      "country": "Spain",
-      "countries": [
-        "Spain"
-      ],
-      "wikipedia": "https://en.wikipedia.org/wiki/2025_Torre-Pacheco_unrest",
-      "needsName": false,
-      "suggested": {
-        "id": "spain-torre-pacheco-unrest",
-        "name": "Torre-Pacheco unrest",
-        "region": "Europe",
-        "location": "Spain",
-        "year": 2026,
-        "description": "2025 ethnic riots in Torre-Pacheco, Spain",
-        "keywords": [
-          "torre",
-          "pacheco",
-          "spain",
-          "protest"
-        ],
-        "strictKeywords": [
-          "torre",
-          "pacheco"
-        ],
-        "feeds": [
-          "https://news.google.com/rss/search?q=Torre-Pacheco%20unrest&hl=en-ES&gl=ES&ceid=ES%3Aen",
-          "https://news.google.com/rss/search?q=Spain%20protest&hl=en-ES&gl=ES&ceid=ES%3Aen"
-        ],
-        "manualStatus": null,
-        "_source": {
-          "wikidata": "Q135314745",
-          "wikipedia": "https://en.wikipedia.org/wiki/2025_Torre-Pacheco_unrest"
-        }
-      }
-    },
-    {
-      "key": "wd-Q135441954",
-      "source": "wikidata",
-      "confidence": "high",
-      "country": "Ukraine",
-      "countries": [
-        "Ukraine"
-      ],
-      "wikipedia": "https://en.wikipedia.org/wiki/2025_anti-corruption_protests_in_Ukraine",
-      "needsName": false,
-      "suggested": {
-        "id": "ukraine-ukrainian-protests",
-        "name": "2025 Ukrainian protests",
-        "region": "Europe",
-        "location": "Ukraine",
-        "year": 2025,
-        "description": "Protests against legislation limiting anti-corruption agencies",
-        "keywords": [
-          "ukrainian",
-          "ukraine",
-          "protest"
-        ],
-        "strictKeywords": [
-          "ukrainian"
-        ],
-        "feeds": [
-          "https://news.google.com/rss/search?q=2025%20Ukrainian%20protests&hl=en-UA&gl=UA&ceid=UA%3Aen",
-          "https://news.google.com/rss/search?q=Ukraine%20protest&hl=en-UA&gl=UA&ceid=UA%3Aen"
-        ],
-        "manualStatus": null,
-        "_source": {
-          "wikidata": "Q135441954",
-          "wikipedia": "https://en.wikipedia.org/wiki/2025_anti-corruption_protests_in_Ukraine"
-        }
-      }
-    },
-    {
-      "key": "wd-Q135741899",
-      "source": "wikidata",
-      "confidence": "high",
-      "country": "Mexico",
-      "countries": [
-        "Mexico"
-      ],
-      "wikipedia": "https://en.wikipedia.org/wiki/Protests_against_gentrification_in_Mexico_City",
-      "needsName": false,
-      "suggested": {
-        "id": "mexico-protests-against-gentrification-in-mexico-city",
-        "name": "Protests against gentrification in Mexico City",
-        "region": "Americas",
-        "location": "Mexico",
-        "year": 2026,
-        "description": "2025 protests in Mexico",
-        "keywords": [
-          "gentrification",
-          "mexico",
-          "city",
-          "protest"
-        ],
-        "strictKeywords": [
-          "gentrification",
-          "mexico",
-          "city"
-        ],
-        "feeds": [
-          "https://news.google.com/rss/search?q=Protests%20against%20gentrification%20in%20Mexico%20City&hl=en-MX&gl=MX&ceid=MX%3Aen",
-          "https://news.google.com/rss/search?q=Mexico%20protest&hl=en-MX&gl=MX&ceid=MX%3Aen"
-        ],
-        "manualStatus": null,
-        "_source": {
-          "wikidata": "Q135741899",
-          "wikipedia": "https://en.wikipedia.org/wiki/Protests_against_gentrification_in_Mexico_City"
-        }
-      }
-    },
-    {
-      "key": "wd-Q135775281",
+      "key": "wd-Q141902100",
       "source": "wikidata",
       "confidence": "high",
       "country": "Indonesia",
       "countries": [
         "Indonesia"
       ],
-      "wikipedia": "https://en.wikipedia.org/wiki/2025_Pati_demonstrations",
+      "wikipedia": "https://en.wikipedia.org/wiki/October_2026_Indonesian_protests",
       "needsName": false,
       "suggested": {
-        "id": "indonesia-pati-demonstrations",
-        "name": "2025 Pati demonstrations",
+        "id": "indonesia-october-indonesian-protests",
+        "name": "October 2026 Indonesian protests",
         "region": "Asia",
         "location": "Indonesia",
-        "year": 2025,
-        "description": "protest on government of Pati's policy on August 2025",
-        "keywords": [
-          "pati",
-          "indonesia",
-          "protest"
-        ],
-        "strictKeywords": [
-          "pati"
-        ],
-        "feeds": [
-          "https://news.google.com/rss/search?q=2025%20Pati%20demonstrations&hl=en-ID&gl=ID&ceid=ID%3Aen",
-          "https://news.google.com/rss/search?q=Indonesia%20protest&hl=en-ID&gl=ID&ceid=ID%3Aen"
-        ],
-        "manualStatus": null,
-        "_source": {
-          "wikidata": "Q135775281",
-          "wikipedia": "https://en.wikipedia.org/wiki/2025_Pati_demonstrations"
-        }
-      }
-    },
-    {
-      "key": "wd-Q135989908",
-      "source": "wikidata",
-      "confidence": "high",
-      "country": "Indonesia",
-      "countries": [
-        "Indonesia"
-      ],
-      "wikipedia": "https://en.wikipedia.org/wiki/August_2025_Indonesian_protests",
-      "needsName": false,
-      "suggested": {
-        "id": "indonesia-august-september-indonesian-protests",
-        "name": "August–September 2025 Indonesian protests",
-        "region": "Asia",
-        "location": "Indonesia",
-        "year": 2025,
-        "description": "protests in Indonesia since August 2025",
+        "year": 2026,
+        "description": "series of protests in October 2026 in Indonesia",
         "keywords": [
           "indonesian",
           "indonesia",
@@ -928,51 +1002,123 @@
           "indonesian"
         ],
         "feeds": [
-          "https://news.google.com/rss/search?q=August%E2%80%93September%202025%20Indonesian%20protests&hl=en-ID&gl=ID&ceid=ID%3Aen",
+          "https://news.google.com/rss/search?q=October%202026%20Indonesian%20protests&hl=en-ID&gl=ID&ceid=ID%3Aen",
           "https://news.google.com/rss/search?q=Indonesia%20protest&hl=en-ID&gl=ID&ceid=ID%3Aen"
         ],
         "manualStatus": null,
         "_source": {
-          "wikidata": "Q135989908",
-          "wikipedia": "https://en.wikipedia.org/wiki/August_2025_Indonesian_protests"
+          "wikidata": "Q141902100",
+          "wikipedia": "https://en.wikipedia.org/wiki/October_2026_Indonesian_protests"
         }
       }
     },
     {
-      "key": "wd-Q136160164",
+      "key": "wd-Q142084937",
       "source": "wikidata",
       "confidence": "high",
-      "country": "Nepal",
+      "country": "Bangladesh",
       "countries": [
-        "Nepal"
+        "Bangladesh"
       ],
-      "wikipedia": "https://en.wikipedia.org/wiki/2025_Nepalese_Gen_Z_protests",
+      "wikipedia": "https://en.wikipedia.org/wiki/2026_Bangladesh_garment_workers_protests",
       "needsName": false,
       "suggested": {
-        "id": "nepal-nepalese-gen-z-protests",
-        "name": "2025 Nepalese Gen Z protests",
+        "id": "bangladesh-bangladesh-garment-workers-protests",
+        "name": "2026 Bangladesh garment workers protests",
         "region": "Asia",
-        "location": "Nepal",
-        "year": 2025,
-        "description": "anti-government protests in Nepal",
+        "location": "Bangladesh",
+        "year": 2026,
+        "description": "Ongoing labour protests in Bangladesh over garment sector minimum wages",
         "keywords": [
-          "nepalese",
-          "gen",
-          "nepal",
+          "bangladesh",
+          "garment",
+          "workers",
           "protest"
         ],
         "strictKeywords": [
-          "nepalese",
-          "gen"
+          "bangladesh",
+          "garment",
+          "workers"
         ],
         "feeds": [
-          "https://news.google.com/rss/search?q=2025%20Nepalese%20Gen%20Z%20protests&hl=en-NP&gl=NP&ceid=NP%3Aen",
-          "https://news.google.com/rss/search?q=Nepal%20protest&hl=en-NP&gl=NP&ceid=NP%3Aen"
+          "https://news.google.com/rss/search?q=2026%20Bangladesh%20garment%20workers%20protests&hl=en-BD&gl=BD&ceid=BD%3Aen",
+          "https://news.google.com/rss/search?q=Bangladesh%20protest&hl=en-BD&gl=BD&ceid=BD%3Aen"
         ],
         "manualStatus": null,
         "_source": {
-          "wikidata": "Q136160164",
-          "wikipedia": "https://en.wikipedia.org/wiki/2025_Nepalese_Gen_Z_protests"
+          "wikidata": "Q142084937",
+          "wikipedia": "https://en.wikipedia.org/wiki/2026_Bangladesh_garment_workers_protests"
+        }
+      }
+    },
+    {
+      "key": "wd-Q142379003",
+      "source": "wikidata",
+      "confidence": "high",
+      "country": "Indonesia",
+      "countries": [
+        "Indonesia"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/2026_Papua_riots",
+      "needsName": false,
+      "suggested": {
+        "id": "indonesia-papua-protests",
+        "name": "2026 Papua protests",
+        "region": "Asia",
+        "location": "Indonesia",
+        "year": 2026,
+        "description": "ongoing protests in Western New Guinea",
+        "keywords": [
+          "papua",
+          "indonesia",
+          "protest"
+        ],
+        "strictKeywords": [
+          "papua"
+        ],
+        "feeds": [
+          "https://news.google.com/rss/search?q=2026%20Papua%20protests&hl=en-ID&gl=ID&ceid=ID%3Aen",
+          "https://news.google.com/rss/search?q=Indonesia%20protest&hl=en-ID&gl=ID&ceid=ID%3Aen"
+        ],
+        "manualStatus": null,
+        "_source": {
+          "wikidata": "Q142379003",
+          "wikipedia": "https://en.wikipedia.org/wiki/2026_Papua_riots"
+        }
+      }
+    },
+    {
+      "key": "wd-Q142407801",
+      "source": "wikidata",
+      "confidence": "high",
+      "country": "Lebanon",
+      "countries": [
+        "Lebanon"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/2026_Lebanese_protests",
+      "needsName": false,
+      "suggested": {
+        "id": "lebanon-lebanon-protests",
+        "name": "2026 Lebanon protests",
+        "region": "Middle East",
+        "location": "Lebanon",
+        "year": 2026,
+        "description": "Series of political protests in Lebanon",
+        "keywords": [
+          "lebanon",
+          "protest"
+        ],
+        "strictKeywords": [
+          "lebanon"
+        ],
+        "feeds": [
+          "https://news.google.com/rss/search?q=2026%20Lebanon%20protests&hl=en-LB&gl=LB&ceid=LB%3Aen",
+          "https://news.google.com/rss/search?q=Lebanon%20protest&hl=en-LB&gl=LB&ceid=LB%3Aen"
+        ],
+        "manualStatus": null,
+        "_source": {
+          "wikidata": "Q142407801",
+          "wikipedia": "https://en.wikipedia.org/wiki/2026_Lebanese_protests"
         }
       }
     },
@@ -1476,152 +1622,6 @@
         "_source": {
           "wikidata": "Q140379081",
           "wikipedia": "https://en.wikipedia.org/wiki/2026_Azad_Kashmir_protests"
-        }
-      }
-    },
-    {
-      "key": "wd-Q141902100",
-      "source": "wikidata",
-      "confidence": "high",
-      "country": "Indonesia",
-      "countries": [
-        "Indonesia"
-      ],
-      "wikipedia": "https://en.wikipedia.org/wiki/October_2026_Indonesian_protests",
-      "needsName": false,
-      "suggested": {
-        "id": "indonesia-october-indonesian-protests",
-        "name": "October 2026 Indonesian protests",
-        "region": "Asia",
-        "location": "Indonesia",
-        "year": 2026,
-        "description": "series of protests in October 2026 in Indonesia",
-        "keywords": [
-          "indonesian",
-          "indonesia",
-          "protest"
-        ],
-        "strictKeywords": [
-          "indonesian"
-        ],
-        "feeds": [
-          "https://news.google.com/rss/search?q=October%202026%20Indonesian%20protests&hl=en-ID&gl=ID&ceid=ID%3Aen",
-          "https://news.google.com/rss/search?q=Indonesia%20protest&hl=en-ID&gl=ID&ceid=ID%3Aen"
-        ],
-        "manualStatus": null,
-        "_source": {
-          "wikidata": "Q141902100",
-          "wikipedia": "https://en.wikipedia.org/wiki/October_2026_Indonesian_protests"
-        }
-      }
-    },
-    {
-      "key": "wd-Q142084937",
-      "source": "wikidata",
-      "confidence": "high",
-      "country": "Bangladesh",
-      "countries": [
-        "Bangladesh"
-      ],
-      "wikipedia": "https://en.wikipedia.org/wiki/2026_Bangladesh_garment_workers_protests",
-      "needsName": false,
-      "suggested": {
-        "id": "bangladesh-bangladesh-garment-workers-protests",
-        "name": "2026 Bangladesh garment workers protests",
-        "region": "Asia",
-        "location": "Bangladesh",
-        "year": 2026,
-        "description": "Ongoing labour protests in Bangladesh over garment sector minimum wages",
-        "keywords": [
-          "bangladesh",
-          "garment",
-          "workers",
-          "protest"
-        ],
-        "strictKeywords": [
-          "bangladesh",
-          "garment",
-          "workers"
-        ],
-        "feeds": [
-          "https://news.google.com/rss/search?q=2026%20Bangladesh%20garment%20workers%20protests&hl=en-BD&gl=BD&ceid=BD%3Aen",
-          "https://news.google.com/rss/search?q=Bangladesh%20protest&hl=en-BD&gl=BD&ceid=BD%3Aen"
-        ],
-        "manualStatus": null,
-        "_source": {
-          "wikidata": "Q142084937",
-          "wikipedia": "https://en.wikipedia.org/wiki/2026_Bangladesh_garment_workers_protests"
-        }
-      }
-    },
-    {
-      "key": "wd-Q142379003",
-      "source": "wikidata",
-      "confidence": "high",
-      "country": "Indonesia",
-      "countries": [
-        "Indonesia"
-      ],
-      "wikipedia": "https://en.wikipedia.org/wiki/2026_Papua_riots",
-      "needsName": false,
-      "suggested": {
-        "id": "indonesia-papua-protests",
-        "name": "2026 Papua protests",
-        "region": "Asia",
-        "location": "Indonesia",
-        "year": 2026,
-        "description": "ongoing protests in Western New Guinea",
-        "keywords": [
-          "papua",
-          "indonesia",
-          "protest"
-        ],
-        "strictKeywords": [
-          "papua"
-        ],
-        "feeds": [
-          "https://news.google.com/rss/search?q=2026%20Papua%20protests&hl=en-ID&gl=ID&ceid=ID%3Aen",
-          "https://news.google.com/rss/search?q=Indonesia%20protest&hl=en-ID&gl=ID&ceid=ID%3Aen"
-        ],
-        "manualStatus": null,
-        "_source": {
-          "wikidata": "Q142379003",
-          "wikipedia": "https://en.wikipedia.org/wiki/2026_Papua_riots"
-        }
-      }
-    },
-    {
-      "key": "wd-Q142407801",
-      "source": "wikidata",
-      "confidence": "high",
-      "country": "Lebanon",
-      "countries": [
-        "Lebanon"
-      ],
-      "wikipedia": "https://en.wikipedia.org/wiki/2026_Lebanese_protests",
-      "needsName": false,
-      "suggested": {
-        "id": "lebanon-lebanon-protests",
-        "name": "2026 Lebanon protests",
-        "region": "Middle East",
-        "location": "Lebanon",
-        "year": 2026,
-        "description": "Series of political protests in Lebanon",
-        "keywords": [
-          "lebanon",
-          "protest"
-        ],
-        "strictKeywords": [
-          "lebanon"
-        ],
-        "feeds": [
-          "https://news.google.com/rss/search?q=2026%20Lebanon%20protests&hl=en-LB&gl=LB&ceid=LB%3Aen",
-          "https://news.google.com/rss/search?q=Lebanon%20protest&hl=en-LB&gl=LB&ceid=LB%3Aen"
-        ],
-        "manualStatus": null,
-        "_source": {
-          "wikidata": "Q142407801",
-          "wikipedia": "https://en.wikipedia.org/wiki/2026_Lebanese_protests"
         }
       }
     },
