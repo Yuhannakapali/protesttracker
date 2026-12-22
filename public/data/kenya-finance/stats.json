@@ -3,7 +3,7 @@
   "buckets": [
     {
       "start": "1970-01-01",
-      "count": 1
+      "count": 9
     },
     {
       "start": "1970-02-01",
@@ -2703,7 +2703,7 @@
     },
     {
       "start": "2026-04-01",
-      "count": 26
+      "count": 25
     },
     {
       "start": "2026-05-01",
@@ -2711,7 +2711,7 @@
     },
     {
       "start": "2026-06-01",
-      "count": 250
+      "count": 245
     },
     {
       "start": "2026-07-01",
@@ -2741,7 +2741,7 @@
   "sources": [
     {
       "name": "Daily Nation",
-      "count": 105,
+      "count": 106,
       "first": "1970-01-01",
       "last": "2026-12-12"
     },
@@ -2753,9 +2753,9 @@
     },
     {
       "name": "Citizen Digital",
-      "count": 45,
+      "count": 46,
       "first": "2024-06-22",
-      "last": "2026-12-10"
+      "last": "2026-12-22"
     },
     {
       "name": "BBC",
@@ -2970,8 +2970,8 @@
     {
       "name": "Britannica",
       "count": 3,
-      "first": "2026-11-30",
-      "last": "2026-12-03"
+      "first": "1970-01-01",
+      "last": "2026-11-30"
     },
     {
       "name": "CNBC Africa",
@@ -3142,7 +3142,7 @@
       "last": "2026-09-12"
     },
     {
-      "name": "5050 Markets",
+      "name": "5050 Markets Kenya",
       "count": 1,
       "first": "2026-11-23",
       "last": "2026-11-23"
@@ -3569,5 +3569,5 @@
     }
   ],
   "firstDate": "1970-01-01",
-  "lastDate": "2026-12-21"
+  "lastDate": "2026-12-22"
 }

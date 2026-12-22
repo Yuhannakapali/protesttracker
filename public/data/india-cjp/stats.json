@@ -167,7 +167,7 @@
     },
     {
       "start": "2026-07-01",
-      "count": 213
+      "count": 214
     },
     {
       "start": "2026-08-01",
@@ -187,7 +187,7 @@
     },
     {
       "start": "2026-12-01",
-      "count": 228
+      "count": 229
     }
   ],
   "sources": [
@@ -301,9 +301,9 @@
     },
     {
       "name": "ETV Bharat",
-      "count": 54,
+      "count": 55,
       "first": "2026-08-06",
-      "last": "2026-12-16"
+      "last": "2026-12-22"
     },
     {
       "name": "The Statesman",
@@ -366,16 +366,16 @@
       "last": "2026-11-26"
     },
     {
+      "name": "Al Jazeera",
+      "count": 32,
+      "first": "2026-05-20",
+      "last": "2026-10-21"
+    },
+    {
       "name": "DW.com",
       "count": 32,
       "first": "2026-07-21",
       "last": "2026-10-29"
-    },
-    {
-      "name": "Al Jazeera",
-      "count": 31,
-      "first": "2026-05-20",
-      "last": "2026-10-21"
     },
     {
       "name": "BBC",
