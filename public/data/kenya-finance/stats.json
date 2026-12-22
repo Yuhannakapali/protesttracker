@@ -2711,7 +2711,7 @@
     },
     {
       "start": "2026-06-01",
-      "count": 246
+      "count": 250
     },
     {
       "start": "2026-07-01",
@@ -2741,7 +2741,7 @@
   "sources": [
     {
       "name": "Daily Nation",
-      "count": 104,
+      "count": 105,
       "first": "1970-01-01",
       "last": "2026-12-12"
     },
@@ -2872,6 +2872,12 @@
       "last": "2026-08-28"
     },
     {
+      "name": "Nairobi Leo",
+      "count": 6,
+      "first": "2026-06-23",
+      "last": "2026-12-10"
+    },
+    {
       "name": "RFI",
       "count": 6,
       "first": "2024-06-26",
@@ -2896,12 +2902,6 @@
       "last": "2026-12-20"
     },
     {
-      "name": "Nairobi Leo",
-      "count": 5,
-      "first": "2026-06-23",
-      "last": "2026-12-10"
-    },
-    {
       "name": "Africanews",
       "count": 4,
       "first": "2024-08-13",
@@ -2918,6 +2918,12 @@
       "count": 4,
       "first": "2024-06-26",
       "last": "2025-06-25"
+    },
+    {
+      "name": "Daily Monitor",
+      "count": 4,
+      "first": "2026-06-04",
+      "last": "2026-06-04"
     },
     {
       "name": "Dawan Africa",
@@ -2972,12 +2978,6 @@
       "count": 3,
       "first": "2024-06-27",
       "last": "2025-07-04"
-    },
-    {
-      "name": "Daily Monitor",
-      "count": 3,
-      "first": "2026-06-04",
-      "last": "2026-06-04"
     },
     {
       "name": "Democracy in Africa",
@@ -3476,6 +3476,12 @@
       "count": 1,
       "first": "2024-06-27",
       "last": "2024-06-27"
+    },
+    {
+      "name": "The Citizen",
+      "count": 1,
+      "first": "2026-06-06",
+      "last": "2026-06-06"
     },
     {
       "name": "The Elephant",
