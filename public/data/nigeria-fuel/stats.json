@@ -827,7 +827,7 @@
     },
     {
       "start": "2026-12-01",
-      "count": 43
+      "count": 44
     }
   ],
   "sources": [
@@ -857,7 +857,7 @@
     },
     {
       "name": "Vanguard News",
-      "count": 59,
+      "count": 58,
       "first": "2012-03-08",
       "last": "2026-12-02"
     },
@@ -881,9 +881,9 @@
     },
     {
       "name": "Premium Times",
-      "count": 33,
+      "count": 34,
       "first": "2026-09-11",
-      "last": "2026-12-18"
+      "last": "2026-12-22"
     },
     {
       "name": "Ripples Nigeria",
@@ -940,6 +940,12 @@
       "last": "2026-10-21"
     },
     {
+      "name": "THISDAYLIVE",
+      "count": 15,
+      "first": "2023-01-26",
+      "last": "2026-11-10"
+    },
+    {
       "name": "Al Jazeera",
       "count": 14,
       "first": "2012-01-04",
@@ -955,13 +961,7 @@
       "name": "LEADERSHIP Newspapers",
       "count": 14,
       "first": "2023-07-28",
-      "last": "2026-12-21"
-    },
-    {
-      "name": "THISDAYLIVE",
-      "count": 14,
-      "first": "2023-01-26",
-      "last": "2026-11-10"
+      "last": "2026-12-22"
     },
     {
       "name": "TVC News",
@@ -1178,6 +1178,12 @@
       "count": 2,
       "first": "2026-10-09",
       "last": "2026-11-30"
+    },
+    {
+      "name": "Daily Nigerian",
+      "count": 2,
+      "first": "2026-10-20",
+      "last": "2026-11-09"
     },
     {
       "name": "Daily Report Nigeria",
@@ -1412,12 +1418,6 @@
       "count": 1,
       "first": "2026-10-13",
       "last": "2026-10-13"
-    },
-    {
-      "name": "Daily Nigerian",
-      "count": 1,
-      "first": "2026-11-09",
-      "last": "2026-11-09"
     },
     {
       "name": "DAILY TIMES Nigeria",
@@ -1736,12 +1736,6 @@
       "count": 1,
       "first": "2026-11-22",
       "last": "2026-11-22"
-    },
-    {
-      "name": "شبكة تواصل الإخبارية",
-      "count": 1,
-      "first": "2026-10-21",
-      "last": "2026-10-21"
     }
   ],
   "firstDate": "2009-10-30",
