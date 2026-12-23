@@ -183,31 +183,31 @@
     },
     {
       "start": "2026-11-01",
-      "count": 567
+      "count": 568
     },
     {
       "start": "2026-12-01",
-      "count": 231
+      "count": 235
     }
   ],
   "sources": [
     {
       "name": "The Hindu",
-      "count": 421,
+      "count": 422,
       "first": "2026-06-06",
-      "last": "2026-12-20"
+      "last": "2026-12-23"
     },
     {
       "name": "The Times of India",
-      "count": 283,
+      "count": 284,
       "first": "2026-06-06",
-      "last": "2026-12-21"
+      "last": "2026-12-23"
     },
     {
       "name": "NDTV",
-      "count": 265,
+      "count": 267,
       "first": "2026-05-12",
-      "last": "2026-12-22"
+      "last": "2026-12-23"
     },
     {
       "name": "Hindustan Times",
@@ -301,7 +301,7 @@
     },
     {
       "name": "ETV Bharat",
-      "count": 55,
+      "count": 56,
       "first": "2026-08-06",
       "last": "2026-12-22"
     },
@@ -486,16 +486,16 @@
       "last": "2026-11-25"
     },
     {
+      "name": "Reuters Connect",
+      "count": 18,
+      "first": "2026-08-29",
+      "last": "2026-12-09"
+    },
+    {
       "name": "Daily Pioneer",
       "count": 17,
       "first": "2026-08-17",
       "last": "2026-11-06"
-    },
-    {
-      "name": "Reuters Connect",
-      "count": 17,
-      "first": "2026-08-29",
-      "last": "2026-12-09"
     },
     {
       "name": "LawChakra",
@@ -2088,12 +2088,6 @@
       "last": "2026-10-17"
     },
     {
-      "name": "India Shipping News",
-      "count": 1,
-      "first": "2026-12-22",
-      "last": "2026-12-22"
-    },
-    {
       "name": "India Weekly",
       "count": 1,
       "first": "2026-10-09",
@@ -2773,5 +2767,5 @@
     }
   ],
   "firstDate": "2023-02-06",
-  "lastDate": "2026-12-22"
+  "lastDate": "2026-12-23"
 }
