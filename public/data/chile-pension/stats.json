@@ -347,7 +347,7 @@
     },
     {
       "start": "2020-07-01",
-      "count": 16
+      "count": 17
     },
     {
       "start": "2020-08-01",
@@ -379,7 +379,7 @@
     },
     {
       "start": "2021-03-01",
-      "count": 1
+      "count": 2
     },
     {
       "start": "2021-04-01",
@@ -679,13 +679,13 @@
     },
     {
       "name": "La Izquierda Diario",
-      "count": 26,
+      "count": 28,
       "first": "2015-04-23",
       "last": "2026-11-02"
     },
     {
       "name": "La Izquierda Diario Chile",
-      "count": 18,
+      "count": 17,
       "first": "2015-06-19",
       "last": "2025-01-28"
     },
@@ -1294,6 +1294,12 @@
       "count": 1,
       "first": "2026-11-17",
       "last": "2026-11-17"
+    },
+    {
+      "name": "Diario Expreso",
+      "count": 1,
+      "first": "2021-03-30",
+      "last": "2021-03-30"
     },
     {
       "name": "Diario Financiero",
