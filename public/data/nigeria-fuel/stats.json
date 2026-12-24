@@ -857,7 +857,7 @@
     },
     {
       "name": "Vanguard News",
-      "count": 59,
+      "count": 58,
       "first": "2012-03-08",
       "last": "2026-12-02"
     },
@@ -940,6 +940,12 @@
       "last": "2026-10-21"
     },
     {
+      "name": "THISDAYLIVE",
+      "count": 15,
+      "first": "2023-01-26",
+      "last": "2026-11-10"
+    },
+    {
       "name": "Al Jazeera",
       "count": 14,
       "first": "2012-01-04",
@@ -955,13 +961,7 @@
       "name": "LEADERSHIP Newspapers",
       "count": 14,
       "first": "2023-07-28",
-      "last": "2026-12-23"
-    },
-    {
-      "name": "THISDAYLIVE",
-      "count": 14,
-      "first": "2023-01-26",
-      "last": "2026-11-10"
+      "last": "2026-12-24"
     },
     {
       "name": "TVC News",
@@ -1739,5 +1739,5 @@
     }
   ],
   "firstDate": "2009-10-30",
-  "lastDate": "2026-12-23"
+  "lastDate": "2026-12-24"
 }

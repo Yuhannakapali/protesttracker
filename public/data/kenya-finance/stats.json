@@ -147,7 +147,7 @@
     },
     {
       "start": "2026-10-01",
-      "count": 21
+      "count": 22
     },
     {
       "start": "2026-11-01",
@@ -155,7 +155,7 @@
     },
     {
       "start": "2026-12-01",
-      "count": 33
+      "count": 34
     }
   ],
   "sources": [
@@ -167,7 +167,7 @@
     },
     {
       "name": "People Daily",
-      "count": 53,
+      "count": 54,
       "first": "2025-11-02",
       "last": "2026-12-23"
     },
@@ -214,15 +214,15 @@
       "last": "2026-11-23"
     },
     {
+      "name": "The Standard",
+      "count": 15,
+      "first": "2026-08-07",
+      "last": "2026-12-24"
+    },
+    {
       "name": "The Kenya Times",
       "count": 14,
       "first": "2024-05-23",
-      "last": "2026-12-21"
-    },
-    {
-      "name": "The Standard",
-      "count": 14,
-      "first": "2026-08-07",
       "last": "2026-12-21"
     },
     {
@@ -1007,5 +1007,5 @@
     }
   ],
   "firstDate": "2023-10-20",
-  "lastDate": "2026-12-23"
+  "lastDate": "2026-12-24"
 }
