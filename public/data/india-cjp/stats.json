@@ -187,7 +187,7 @@
     },
     {
       "start": "2026-12-01",
-      "count": 240
+      "count": 242
     }
   ],
   "sources": [
@@ -426,16 +426,16 @@
       "last": "2026-12-18"
     },
     {
+      "name": "OpIndia",
+      "count": 22,
+      "first": "2026-08-17",
+      "last": "2026-12-24"
+    },
+    {
       "name": "WION",
       "count": 22,
       "first": "2026-07-23",
       "last": "2026-10-22"
-    },
-    {
-      "name": "OpIndia",
-      "count": 21,
-      "first": "2026-08-17",
-      "last": "2026-12-02"
     },
     {
       "name": "Pragativadi",
@@ -858,6 +858,12 @@
       "last": "2026-11-21"
     },
     {
+      "name": "Gujarat Samachar",
+      "count": 5,
+      "first": "2026-10-02",
+      "last": "2026-12-24"
+    },
+    {
       "name": "LatestLY",
       "count": 5,
       "first": "2026-07-20",
@@ -1012,12 +1018,6 @@
       "count": 4,
       "first": "2026-11-26",
       "last": "2026-12-18"
-    },
-    {
-      "name": "Gujarat Samachar",
-      "count": 4,
-      "first": "2026-10-02",
-      "last": "2026-11-29"
     },
     {
       "name": "Gulf News",
@@ -2767,5 +2767,5 @@
     }
   ],
   "firstDate": "2023-02-06",
-  "lastDate": "2026-12-23"
+  "lastDate": "2026-12-24"
 }
