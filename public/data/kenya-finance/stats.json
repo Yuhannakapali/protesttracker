@@ -39,7 +39,7 @@
     },
     {
       "start": "2024-07-01",
-      "count": 48
+      "count": 49
     },
     {
       "start": "2024-08-01",
@@ -131,7 +131,7 @@
     },
     {
       "start": "2026-06-01",
-      "count": 265
+      "count": 266
     },
     {
       "start": "2026-07-01",
@@ -161,7 +161,7 @@
   "sources": [
     {
       "name": "Daily Nation",
-      "count": 115,
+      "count": 116,
       "first": "2024-06-19",
       "last": "2026-12-12"
     },
@@ -508,6 +508,12 @@
       "last": "2026-10-14"
     },
     {
+      "name": "Howl.link",
+      "count": 2,
+      "first": "2024-07-07",
+      "last": "2026-12-23"
+    },
+    {
       "name": "nation.africa",
       "count": 2,
       "first": "2026-06-16",
@@ -701,12 +707,6 @@
     },
     {
       "name": "HapaKenya -",
-      "count": 1,
-      "first": "2026-12-23",
-      "last": "2026-12-23"
-    },
-    {
-      "name": "Howl.link",
       "count": 1,
       "first": "2026-12-23",
       "last": "2026-12-23"
