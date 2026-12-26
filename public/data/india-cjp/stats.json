@@ -187,15 +187,15 @@
     },
     {
       "start": "2026-12-01",
-      "count": 244
+      "count": 251
     }
   ],
   "sources": [
     {
       "name": "The Hindu",
-      "count": 423,
+      "count": 424,
       "first": "2026-06-06",
-      "last": "2026-12-24"
+      "last": "2026-12-26"
     },
     {
       "name": "The Times of India",
@@ -229,9 +229,9 @@
     },
     {
       "name": "India Today",
-      "count": 181,
+      "count": 182,
       "first": "2026-07-15",
-      "last": "2026-12-23"
+      "last": "2026-12-26"
     },
     {
       "name": "Telegraph India",
@@ -241,9 +241,9 @@
     },
     {
       "name": "Rediff",
-      "count": 122,
+      "count": 123,
       "first": "2026-06-07",
-      "last": "2026-12-21"
+      "last": "2026-12-26"
     },
     {
       "name": "ThePrint",
@@ -253,9 +253,9 @@
     },
     {
       "name": "The Economic Times",
-      "count": 113,
+      "count": 114,
       "first": "2026-06-06",
-      "last": "2026-12-16"
+      "last": "2026-12-26"
     },
     {
       "name": "Deccan Herald",
@@ -331,9 +331,9 @@
     },
     {
       "name": "Mid-Day",
-      "count": 43,
+      "count": 44,
       "first": "2026-08-23",
-      "last": "2026-12-19"
+      "last": "2026-12-26"
     },
     {
       "name": "TheWire.in",
@@ -768,6 +768,12 @@
       "last": "2026-10-30"
     },
     {
+      "name": "Vartha Bharati",
+      "count": 7,
+      "first": "2026-11-19",
+      "last": "2026-12-26"
+    },
+    {
       "name": "CNA",
       "count": 6,
       "first": "2026-10-10",
@@ -828,12 +834,6 @@
       "last": "2026-12-09"
     },
     {
-      "name": "Vartha Bharati",
-      "count": 6,
-      "first": "2026-11-19",
-      "last": "2026-12-16"
-    },
-    {
       "name": "AP News",
       "count": 5,
       "first": "2026-05-21",
@@ -850,6 +850,12 @@
       "count": 5,
       "first": "2026-09-25",
       "last": "2026-10-17"
+    },
+    {
+      "name": "FlipItMoney",
+      "count": 5,
+      "first": "2026-11-26",
+      "last": "2026-12-26"
     },
     {
       "name": "Free Press Journal",
@@ -1012,12 +1018,6 @@
       "count": 4,
       "first": "2026-10-10",
       "last": "2026-10-12"
-    },
-    {
-      "name": "FlipItMoney",
-      "count": 4,
-      "first": "2026-11-26",
-      "last": "2026-12-18"
     },
     {
       "name": "Gulf News",
@@ -2767,5 +2767,5 @@
     }
   ],
   "firstDate": "2023-02-06",
-  "lastDate": "2026-12-24"
+  "lastDate": "2026-12-26"
 }
