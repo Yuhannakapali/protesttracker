@@ -187,7 +187,7 @@
     },
     {
       "start": "2026-12-01",
-      "count": 254
+      "count": 256
     }
   ],
   "sources": [
@@ -258,16 +258,16 @@
       "last": "2026-12-26"
     },
     {
-      "name": "Deccan Herald",
-      "count": 107,
-      "first": "2026-06-05",
-      "last": "2026-12-23"
-    },
-    {
       "name": "ANI News",
-      "count": 105,
+      "count": 106,
       "first": "2026-07-22",
       "last": "2026-12-16"
+    },
+    {
+      "name": "Deccan Herald",
+      "count": 106,
+      "first": "2026-06-05",
+      "last": "2026-12-23"
     },
     {
       "name": "News18",
@@ -756,6 +756,12 @@
       "last": "2026-11-24"
     },
     {
+      "name": "Oherald",
+      "count": 7,
+      "first": "2026-10-20",
+      "last": "2026-12-27"
+    },
+    {
       "name": "Open Magazine",
       "count": 7,
       "first": "2026-10-08",
@@ -808,12 +814,6 @@
       "count": 6,
       "first": "2026-09-01",
       "last": "2026-12-08"
-    },
-    {
-      "name": "Oherald",
-      "count": 6,
-      "first": "2026-10-20",
-      "last": "2026-12-16"
     },
     {
       "name": "Supreme Court Observer",
@@ -1630,6 +1630,12 @@
       "count": 2,
       "first": "2026-10-16",
       "last": "2026-10-17"
+    },
+    {
+      "name": "The Observer",
+      "count": 2,
+      "first": "2026-10-25",
+      "last": "2026-12-27"
     },
     {
       "name": "The Pamphlet",
@@ -2574,12 +2580,6 @@
       "last": "2026-10-16"
     },
     {
-      "name": "The Observer",
-      "count": 1,
-      "first": "2026-10-25",
-      "last": "2026-10-25"
-    },
-    {
       "name": "The Probe",
       "count": 1,
       "first": "2026-07-30",
@@ -2767,5 +2767,5 @@
     }
   ],
   "firstDate": "2023-02-06",
-  "lastDate": "2026-12-26"
+  "lastDate": "2026-12-27"
 }
