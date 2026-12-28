@@ -183,7 +183,7 @@
     },
     {
       "start": "2017-02-01",
-      "count": 1
+      "count": 2
     },
     {
       "start": "2017-03-01",
@@ -679,7 +679,7 @@
     },
     {
       "name": "La Izquierda Diario",
-      "count": 37,
+      "count": 36,
       "first": "2015-04-23",
       "last": "2026-11-02"
     },
@@ -708,6 +708,12 @@
       "last": "2021-12-20"
     },
     {
+      "name": "La Izquierda Diario Chile",
+      "count": 9,
+      "first": "2016-08-23",
+      "last": "2025-01-20"
+    },
+    {
       "name": "SoyChile.cl",
       "count": 9,
       "first": "2014-11-04",
@@ -726,12 +732,6 @@
       "last": "2024-08-17"
     },
     {
-      "name": "La Izquierda Diario Chile",
-      "count": 8,
-      "first": "2016-08-23",
-      "last": "2025-01-20"
-    },
-    {
       "name": "La Tercera",
       "count": 8,
       "first": "2017-07-25",
@@ -745,7 +745,7 @@
     },
     {
       "name": "BioBioChile",
-      "count": 6,
+      "count": 7,
       "first": "2014-10-10",
       "last": "2023-01-19"
     },
@@ -786,12 +786,6 @@
       "last": "2025-05-02"
     },
     {
-      "name": "NODAL - Noticias de América Latina y el Caribe",
-      "count": 5,
-      "first": "2016-08-19",
-      "last": "2025-09-23"
-    },
-    {
       "name": "Perfil",
       "count": 5,
       "first": "2019-11-23",
@@ -814,6 +808,12 @@
       "count": 4,
       "first": "2026-04-20",
       "last": "2026-07-15"
+    },
+    {
+      "name": "NODAL - Noticias de América Latina y el Caribe",
+      "count": 4,
+      "first": "2016-08-26",
+      "last": "2025-09-23"
     },
     {
       "name": "Resumen.cl",
@@ -1104,7 +1104,7 @@
       "last": "2020-01-22"
     },
     {
-      "name": "AP News",
+      "name": "América TeVé",
       "count": 1,
       "first": "2025-03-30",
       "last": "2025-03-30"
@@ -1660,6 +1660,12 @@
       "count": 1,
       "first": "2017-12-22",
       "last": "2017-12-22"
+    },
+    {
+      "name": "nodal.am",
+      "count": 1,
+      "first": "2016-08-19",
+      "last": "2016-08-19"
     },
     {
       "name": "Noticias SIN",
