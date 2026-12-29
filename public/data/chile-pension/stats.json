@@ -223,7 +223,7 @@
     },
     {
       "start": "2017-12-01",
-      "count": 27
+      "count": 29
     },
     {
       "start": "2018-01-01",
@@ -655,7 +655,7 @@
     },
     {
       "start": "2026-12-01",
-      "count": 18
+      "count": 19
     }
   ],
   "sources": [
@@ -667,9 +667,9 @@
     },
     {
       "name": "The Clinic",
-      "count": 66,
+      "count": 67,
       "first": "2016-07-23",
-      "last": "2026-12-23"
+      "last": "2026-12-29"
     },
     {
       "name": "Radio Universidad de Chile",
@@ -744,16 +744,16 @@
       "last": "2023-01-19"
     },
     {
+      "name": "Clarin.com",
+      "count": 7,
+      "first": "2017-12-18",
+      "last": "2019-12-24"
+    },
+    {
       "name": "La Izquierda Diario Chile",
       "count": 7,
       "first": "2016-08-23",
       "last": "2025-01-20"
-    },
-    {
-      "name": "Clarin.com",
-      "count": 6,
-      "first": "2017-12-18",
-      "last": "2019-12-24"
     },
     {
       "name": "Diario La Quinta",
@@ -798,6 +798,12 @@
       "last": "2026-10-28"
     },
     {
+      "name": "TN",
+      "count": 5,
+      "first": "2017-12-14",
+      "last": "2025-12-04"
+    },
+    {
       "name": "Cooperativa",
       "count": 4,
       "first": "2016-10-08",
@@ -826,12 +832,6 @@
       "count": 4,
       "first": "2016-07-30",
       "last": "2022-03-31"
-    },
-    {
-      "name": "TN",
-      "count": 4,
-      "first": "2017-12-18",
-      "last": "2025-12-04"
     },
     {
       "name": "VOA - Voice of America English News",
@@ -1993,5 +1993,5 @@
     }
   ],
   "firstDate": "2013-05-01",
-  "lastDate": "2026-12-23"
+  "lastDate": "2026-12-29"
 }
