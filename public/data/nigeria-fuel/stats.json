@@ -143,7 +143,7 @@
     },
     {
       "start": "2012-09-01",
-      "count": 1
+      "count": 2
     },
     {
       "start": "2012-10-01",
@@ -955,7 +955,7 @@
       "name": "LEADERSHIP Newspapers",
       "count": 14,
       "first": "2023-07-28",
-      "last": "2026-12-29"
+      "last": "2026-12-30"
     },
     {
       "name": "THISDAYLIVE",
@@ -970,16 +970,16 @@
       "last": "2026-12-02"
     },
     {
+      "name": "The Nation Newspaper",
+      "count": 11,
+      "first": "2012-09-22",
+      "last": "2026-11-09"
+    },
+    {
       "name": "Nigeria Labour Congress (NLC)",
       "count": 10,
       "first": "2020-09-22",
       "last": "2026-11-10"
-    },
-    {
-      "name": "The Nation Newspaper",
-      "count": 10,
-      "first": "2022-01-10",
-      "last": "2026-11-09"
     },
     {
       "name": "Legit.ng",
@@ -1739,5 +1739,5 @@
     }
   ],
   "firstDate": "2009-10-30",
-  "lastDate": "2026-12-29"
+  "lastDate": "2026-12-30"
 }
