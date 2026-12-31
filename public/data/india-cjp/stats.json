@@ -187,7 +187,7 @@
     },
     {
       "start": "2026-12-01",
-      "count": 269
+      "count": 279
     }
   ],
   "sources": [
@@ -199,9 +199,9 @@
     },
     {
       "name": "The Times of India",
-      "count": 287,
+      "count": 288,
       "first": "2026-06-06",
-      "last": "2026-12-29"
+      "last": "2026-12-31"
     },
     {
       "name": "NDTV",
@@ -223,15 +223,15 @@
     },
     {
       "name": "The Indian Express",
-      "count": 200,
+      "count": 201,
       "first": "2026-07-24",
-      "last": "2026-12-29"
+      "last": "2026-12-31"
     },
     {
       "name": "India Today",
-      "count": 182,
+      "count": 183,
       "first": "2026-07-15",
-      "last": "2026-12-26"
+      "last": "2026-12-31"
     },
     {
       "name": "Telegraph India",
@@ -247,15 +247,15 @@
     },
     {
       "name": "ThePrint",
-      "count": 121,
+      "count": 122,
       "first": "2026-06-19",
-      "last": "2026-12-15"
+      "last": "2026-12-31"
     },
     {
       "name": "The Economic Times",
-      "count": 114,
+      "count": 115,
       "first": "2026-06-06",
-      "last": "2026-12-26"
+      "last": "2026-12-31"
     },
     {
       "name": "ANI News",
@@ -283,7 +283,7 @@
     },
     {
       "name": "Deccan Chronicle",
-      "count": 63,
+      "count": 64,
       "first": "2026-08-16",
       "last": "2026-12-30"
     },
@@ -331,9 +331,9 @@
     },
     {
       "name": "Mid-Day",
-      "count": 44,
+      "count": 45,
       "first": "2026-08-23",
-      "last": "2026-12-26"
+      "last": "2026-12-31"
     },
     {
       "name": "TheWire.in",
@@ -1080,6 +1080,12 @@
       "last": "2026-10-21"
     },
     {
+      "name": "Newsband",
+      "count": 4,
+      "first": "2026-09-28",
+      "last": "2026-12-31"
+    },
+    {
       "name": "Odisha TV",
       "count": 4,
       "first": "2026-08-17",
@@ -1222,12 +1228,6 @@
       "count": 3,
       "first": "2026-09-18",
       "last": "2026-10-03"
-    },
-    {
-      "name": "Newsband",
-      "count": 3,
-      "first": "2026-09-28",
-      "last": "2026-12-18"
     },
     {
       "name": "NewsDrum",
@@ -1842,6 +1842,12 @@
       "last": "2026-10-03"
     },
     {
+      "name": "Dailyhunt",
+      "count": 1,
+      "first": "2026-12-31",
+      "last": "2026-12-31"
+    },
+    {
       "name": "dailyrecordnews.com",
       "count": 1,
       "first": "2026-10-02",
@@ -1942,6 +1948,12 @@
       "count": 1,
       "first": "2026-11-07",
       "last": "2026-11-07"
+    },
+    {
+      "name": "First Despatch",
+      "count": 1,
+      "first": "2026-12-31",
+      "last": "2026-12-31"
     },
     {
       "name": "First India",
