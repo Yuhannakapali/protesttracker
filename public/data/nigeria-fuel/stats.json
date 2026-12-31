@@ -819,7 +819,7 @@
     },
     {
       "start": "2026-10-01",
-      "count": 249
+      "count": 250
     },
     {
       "start": "2026-11-01",
@@ -827,27 +827,27 @@
     },
     {
       "start": "2026-12-01",
-      "count": 49
+      "count": 52
     }
   ],
   "sources": [
     {
       "name": "Daily Post Nigeria",
-      "count": 156,
+      "count": 157,
       "first": "2012-01-05",
-      "last": "2026-12-30"
+      "last": "2026-12-31"
     },
     {
       "name": "Vanguard",
-      "count": 125,
+      "count": 126,
       "first": "2026-09-02",
-      "last": "2026-12-25"
+      "last": "2026-12-31"
     },
     {
       "name": "Channels Television",
-      "count": 89,
+      "count": 90,
       "first": "2012-01-04",
-      "last": "2026-12-20"
+      "last": "2026-12-31"
     },
     {
       "name": "The Guardian Nigeria News",
@@ -1042,6 +1042,12 @@
       "last": "2024-06-03"
     },
     {
+      "name": "Galaxy Television",
+      "count": 5,
+      "first": "2026-10-09",
+      "last": "2026-12-02"
+    },
+    {
       "name": "Politics Nigeria",
       "count": 5,
       "first": "2026-09-23",
@@ -1058,12 +1064,6 @@
       "count": 4,
       "first": "2026-02-03",
       "last": "2026-10-20"
-    },
-    {
-      "name": "Galaxy Television",
-      "count": 4,
-      "first": "2026-10-09",
-      "last": "2026-12-02"
     },
     {
       "name": "Head Topics",

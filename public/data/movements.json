@@ -1,32 +1,32 @@
 {
-  "lastUpdated": "2026-12-31T11:57:47.392Z",
+  "lastUpdated": "2026-12-31T19:38:39.941Z",
   "movements": [
     {
       "id": "india-cjp",
       "name": "Cockroach Janta Party / NEET Protests",
-      "status": "Active",
+      "status": "Escalating",
       "active": true,
       "region": "Asia",
       "location": "India · Delhi & NCR",
       "year": 2026,
       "logged": "2026-05-20",
-      "articleCount": 5085,
-      "updated": "12h ago",
+      "articleCount": 5089,
+      "updated": "20h ago",
       "description": "A youth-led movement over exam scandals and graduate unemployment, centred on Delhi.",
       "latestHeadlines": [
+        {
+          "title": "Delhi in 2026: 10 News stories from CJP protests to pollution and fake drugs",
+          "source": "The Indian Express",
+          "date": "2026-12-31"
+        },
         {
           "title": "What next for India’s ‘cockroach’ youth movement",
           "source": "Financial Times",
           "date": "2026-12-31"
         },
         {
-          "title": "CJP launches ‘Operation Annadata’ to aid drought-hit farmers in Maharashtra",
-          "source": "ThePrint",
-          "date": "2026-12-31"
-        },
-        {
-          "title": "Delhi in 2026: 10 News stories from CJP protests to pollution and fake drugs",
-          "source": "The Indian Express",
+          "title": "CJP Launches ‘Operation Annadata’ to Aid Drought-Hit Farmers",
+          "source": "Deccan Chronicle",
           "date": "2026-12-31"
         }
       ]
@@ -34,14 +34,14 @@
     {
       "id": "nigeria-fuel",
       "name": "Fuel Subsidy Protests",
-      "status": "Active",
+      "status": "Escalating",
       "active": true,
       "region": "Africa",
       "location": "Nigeria · Lagos & Abuja",
       "year": 2026,
       "logged": "2026-07-15",
-      "articleCount": 1212,
-      "updated": "12h ago",
+      "articleCount": 1216,
+      "updated": "20h ago",
       "description": "Demonstrations over rising fuel prices and the cost of living following changes to fuel subsidies.",
       "latestHeadlines": [
         {
@@ -50,14 +50,14 @@
           "date": "2026-12-31"
         },
         {
-          "title": "Edo labour condemns alleged underpayment of 13th-month salary, threatens faceoff",
-          "source": "Daily Post Nigeria",
-          "date": "2026-12-30"
+          "title": "2027 year of workers’ revolt, NLC declares",
+          "source": "Vanguard",
+          "date": "2026-12-31"
         },
         {
-          "title": "High airfares reflect airline costs, not failed economic policy – Budget Office DG",
-          "source": "Premium Times",
-          "date": "2026-12-27"
+          "title": "More Nigerian filling stations reduce petrol price to match MRS rate",
+          "source": "Daily Post Nigeria",
+          "date": "2026-12-31"
         }
       ]
     },
@@ -100,7 +100,7 @@
       "location": "Kenya · Nairobi",
       "year": 2024,
       "logged": "2024-06-10",
-      "articleCount": 724,
+      "articleCount": 726,
       "updated": "2d ago",
       "description": "A youth-led movement against proposed tax measures that ended when the government withdrew the bill.",
       "latestHeadlines": [
