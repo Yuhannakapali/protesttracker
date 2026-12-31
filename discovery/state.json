@@ -11039,7 +11039,32 @@
         "nostradamu",
         "true",
         "comes",
-        "tuesday"
+        "tuesday",
+        "groups",
+        "blows",
+        "come",
+        "assaulted",
+        "bombing",
+        "mounts",
+        "resolution",
+        "investigate",
+        "dealt",
+        "defiant",
+        "vow",
+        "oxfordshire",
+        "tonight",
+        "called",
+        "hands",
+        "truncheons",
+        "turns",
+        "disaster",
+        "poll",
+        "spells",
+        "strongly",
+        "bombed",
+        "grips",
+        "relive",
+        "terrifying"
       ],
       "domains": [
         "bournemouthecho.co.uk",
@@ -11360,7 +11385,7 @@
         "2026-12-29",
         "2026-12-30"
       ],
-      "articleCount": 1438,
+      "articleCount": 1467,
       "firstSeen": "2026-09-05",
       "lastSeen": "2026-12-30",
       "samples": [
@@ -11813,7 +11838,74 @@
         "atg",
         "license",
         "payments",
-        "term"
+        "term",
+        "retaliation",
+        "incitement",
+        "latest",
+        "israel",
+        "violent",
+        "abuse",
+        "child",
+        "junk",
+        "lumad",
+        "heating",
+        "thousands",
+        "zelensky",
+        "kyiv",
+        "russia",
+        "ceasefire",
+        "massive",
+        "planning",
+        "pre",
+        "corruption",
+        "movement",
+        "ouster",
+        "next",
+        "acquittals",
+        "appeal",
+        "doj",
+        "teves",
+        "recovers",
+        "streak",
+        "winning",
+        "dollar",
+        "low",
+        "sinks",
+        "jos",
+        "rehiring",
+        "mayor",
+        "communism",
+        "justify",
+        "pressured",
+        "elections",
+        "marcos",
+        "may",
+        "phl",
+        "rejoin",
+        "tests",
+        "obligations",
+        "reinforces",
+        "report",
+        "reporting",
+        "foreign",
+        "balloons",
+        "deficit",
+        "trade",
+        "november",
+        "breaches",
+        "cyberattacks",
+        "institutions",
+        "suffer",
+        "wave",
+        "launches",
+        "severe",
+        "advisers",
+        "appoints",
+        "international",
+        "legal",
+        "market",
+        "rise",
+        "vinfast"
       ],
       "domains": [
         "manilatimes.net",
@@ -11824,7 +11916,10 @@
         "asianjournal.com",
         "tribune.net.ph",
         "philstar.com",
-        "interaksyon.philstar.com"
+        "interaksyon.philstar.com",
+        "sunstar.com.ph",
+        "canadianinquirer.net",
+        "gadgetsmagazine.com.ph"
       ],
       "daysSeen": [
         "2026-09-30",
@@ -11859,11 +11954,15 @@
         "2026-12-06",
         "2026-12-16",
         "2026-12-19",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-28",
+        "2026-12-27",
+        "2026-12-29",
+        "2026-12-30"
       ],
-      "articleCount": 222,
+      "articleCount": 240,
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-30",
       "samples": [
         {
           "title": "Ittikar Is Live and Open to New Members | The Manila Times",
@@ -12162,67 +12261,6 @@
         }
       ]
     },
-    "united-kingdom:bail-dead-found": {
-      "id": "united-kingdom:bail-dead-found",
-      "country": "United Kingdom",
-      "terms": [
-        "bail",
-        "dead",
-        "found",
-        "guildford",
-        "kavanagh",
-        "noah",
-        "pair",
-        "pond"
-      ],
-      "domains": [
-        "bbc.co.uk"
-      ],
-      "daysSeen": [
-        "2026-12-10"
-      ],
-      "articleCount": 1,
-      "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-10",
-      "samples": [
-        {
-          "title": "Guildford pair released on bail after Noah Kavanagh , 4 , found dead in pond",
-          "url": "https://www.bbc.co.uk/news/articles/ck9d72q8098vo",
-          "domain": "bbc.co.uk",
-          "date": "2026-12-10"
-        }
-      ]
-    },
-    "united-kingdom:a13-closures-crossing": {
-      "id": "united-kingdom:a13-closures-crossing",
-      "country": "United Kingdom",
-      "terms": [
-        "a13",
-        "closures",
-        "crossing",
-        "lower",
-        "thurrock",
-        "thames",
-        "work"
-      ],
-      "domains": [
-        "echo-news.co.uk"
-      ],
-      "daysSeen": [
-        "2026-12-10"
-      ],
-      "articleCount": 1,
-      "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-10",
-      "samples": [
-        {
-          "title": "A13 closures in Thurrock for Lower Thames Crossing work",
-          "url": "https://www.echo-news.co.uk/news/26807053.a13-closures-thurrock-lower-thames-crossing-work/",
-          "domain": "echo-news.co.uk",
-          "date": "2026-12-10"
-        }
-      ]
-    },
     "united-kingdom:afford-can-foolish": {
       "id": "united-kingdom:afford-can-foolish",
       "country": "United Kingdom",
@@ -12263,37 +12301,6 @@
           "url": "https://www.heraldscotland.com/opinion/26821250.much-longer-can-afford-foolish-socialist-policies/",
           "domain": "heraldscotland.com",
           "date": "2026-12-16"
-        }
-      ]
-    },
-    "united-kingdom:angry-celeb-fight": {
-      "id": "united-kingdom:angry-celeb-fight",
-      "country": "United Kingdom",
-      "terms": [
-        "angry",
-        "celeb",
-        "ginge",
-        "gymskin",
-        "winner",
-        "fight",
-        "former"
-      ],
-      "domains": [
-        "echo-news.co.uk",
-        "halsteadgazette.co.uk"
-      ],
-      "daysSeen": [
-        "2026-12-10"
-      ],
-      "articleCount": 1,
-      "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-10",
-      "samples": [
-        {
-          "title": "Gymskin to fight former Im A Celeb winner Angry Ginge",
-          "url": "https://www.echo-news.co.uk/news/26806924.gymskin-fight-former-celeb-winner-angry-ginge/",
-          "domain": "echo-news.co.uk",
-          "date": "2026-12-10"
         }
       ]
     },
@@ -12537,36 +12544,6 @@
           "url": "https://powerupgaming.co.uk/2026/12/12/armed-fantasia-new-publisher-505-games/",
           "domain": "powerupgaming.co.uk",
           "date": "2026-12-12"
-        }
-      ]
-    },
-    "united-kingdom:3bn-conditional-doe": {
-      "id": "united-kingdom:3bn-conditional-doe",
-      "country": "United Kingdom",
-      "terms": [
-        "3bn",
-        "conditional",
-        "doe",
-        "electric",
-        "financing",
-        "grants",
-        "hawaiian"
-      ],
-      "domains": [
-        "power-technology.com"
-      ],
-      "daysSeen": [
-        "2026-12-10"
-      ],
-      "articleCount": 1,
-      "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-10",
-      "samples": [
-        {
-          "title": "US DOE grants $3bn conditional financing to Hawaiian Electric",
-          "url": "https://www.power-technology.com/news/us-doe-financing-hawaiian-electric/",
-          "domain": "power-technology.com",
-          "date": "2026-12-10"
         }
       ]
     },
@@ -12827,23 +12804,36 @@
         "forces",
         "gaza",
         "kill",
-        "wound"
+        "wound",
+        "hamas",
+        "including",
+        "official",
+        "israeli",
+        "top"
       ],
       "domains": [
-        "philippinetimes.com"
+        "philippinetimes.com",
+        "philstar.com"
       ],
       "daysSeen": [
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-27"
       ],
-      "articleCount": 1,
+      "articleCount": 2,
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-27",
       "samples": [
         {
           "title": "Gaza : Israeli Forces Kill , Wound Children",
           "url": "http://www.philippinetimes.com/news/279508886/gaza-israeli-forces-kill-wound-children",
           "domain": "philippinetimes.com",
           "date": "2026-12-17"
+        },
+        {
+          "title": "Israeli forces kill 11 in Gaza , including top Hamas official",
+          "url": "https://www.philstar.com/world/2026/12/27/2579403/israeli-forces-kill-11-gaza-including-top-hamas-official",
+          "domain": "philstar.com",
+          "date": "2026-12-27"
         }
       ]
     },
@@ -13597,10 +13587,16 @@
       "daysSeen": [
         "2026-12-24"
       ],
-      "articleCount": 2,
+      "articleCount": 3,
       "firstSeen": "2026-12-24",
       "lastSeen": "2026-12-24",
       "samples": [
+        {
+          "title": "Thai court sentences 3 activists to 2 years each for defaming the monarchy",
+          "url": "https://www.manilatimes.net/2026/12/24/world/asia-oceania/thai-court-sentences-3-activists-to-2-years-each-for-defaming-the-monarchy/2497369",
+          "domain": "manilatimes.net",
+          "date": "2026-12-24"
+        },
         {
           "title": "Thai court sentences 3 activists to 2 years each for defaming the monarchy",
           "url": "https://www.manilatimes.net/2026/12/24/world/asia-oceania/thai-court-sentences-3-activists-to-2-years-each-for-defaming-the-monarchy/2497369",
@@ -13630,18 +13626,25 @@
         "kyiv",
         "russian",
         "zaporizhzhia",
-        "deadly"
+        "deadly",
+        "christmas",
+        "ballistic",
+        "domestic",
+        "missile",
+        "ukraine",
+        "factory"
       ],
       "domains": [
         "manilatimes.net",
         "philippinetimes.com"
       ],
       "daysSeen": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-27"
       ],
-      "articleCount": 4,
+      "articleCount": 6,
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-27",
       "samples": [
         {
           "title": "Attacks hit Gaza and Saudi Arabia , Beirut Christmas tree replaced",
@@ -13665,6 +13668,12 @@
           "title": "Kyiv , Zaporizhzhia hit by deadly Russian attacks",
           "url": "http://www.philippinetimes.com/news/279521123/kyiv-zaporizhzhia-hit-by-deadly-russian-attacks",
           "domain": "philippinetimes.com",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "Attacks hit Gaza and Saudi Arabia , Beirut Christmas tree replaced",
+          "url": "https://www.manilatimes.net/2026/12/24/world/americas-emea/attacks-hit-gaza-and-saudi-arabia-beirut-christmas-tree-replaced/2497382",
+          "domain": "manilatimes.net",
           "date": "2026-12-24"
         }
       ]
@@ -14237,10 +14246,16 @@
       "daysSeen": [
         "2026-12-27"
       ],
-      "articleCount": 2,
+      "articleCount": 3,
       "firstSeen": "2026-12-27",
       "lastSeen": "2026-12-27",
       "samples": [
+        {
+          "title": "Mark Levin Shares  Pro - Netanyahu Rally  Video , but Fans Spot It Is Actually Lady Gaga Rio Concert",
+          "url": "https://www.ibtimes.co.uk/mark-levin-lady-gaga-concert-israel-protest-footage-1841114",
+          "domain": "ibtimes.co.uk",
+          "date": "2026-12-27"
+        },
         {
           "title": "Mark Levin Shares  Pro - Netanyahu Rally  Video , but Fans Spot It Is Actually Lady Gaga Rio Concert",
           "url": "https://www.ibtimes.co.uk/mark-levin-lady-gaga-concert-israel-protest-footage-1841114",
@@ -14728,7 +14743,9 @@
         "masked",
         "punches",
         "thrown",
-        "thugs"
+        "thugs",
+        "hands",
+        "glasgow"
       ],
       "domains": [
         "dailyrecord.co.uk"
@@ -14736,10 +14753,16 @@
       "daysSeen": [
         "2026-12-29"
       ],
-      "articleCount": 1,
+      "articleCount": 2,
       "firstSeen": "2026-12-29",
       "lastSeen": "2026-12-29",
       "samples": [
+        {
+          "title": "Punches thrown as masked thugs clash with protesters at  Hands off Cuba  demo in Glasgow",
+          "url": "https://www.dailyrecord.co.uk/news/scottish-news/punches-thrown-masked-thugs-clash-38022007",
+          "domain": "dailyrecord.co.uk",
+          "date": "2026-12-29"
+        },
         {
           "title": "Punches thrown as masked thugs clash with protesters at  Hands off Cuba  demo in Glasgow",
           "url": "https://www.dailyrecord.co.uk/news/scottish-news/punches-thrown-masked-thugs-clash-38022007",
@@ -14821,6 +14844,2149 @@
           "url": "https://www.express.co.uk/showbiz/tv-radio/2277635/gb-news-halted-donald-trump-cuba",
           "domain": "express.co.uk",
           "date": "2026-12-29"
+        }
+      ]
+    },
+    "philippines:airport-beirut-hezbollah": {
+      "id": "philippines:airport-beirut-hezbollah",
+      "country": "Philippines",
+      "terms": [
+        "airport",
+        "morning",
+        "roads",
+        "sunday",
+        "supporters",
+        "suspends",
+        "beirut",
+        "hezbollah"
+      ],
+      "domains": [
+        "philstar.com"
+      ],
+      "daysSeen": [
+        "2026-12-27"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "samples": [
+        {
+          "title": "Beirut airport suspends Sunday morning flights as Hezbollah supporters blockade roads",
+          "url": "https://www.philstar.com/world/2026/12/27/2579400/beirut-airport-suspends-sunday-morning-flights-hezbollah-supporters-blockade-roads",
+          "domain": "philstar.com",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "philippines:photos": {
+      "id": "philippines:photos",
+      "country": "Philippines",
+      "terms": [
+        "photos"
+      ],
+      "domains": [
+        "rappler.com"
+      ],
+      "daysSeen": [
+        "2026-12-27"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "samples": [
+        {
+          "title": "2026 : The year that was , in photos",
+          "url": "https://www.rappler.com/world/2026-biggest-news-in-photos/",
+          "domain": "rappler.com",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "philippines:action-eisenkot-following": {
+      "id": "philippines:action-eisenkot-following",
+      "country": "Philippines",
+      "terms": [
+        "eisenkot",
+        "mideast",
+        "other",
+        "tough",
+        "action",
+        "following",
+        "pledges",
+        "news"
+      ],
+      "domains": [
+        "manilatimes.net"
+      ],
+      "daysSeen": [
+        "2026-12-27"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "samples": [
+        {
+          "title": "Eisenkot pledges tough action following violent protests ; other Mideast news",
+          "url": "https://www.manilatimes.net/2026/12/27/world/eisenkot-pledges-tough-action-following-violent-protests-other-mideast-news/2497900",
+          "domain": "manilatimes.net",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "philippines:launches-precision": {
+      "id": "philippines:launches-precision",
+      "country": "Philippines",
+      "terms": [
+        "precision",
+        "launches"
+      ],
+      "domains": [
+        "manilatimes.net"
+      ],
+      "daysSeen": [
+        "2026-12-28"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "samples": [
+        {
+          "title": "US launches  precision  strike against Cuba Trump",
+          "url": "https://www.manilatimes.net/2026/12/28/world/us-launches-precision-strike-against-cuba-trump/2498054",
+          "domain": "manilatimes.net",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    "philippines:assist-dfa-filipinos": {
+      "id": "philippines:assist-dfa-filipinos",
+      "country": "Philippines",
+      "terms": [
+        "assist",
+        "dfa",
+        "ready",
+        "filipinos"
+      ],
+      "domains": [
+        "manilatimes.net"
+      ],
+      "daysSeen": [
+        "2026-12-29"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "samples": [
+        {
+          "title": "DFA ready to assist Filipinos in Cuba",
+          "url": "https://www.manilatimes.net/2026/12/29/news/dfa-ready-to-assist-filipinos-in-cuba/2498406",
+          "domain": "manilatimes.net",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "philippines:canadian-filipino-inquirer": {
+      "id": "philippines:canadian-filipino-inquirer",
+      "country": "Philippines",
+      "terms": [
+        "vancouver",
+        "canadian",
+        "inquirer",
+        "nationwide",
+        "newspaper",
+        "filipino",
+        "philippine"
+      ],
+      "domains": [
+        "canadianinquirer.net"
+      ],
+      "daysSeen": [
+        "2026-12-29"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "samples": [
+        {
+          "title": "Vancouver demonstrators rally against US military strikes on Cuba - Philippine Canadian Inquirer Nationwide Filipino Newspaper",
+          "url": "https://canadianinquirer.net/2026/12/29/vancouver-demonstrators-rally-against-us-military-strikes-on-cuba/",
+          "domain": "canadianinquirer.net",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "philippines:democrats-republicans-some": {
+      "id": "philippines:democrats-republicans-some",
+      "country": "Philippines",
+      "terms": [
+        "democrats",
+        "republicans",
+        "some",
+        "warn"
+      ],
+      "domains": [
+        "rappler.com"
+      ],
+      "daysSeen": [
+        "2026-12-28"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "samples": [
+        {
+          "title": "US Democrats , some Republicans warn against Trump attack on Cuba",
+          "url": "https://www.rappler.com/world/us-canada/democrats-republicans-warn-against-trump-attack-cuba/",
+          "domain": "rappler.com",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    "philippines:barbaric-feeling-good": {
+      "id": "philippines:barbaric-feeling-good",
+      "country": "Philippines",
+      "terms": [
+        "barbaric",
+        "feeling",
+        "good",
+        "kim",
+        "korea",
+        "north",
+        "toward"
+      ],
+      "domains": [
+        "rappler.com"
+      ],
+      "daysSeen": [
+        "2026-12-30"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "samples": [
+        {
+          "title": "North Korea Kim calls US strike on Cuba  barbaric  but he has  good feeling toward Trump",
+          "url": "https://www.rappler.com/world/asia-pacific/north-korea-kim-jong-un-reaction-usa-strike-cuba-trump/",
+          "domain": "rappler.com",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "philippines:cuban-long-operation": {
+      "id": "philippines:cuban-long-operation",
+      "country": "Philippines",
+      "terms": [
+        "operation",
+        "targets",
+        "threatened",
+        "long",
+        "cuban"
+      ],
+      "domains": [
+        "rappler.com"
+      ],
+      "daysSeen": [
+        "2026-12-28"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "samples": [
+        {
+          "title": "US strikes Cuban military targets in long - threatened operation",
+          "url": "https://www.rappler.com/world/latin-america/donald-trump-united-states-hit-military-targets-cuba/",
+          "domain": "rappler.com",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    "philippines:airasia-cuts-favor": {
+      "id": "philippines:airasia-cuts-favor",
+      "country": "Philippines",
+      "terms": [
+        "cuts",
+        "favor",
+        "job",
+        "pilots",
+        "planned",
+        "vote",
+        "airasia",
+        "retrenchment",
+        "bars",
+        "halts",
+        "pilot",
+        "philippines",
+        "dole"
+      ],
+      "domains": [
+        "bworldonline.com",
+        "rappler.com",
+        "philstar.com"
+      ],
+      "daysSeen": [
+        "2026-12-28",
+        "2026-12-29"
+      ],
+      "articleCount": 3,
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-29",
+      "samples": [
+        {
+          "title": "AirAsia pilots vote in favor of strike over planned job cuts",
+          "url": "https://bworldonline.com/corporate/2026/12/28/803580/airasia-pilots-vote-in-favor-of-strike-over-planned-job-cuts/",
+          "domain": "bworldonline.com",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "AirAsia pilots vote in favor of strike over planned retrenchment",
+          "url": "https://www.rappler.com/business/airasia-pilots-vote-strike-over-planned-retrenchment/",
+          "domain": "rappler.com",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "DOLE halts AirAsia Philippines job cuts , bars pilot strike",
+          "url": "https://www.philstar.com/business/2026/12/29/2579839/dole-halts-airasia-philippines-job-cuts-bars-pilots-strike",
+          "domain": "philstar.com",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "philippines:airasia-chief-dispute": {
+      "id": "philippines:airasia-chief-dispute",
+      "country": "Philippines",
+      "terms": [
+        "jurisdiction",
+        "takes",
+        "tolentino",
+        "chief",
+        "labor",
+        "dispute",
+        "dole",
+        "airasia",
+        "coca",
+        "cola",
+        "pampanga",
+        "settles",
+        "businessworld"
+      ],
+      "domains": [
+        "rappler.com",
+        "bworldonline.com"
+      ],
+      "daysSeen": [
+        "2026-12-29",
+        "2026-12-28"
+      ],
+      "articleCount": 2,
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-29",
+      "samples": [
+        {
+          "title": "DOLE chief Tolentino takes jurisdiction over AirAsia labor dispute",
+          "url": "https://www.rappler.com/business/labor-secretary-francis-tolentino-jurisdiction-airasia-labor-dispute/",
+          "domain": "rappler.com",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "DoLE settles Coca - Cola labor dispute in Pampanga - BusinessWorld Online",
+          "url": "https://bworldonline.com/the-nation/2026/12/28/803600/dole-settles-coca-cola-labor-dispute-in-pampanga/",
+          "domain": "bworldonline.com",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    "philippines:editorial-enduring-inspiration": {
+      "id": "philippines:editorial-enduring-inspiration",
+      "country": "Philippines",
+      "terms": [
+        "editorial",
+        "enduring",
+        "inspiration"
+      ],
+      "domains": [
+        "philstar.com"
+      ],
+      "daysSeen": [
+        "2026-12-29"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "samples": [
+        {
+          "title": "EDITORIAL - An enduring inspiration",
+          "url": "https://www.philstar.com/opinion/2026/12/30/2579894/editorial-enduring-inspiration",
+          "domain": "philstar.com",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "philippines:american-ban-commercial": {
+      "id": "philippines:american-ban-commercial",
+      "country": "Philippines",
+      "terms": [
+        "american",
+        "ban",
+        "commercial",
+        "lifts",
+        "flights",
+        "most"
+      ],
+      "domains": [
+        "manilatimes.net"
+      ],
+      "daysSeen": [
+        "2026-12-30"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "samples": [
+        {
+          "title": "US lifts ban on American commercial flights over most of Cuba",
+          "url": "https://www.manilatimes.net/2026/12/30/world/americas-emea/us-lifts-ban-on-american-commercial-flights-over-most-of-cuba/2498892",
+          "domain": "manilatimes.net",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "philippines:ahead-hits-kyiv": {
+      "id": "philippines:ahead-hits-kyiv",
+      "country": "Philippines",
+      "terms": [
+        "truce",
+        "ahead",
+        "hits",
+        "kyiv",
+        "russia"
+      ],
+      "domains": [
+        "manilatimes.net"
+      ],
+      "daysSeen": [
+        "2026-12-30"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "samples": [
+        {
+          "title": "Russia hits Kyiv ahead of New Year truce",
+          "url": "https://www.manilatimes.net/2026/12/31/world/asia-oceania/russia-hits-kyiv-ahead-of-new-year-truce/2499069",
+          "domain": "manilatimes.net",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "philippines:escalation-threatens": {
+      "id": "philippines:escalation-threatens",
+      "country": "Philippines",
+      "terms": [
+        "escalation",
+        "threatens"
+      ],
+      "domains": [
+        "tribune.net.ph"
+      ],
+      "daysSeen": [
+        "2026-12-28"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "samples": [
+        {
+          "title": "U . S . strikes Cuba ; Trump threatens escalation",
+          "url": "https://tribune.net.ph/2026/12/28/us-strikes-cuba-trump-threatens-escalation",
+          "domain": "tribune.net.ph",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    "philippines:direct-havana-ordering": {
+      "id": "philippines:direct-havana-ordering",
+      "country": "Philippines",
+      "terms": [
+        "direct",
+        "ordering",
+        "overnight",
+        "threat",
+        "havana"
+      ],
+      "domains": [
+        "bworldonline.com"
+      ],
+      "daysSeen": [
+        "2026-12-29"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "samples": [
+        {
+          "title": "Trump calls Cuba  direct threat  to US after ordering overnight strikes on Havana",
+          "url": "https://bworldonline.com/world/2026/12/29/803709/trump-calls-cuba-direct-threat-to-us-after-ordering-overnight-strikes-on-havana/",
+          "domain": "bworldonline.com",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "philippines:2nd-autopsy-basti": {
+      "id": "philippines:2nd-autopsy-basti",
+      "country": "Philippines",
+      "terms": [
+        "2nd",
+        "autopsy",
+        "basti",
+        "consent",
+        "family",
+        "open",
+        "pnp",
+        "roque"
+      ],
+      "domains": [
+        "philstar.com"
+      ],
+      "daysSeen": [
+        "2026-12-30"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "samples": [
+        {
+          "title": "PNP open to 2nd Basti Roque autopsy with family consent",
+          "url": "https://www.philstar.com/headlines/2026/12/30/2580019/pnp-open-2nd-basti-roque-autopsy-familys-consent",
+          "domain": "philstar.com",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "philippines:airstrikes-base-cuban": {
+      "id": "philippines:airstrikes-base-cuban",
+      "country": "Philippines",
+      "terms": [
+        "base",
+        "destroy",
+        "airstrikes",
+        "shipyard",
+        "cuban"
+      ],
+      "domains": [
+        "manilatimes.net"
+      ],
+      "daysSeen": [
+        "2026-12-28"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "samples": [
+        {
+          "title": "US airstrikes destroy Cuban base , shipyard",
+          "url": "https://www.manilatimes.net/2026/12/29/news/us-airstrikes-destroy-cuban-base-shipyard/2498261",
+          "domain": "manilatimes.net",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    "philippines:bids-climate-devastation": {
+      "id": "philippines:bids-climate-devastation",
+      "country": "Philippines",
+      "terms": [
+        "bids",
+        "climate",
+        "devastation",
+        "farewell",
+        "fears",
+        "world",
+        "war"
+      ],
+      "domains": [
+        "philstar.com"
+      ],
+      "daysSeen": [
+        "2026-12-31"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "samples": [
+        {
+          "title": "World bids farewell to year of war , AI fears and climate devastation",
+          "url": "https://www.philstar.com/world/2026/12/31/2580200/world-bids-farewell-year-war-ai-fears-and-climate-devastation",
+          "domain": "philstar.com",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    "philippines:denounce-groups-history": {
+      "id": "philippines:denounce-groups-history",
+      "country": "Philippines",
+      "terms": [
+        "denounce",
+        "recall",
+        "shared",
+        "groups",
+        "history",
+        "philippines"
+      ],
+      "domains": [
+        "philstar.com"
+      ],
+      "daysSeen": [
+        "2026-12-29"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "samples": [
+        {
+          "title": "Philippines groups denounce US attack on Cuba , recall shared history",
+          "url": "https://www.philstar.com/headlines/2026/12/29/2579825/philippines-groups-denounce-us-attack-cuba-recall-shared-history",
+          "domain": "philstar.com",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "philippines:bombing-cuban-leaders": {
+      "id": "philippines:bombing-cuban-leaders",
+      "country": "Philippines",
+      "terms": [
+        "leaders",
+        "bombing",
+        "surrender",
+        "vow",
+        "cuban"
+      ],
+      "domains": [
+        "manilatimes.net"
+      ],
+      "daysSeen": [
+        "2026-12-29"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "samples": [
+        {
+          "title": "Cuban leaders vow no surrender after US bombing",
+          "url": "https://www.manilatimes.net/2026/12/29/world/americas-emea/cuban-leaders-vow-no-surrender-after-us-bombing/2498404",
+          "domain": "manilatimes.net",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "philippines:com-maybe-might": {
+      "id": "philippines:com-maybe-might",
+      "country": "Philippines",
+      "terms": [
+        "com",
+        "maybe",
+        "might",
+        "philstar"
+      ],
+      "domains": [
+        "philstar.com"
+      ],
+      "daysSeen": [
+        "2026-12-27"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "samples": [
+        {
+          "title": "A  might  for a  maybe  | Philstar . com",
+          "url": "https://www.philstar.com/opinion/2026/12/28/2579462/might-maybe",
+          "domain": "philstar.com",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "philippines:businessworld-entracte-sotto": {
+      "id": "philippines:businessworld-entracte-sotto",
+      "country": "Philippines",
+      "terms": [
+        "entracte",
+        "sotto",
+        "voce",
+        "businessworld"
+      ],
+      "domains": [
+        "bworldonline.com"
+      ],
+      "daysSeen": [
+        "2026-12-27"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "samples": [
+        {
+          "title": "Sotto voce , entracte - BusinessWorld Online",
+          "url": "https://bworldonline.com/opinion/2026/12/27/803343/sotto-voce-entracte/",
+          "domain": "bworldonline.com",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "philippines:behind-bgc-brittany": {
+      "id": "philippines:behind-bgc-brittany",
+      "country": "Philippines",
+      "terms": [
+        "behind",
+        "bgc",
+        "brittany",
+        "company",
+        "doors",
+        "point",
+        "shuttered",
+        "vantage"
+      ],
+      "domains": [
+        "rappler.com"
+      ],
+      "daysSeen": [
+        "2026-12-29"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "samples": [
+        {
+          "title": "[ Vantage Point ] The company behind Brittany BGC shuttered doors",
+          "url": "https://www.rappler.com/voices/thought-leaders/vantage-point-dusit-company-behind-villar-brittany-bgc-shuttered-doors/",
+          "domain": "rappler.com",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "philippines:addiction-lawsuit-reaches": {
+      "id": "philippines:addiction-lawsuit-reaches",
+      "country": "Philippines",
+      "terms": [
+        "addiction",
+        "lawsuit",
+        "reaches",
+        "settlement",
+        "snapchat",
+        "states",
+        "youth"
+      ],
+      "domains": [
+        "manilatimes.net"
+      ],
+      "daysSeen": [
+        "2026-12-30"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "samples": [
+        {
+          "title": "Snapchat reaches settlement with US states over youth addiction lawsuit",
+          "url": "https://www.manilatimes.net/2026/12/31/world/snapchat-reaches-settlement-with-us-states-over-youth-addiction-lawsuit/2499304",
+          "domain": "manilatimes.net",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "philippines:breakups-called-celebrity": {
+      "id": "philippines:breakups-called-celebrity",
+      "country": "Philippines",
+      "terms": [
+        "breakups",
+        "celebrity",
+        "couples",
+        "quits",
+        "called"
+      ],
+      "domains": [
+        "philstar.com"
+      ],
+      "daysSeen": [
+        "2026-12-31"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "samples": [
+        {
+          "title": "Celebrity breakups : Couples who called it quits in 2026",
+          "url": "https://www.philstar.com/entertainment/2026/12/31/2579837/celebrity-breakups-couples-who-called-it-quits-2026",
+          "domain": "philstar.com",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    "philippines:council-emergency-meeting": {
+      "id": "philippines:council-emergency-meeting",
+      "country": "Philippines",
+      "terms": [
+        "council",
+        "security",
+        "emergency",
+        "meeting"
+      ],
+      "domains": [
+        "bworldonline.com"
+      ],
+      "daysSeen": [
+        "2026-12-29"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "samples": [
+        {
+          "title": "Cuba calls for emergency meeting of UN Security Council after US strikes",
+          "url": "https://bworldonline.com/world/2026/12/29/803705/cuba-calls-for-emergency-meeting-of-un-security-council-after-us-strikes/",
+          "domain": "bworldonline.com",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "philippines:eases-factory-growth": {
+      "id": "philippines:eases-factory-growth",
+      "country": "Philippines",
+      "terms": [
+        "eases",
+        "growth",
+        "price",
+        "factory",
+        "november"
+      ],
+      "domains": [
+        "philstar.com"
+      ],
+      "daysSeen": [
+        "2026-12-29"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "samples": [
+        {
+          "title": "Factory price growth eases in November",
+          "url": "https://www.philstar.com/business/2026/12/30/2579857/factory-price-growth-eases-november",
+          "domain": "philstar.com",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "philippines:defies-surrender": {
+      "id": "philippines:defies-surrender",
+      "country": "Philippines",
+      "terms": [
+        "defies",
+        "surrender"
+      ],
+      "domains": [
+        "tribune.net.ph"
+      ],
+      "daysSeen": [
+        "2026-12-29"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "samples": [
+        {
+          "title": "Cuba defies trump : we will not surrender",
+          "url": "https://tribune.net.ph/2026/12/29/cuba-defies-trump-we-will-not-surrender",
+          "domain": "tribune.net.ph",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "philippines:brave-cold-hikers": {
+      "id": "philippines:brave-cold-hikers",
+      "country": "Philippines",
+      "terms": [
+        "brave",
+        "cold",
+        "hikers",
+        "hundreds",
+        "hypothermia",
+        "injuries",
+        "mud",
+        "pulag"
+      ],
+      "domains": [
+        "manilatimes.net"
+      ],
+      "daysSeen": [
+        "2026-12-30"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "samples": [
+        {
+          "title": "Hundreds of hikers brave cold , mud on Mount Pulag ; Injuries , hypothermia reported",
+          "url": "https://www.manilatimes.net/2026/12/30/regions/hundreds-of-hikers-brave-cold-mud-on-mount-pulag-injuries-hypothermia-reported/2498926",
+          "domain": "manilatimes.net",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "philippines:alma-based-camarines": {
+      "id": "philippines:alma-based-camarines",
+      "country": "Philippines",
+      "terms": [
+        "alma",
+        "based",
+        "camarines",
+        "donates",
+        "dubai",
+        "mater",
+        "million",
+        "producer"
+      ],
+      "domains": [
+        "manilatimes.net"
+      ],
+      "daysSeen": [
+        "2026-12-28"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "samples": [
+        {
+          "title": "Dubai - based Filipino producer donates P1 million to Camarines Sur alma mater",
+          "url": "https://www.manilatimes.net/2026/12/29/entertainment-lifestyle/show-times/dubai-based-filipino-producer-donates-p1-million-to-camarines-sur-alma-mater/2498106",
+          "domain": "manilatimes.net",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    "philippines:across-building-europe": {
+      "id": "philippines:across-building-europe",
+      "country": "Philippines",
+      "terms": [
+        "across",
+        "building",
+        "europe",
+        "solidarity"
+      ],
+      "domains": [
+        "philippinetimes.com"
+      ],
+      "daysSeen": [
+        "2026-12-29"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "samples": [
+        {
+          "title": "Protests building across Europe in solidarity with Cuba",
+          "url": "http://www.philippinetimes.com/news/279530521/protests-building-across-europe-in-solidarity-with-cuba",
+          "domain": "philippinetimes.com",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "philippines:agus-challengers-expected": {
+      "id": "philippines:agus-challengers-expected",
+      "country": "Philippines",
+      "terms": [
+        "agus",
+        "challengers",
+        "expected",
+        "five",
+        "p110",
+        "pulangi",
+        "rehab"
+      ],
+      "domains": [
+        "bworldonline.com"
+      ],
+      "daysSeen": [
+        "2026-12-27"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "samples": [
+        {
+          "title": "Up to five challengers expected for P110 - B Agus - Pulangi rehab",
+          "url": "https://bworldonline.com/economy/2026/12/27/803357/up-to-five-challengers-expected-for-p110-b-agus-pulangi-rehab/",
+          "domain": "bworldonline.com",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "philippines:abolishing-measure-pass": {
+      "id": "philippines:abolishing-measure-pass",
+      "country": "Philippines",
+      "terms": [
+        "abolishing",
+        "measure",
+        "pass",
+        "senate",
+        "urged",
+        "tax",
+        "travel"
+      ],
+      "domains": [
+        "rappler.com"
+      ],
+      "daysSeen": [
+        "2026-12-27"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "samples": [
+        {
+          "title": "Senate urged to pass measure abolishing travel tax",
+          "url": "https://www.rappler.com/philippines/senate-pressed-pass-measure-scrapping-travel-tax/",
+          "domain": "rappler.com",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "philippines:harry-potter-real": {
+      "id": "philippines:harry-potter-real",
+      "country": "Philippines",
+      "terms": [
+        "harry",
+        "potter",
+        "real"
+      ],
+      "domains": [
+        "philstar.com"
+      ],
+      "daysSeen": [
+        "2026-12-30"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "samples": [
+        {
+          "title": "If Harry Potter were a real",
+          "url": "https://www.philstar.com/entertainment/2026/12/31/2580133/if-harry-potter-were-real",
+          "domain": "philstar.com",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "philippines:briefed-drone-intelligence": {
+      "id": "philippines:briefed-drone-intelligence",
+      "country": "Philippines",
+      "terms": [
+        "briefed",
+        "drone",
+        "intelligence",
+        "sources",
+        "say",
+        "threat",
+        "israeli"
+      ],
+      "domains": [
+        "rappler.com"
+      ],
+      "daysSeen": [
+        "2026-12-30"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "samples": [
+        {
+          "title": "Trump briefed on Israeli intelligence about Cuba drone threat , sources say",
+          "url": "https://www.rappler.com/world/us-canada/israeli-intelligence-us-trump-cuba-drone-threat/",
+          "domain": "rappler.com",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "philippines:abs-cbn-changed": {
+      "id": "philippines:abs-cbn-changed",
+      "country": "Philippines",
+      "terms": [
+        "abs",
+        "cbn",
+        "changed",
+        "lopez",
+        "papers",
+        "piki",
+        "rescue",
+        "signing"
+      ],
+      "domains": [
+        "rappler.com"
+      ],
+      "daysSeen": [
+        "2026-12-30"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "samples": [
+        {
+          "title": "From suing ABS - CBN to signing its rescue papers : What changed for Piki Lopez ?",
+          "url": "https://www.rappler.com/business/from-suing-abs-cbn-to-signing-rescue-papers-what-changed-for-piki-lopez/",
+          "domain": "rappler.com",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "philippines:businessworld-remembering": {
+      "id": "philippines:businessworld-remembering",
+      "country": "Philippines",
+      "terms": [
+        "remembering",
+        "businessworld"
+      ],
+      "domains": [
+        "bworldonline.com"
+      ],
+      "daysSeen": [
+        "2026-12-27"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "samples": [
+        {
+          "title": "Remembering OD - BusinessWorld Online",
+          "url": "https://bworldonline.com/opinion/2026/12/27/803344/remembering-od/",
+          "domain": "bworldonline.com",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "philippines:avoids-billion-case": {
+      "id": "philippines:avoids-billion-case",
+      "country": "Philippines",
+      "terms": [
+        "avoids",
+        "billion",
+        "covid",
+        "moderna",
+        "patent",
+        "payout",
+        "vaccine",
+        "case"
+      ],
+      "domains": [
+        "bworldonline.com"
+      ],
+      "daysSeen": [
+        "2026-12-30"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "samples": [
+        {
+          "title": "Moderna avoids $1 . 3 billion payout in COVID vaccine patent case",
+          "url": "https://bworldonline.com/world/2026/12/30/803971/moderna-avoids-1-3-billion-payout-in-covid-vaccine-patent-case/",
+          "domain": "bworldonline.com",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "philippines:also-delistings-ipos": {
+      "id": "philippines:also-delistings-ipos",
+      "country": "Philippines",
+      "terms": [
+        "also",
+        "delistings",
+        "ipos",
+        "rising",
+        "seen"
+      ],
+      "domains": [
+        "philstar.com"
+      ],
+      "daysSeen": [
+        "2026-12-27"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "samples": [
+        {
+          "title": "More IPOs , but delistings also seen rising in 2027",
+          "url": "https://www.philstar.com/business/2026/12/28/2579443/more-ipos-delistings-also-seen-rising-2027",
+          "domain": "philstar.com",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "philippines:casualties-flood-justice": {
+      "id": "philippines:casualties-flood-justice",
+      "country": "Philippines",
+      "terms": [
+        "casualties",
+        "flood",
+        "justice",
+        "plunder",
+        "works"
+      ],
+      "domains": [
+        "philstar.com"
+      ],
+      "daysSeen": [
+        "2026-12-29"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "samples": [
+        {
+          "title": "No justice for casualties of flood works plunder",
+          "url": "https://www.philstar.com/opinion/2026/12/30/2579887/no-justice-casualties-flood-works-plunder",
+          "domain": "philstar.com",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "philippines:business-disruptions-incentives": {
+      "id": "philippines:business-disruptions-incentives",
+      "country": "Philippines",
+      "terms": [
+        "business",
+        "disruptions",
+        "incentives",
+        "put",
+        "risk",
+        "when",
+        "tax"
+      ],
+      "domains": [
+        "philstar.com"
+      ],
+      "daysSeen": [
+        "2026-12-28"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "samples": [
+        {
+          "title": "When business disruptions put tax incentives at risk",
+          "url": "https://www.philstar.com/business/2026/12/29/2579640/when-business-disruptions-put-tax-incentives-risk",
+          "domain": "philstar.com",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    "philippines:diaspora-filipino-filipinos": {
+      "id": "philippines:diaspora-filipino-filipinos",
+      "country": "Philippines",
+      "terms": [
+        "diaspora",
+        "magazine",
+        "positively",
+        "read",
+        "filipinos",
+        "stories",
+        "most",
+        "filipino"
+      ],
+      "domains": [
+        "positivelyfilipino.com"
+      ],
+      "daysSeen": [
+        "2026-12-30"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "samples": [
+        {
+          "title": "The Most Read Stories of 2026 Positively Filipino | Online Magazine for Filipinos in the Diaspora",
+          "url": "https://www.positivelyfilipino.com/magazine/the-most-read-stories-of-2026",
+          "domain": "positivelyfilipino.com",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "philippines:battle-insurers-japan": {
+      "id": "philippines:battle-insurers-japan",
+      "country": "Philippines",
+      "terms": [
+        "battle",
+        "insurers",
+        "japan",
+        "products",
+        "revamp",
+        "savings",
+        "life"
+      ],
+      "domains": [
+        "bworldonline.com"
+      ],
+      "daysSeen": [
+        "2026-12-28"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "samples": [
+        {
+          "title": "Japan life insurers revamp products in battle for savings",
+          "url": "https://bworldonline.com/bloomberg/2026/12/28/803557/japan-life-insurers-revamp-products-in-battle-for-savings/",
+          "domain": "bworldonline.com",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    "philippines:last-saving-travel": {
+      "id": "philippines:last-saving-travel",
+      "country": "Philippines",
+      "terms": [
+        "last",
+        "saving",
+        "travel"
+      ],
+      "domains": [
+        "philstar.com"
+      ],
+      "daysSeen": [
+        "2026-12-27"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "samples": [
+        {
+          "title": "Saving travel for last",
+          "url": "https://www.philstar.com/business/2026/12/28/2579430/saving-travel-last",
+          "domain": "philstar.com",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "philippines:life-pinoys-say": {
+      "id": "philippines:life-pinoys-say",
+      "country": "Philippines",
+      "terms": [
+        "pinoys",
+        "sws",
+        "worsened",
+        "life",
+        "say"
+      ],
+      "domains": [
+        "philstar.com"
+      ],
+      "daysSeen": [
+        "2026-12-28"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "samples": [
+        {
+          "title": "More Pinoys say life worsened in 2026 – SWS",
+          "url": "https://www.philstar.com/headlines/2026/12/29/2579756/more-pinoys-say-life-worsened-2026-sws",
+          "domain": "philstar.com",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    "philippines:cataclysm-shuffling-toward": {
+      "id": "philippines:cataclysm-shuffling-toward",
+      "country": "Philippines",
+      "terms": [
+        "cataclysm",
+        "shuffling",
+        "toward"
+      ],
+      "domains": [
+        "manilatimes.net"
+      ],
+      "daysSeen": [
+        "2026-12-28"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "samples": [
+        {
+          "title": "Shuffling toward a cataclysm",
+          "url": "https://www.manilatimes.net/2026/12/29/opinion/columns/shuffling-toward-a-cataclysm/2498301",
+          "domain": "manilatimes.net",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    "philippines:joseph-long-mary": {
+      "id": "philippines:joseph-long-mary",
+      "country": "Philippines",
+      "terms": [
+        "joseph",
+        "mary",
+        "walk",
+        "long"
+      ],
+      "domains": [
+        "manilatimes.net"
+      ],
+      "daysSeen": [
+        "2026-12-28"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "samples": [
+        {
+          "title": "The long walk of Joseph and Mary",
+          "url": "https://www.manilatimes.net/2026/12/29/opinion/columns/the-long-walk-of-joseph-and-mary/2498294",
+          "domain": "manilatimes.net",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    "philippines:implement-inability": {
+      "id": "philippines:implement-inability",
+      "country": "Philippines",
+      "terms": [
+        "implement",
+        "inability"
+      ],
+      "domains": [
+        "philstar.com"
+      ],
+      "daysSeen": [
+        "2026-12-27"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "samples": [
+        {
+          "title": "Inability to implement",
+          "url": "https://www.philstar.com/business/2026/12/28/2579432/inability-implement",
+          "domain": "philstar.com",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "philippines:brother-vic": {
+      "id": "philippines:brother-vic",
+      "country": "Philippines",
+      "terms": [
+        "brother",
+        "vic"
+      ],
+      "domains": [
+        "philstar.com"
+      ],
+      "daysSeen": [
+        "2026-12-30"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "samples": [
+        {
+          "title": "My brother Vic",
+          "url": "https://www.philstar.com/opinion/2026/12/31/2580051/my-brother-vic",
+          "domain": "philstar.com",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "philippines:sara-still": {
+      "id": "philippines:sara-still",
+      "country": "Philippines",
+      "terms": [
+        "sara",
+        "still"
+      ],
+      "domains": [
+        "philstar.com"
+      ],
+      "daysSeen": [
+        "2026-12-30"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "samples": [
+        {
+          "title": "Sara : I am still VP",
+          "url": "https://www.philstar.com/headlines/2026/12/31/2580131/sara-i-am-still-vp",
+          "domain": "philstar.com",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "philippines:afp-force-future": {
+      "id": "philippines:afp-force-future",
+      "country": "Philippines",
+      "terms": [
+        "afp",
+        "force",
+        "future",
+        "secure",
+        "united"
+      ],
+      "domains": [
+        "manilatimes.net"
+      ],
+      "daysSeen": [
+        "2026-12-28"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "samples": [
+        {
+          "title": "AFP @ 91 : A United Force for a Secure Future",
+          "url": "https://www.manilatimes.net/2026/12/29/supplements/afp-91-a-united-force-for-a-secure-future/2498317",
+          "domain": "manilatimes.net",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    "philippines:directs": {
+      "id": "philippines:directs",
+      "country": "Philippines",
+      "terms": [
+        "directs"
+      ],
+      "domains": [
+        "philippinetimes.com"
+      ],
+      "daysSeen": [
+        "2026-12-28"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "samples": [
+        {
+          "title": "Trump directs military strike on Cuba",
+          "url": "http://www.philippinetimes.com/news/279529240/trump-directs-military-strike-on-cuba",
+          "domain": "philippinetimes.com",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    "philippines:cavite-firing-indiscriminate": {
+      "id": "philippines:cavite-firing-indiscriminate",
+      "country": "Philippines",
+      "terms": [
+        "cavite",
+        "firing",
+        "indiscriminate",
+        "warn"
+      ],
+      "domains": [
+        "tribune.net.ph"
+      ],
+      "daysSeen": [
+        "2026-12-27"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "samples": [
+        {
+          "title": "Cavite police warn against indiscriminate firing",
+          "url": "https://tribune.net.ph/2026/12/27/cavite-police-warn-against-indiscriminate-firing",
+          "domain": "tribune.net.ph",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "philippines:barely-cost-getting": {
+      "id": "philippines:barely-cost-getting",
+      "country": "Philippines",
+      "terms": [
+        "barely",
+        "cost",
+        "getting",
+        "living",
+        "southern",
+        "speaking",
+        "mindanao"
+      ],
+      "domains": [
+        "davaotoday.com"
+      ],
+      "daysSeen": [
+        "2026-12-29"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "samples": [
+        {
+          "title": "Getting by , and barely : The cost of living and the cost of speaking in Southern Mindanao in 2026",
+          "url": "https://davaotoday.com/headline/getting-by-and-barely-the-cost-of-living-and-the-cost-of-speaking-in-southern-mindanao-in-2026/",
+          "domain": "davaotoday.com",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "philippines:aggression-condemns-iran": {
+      "id": "philippines:aggression-condemns-iran",
+      "country": "Philippines",
+      "terms": [
+        "aggression",
+        "iran",
+        "condemns"
+      ],
+      "domains": [
+        "philippinetimes.com"
+      ],
+      "daysSeen": [
+        "2026-12-28"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "samples": [
+        {
+          "title": "Iran condemns US aggression against Cuba",
+          "url": "http://www.philippinetimes.com/news/279529211/iran-condemns-us-aggression-against-cuba",
+          "domain": "philippinetimes.com",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    "philippines:manila-mount-restraint": {
+      "id": "philippines:manila-mount-restraint",
+      "country": "Philippines",
+      "terms": [
+        "manila",
+        "restraint",
+        "tensions",
+        "mount"
+      ],
+      "domains": [
+        "tribune.net.ph"
+      ],
+      "daysSeen": [
+        "2026-12-30"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "samples": [
+        {
+          "title": "Manila calls for restraint as tensions mount",
+          "url": "https://tribune.net.ph/2026/12/29/manila-calls-for-restraint-as-tensions-mount",
+          "domain": "tribune.net.ph",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "philippines:awards-continues-hyundai": {
+      "id": "philippines:awards-continues-hyundai",
+      "country": "Philippines",
+      "terms": [
+        "awards",
+        "continues",
+        "hyundai",
+        "iihs",
+        "industry",
+        "lead",
+        "motor",
+        "safety"
+      ],
+      "domains": [
+        "philippinetimes.com"
+      ],
+      "daysSeen": [
+        "2026-12-28"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "samples": [
+        {
+          "title": "Hyundai Motor Group Continues to Lead Industry with Most IIHS Top Safety Awards in 2026",
+          "url": "http://www.philippinetimes.com/news/279529847/hyundai-motor-group-continues-to-lead-industry-with-most-iihs-top-safety-awards-in-2026",
+          "domain": "philippinetimes.com",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    "philippines:slides-street-wall": {
+      "id": "philippines:slides-street-wall",
+      "country": "Philippines",
+      "terms": [
+        "slides",
+        "street",
+        "wall",
+        "war"
+      ],
+      "domains": [
+        "philippinetimes.com"
+      ],
+      "daysSeen": [
+        "2026-12-29"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "samples": [
+        {
+          "title": "Wall Street slides on Trump war in Cuba",
+          "url": "http://www.philippinetimes.com/news/279530479/wall-street-slides-on-trump-s-war-in-cuba",
+          "domain": "philippinetimes.com",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "philippines:stories-top-varsitarian": {
+      "id": "philippines:stories-top-varsitarian",
+      "country": "Philippines",
+      "terms": [
+        "varsitarian",
+        "stories",
+        "top"
+      ],
+      "domains": [
+        "varsitarian.net"
+      ],
+      "daysSeen": [
+        "2026-12-28"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "samples": [
+        {
+          "title": "The Varsitarian top stories of 2026 | The Varsitarian",
+          "url": "https://varsitarian.net/the-varsitarians-top-stories-of-2026/",
+          "domain": "varsitarian.net",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    "philippines:contract-first-lab": {
+      "id": "philippines:contract-first-lab",
+      "country": "Philippines",
+      "terms": [
+        "contract",
+        "first",
+        "lab",
+        "labour",
+        "minerals",
+        "prince",
+        "remain",
+        "rupert"
+      ],
+      "domains": [
+        "canadianinquirer.net"
+      ],
+      "daysSeen": [
+        "2026-12-29"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "samples": [
+        {
+          "title": "Prince Rupert SGS Minerals lab workers remain in labour dispute over first contract - Philippine Canadian Inquirer Nationwide Filipino Newspaper",
+          "url": "https://canadianinquirer.net/2026/12/29/prince-rupert-sgs-minerals-lab-workers-remain-in-labour-dispute-over-first-contract/",
+          "domain": "canadianinquirer.net",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "philippines:colliding-crises-six": {
+      "id": "philippines:colliding-crises-six",
+      "country": "Philippines",
+      "terms": [
+        "colliding",
+        "crises",
+        "six",
+        "talk",
+        "think"
+      ],
+      "domains": [
+        "mindanews.com"
+      ],
+      "daysSeen": [
+        "2026-12-30"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "samples": [
+        {
+          "title": "THINK TALK | The Six Colliding Crises in 2027",
+          "url": "https://mindanews.com/mindaviews/2026/12/think-talk-the-six-colliding-crises-in-2027/",
+          "domain": "mindanews.com",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "philippines:counter-memory-narrative": {
+      "id": "philippines:counter-memory-narrative",
+      "country": "Philippines",
+      "terms": [
+        "counter",
+        "memory",
+        "narrative",
+        "redemption",
+        "romano"
+      ],
+      "domains": [
+        "bulatlat.com"
+      ],
+      "daysSeen": [
+        "2026-12-30"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "samples": [
+        {
+          "title": "The redemption in  Romano : Memory as a counter - narrative",
+          "url": "https://www.bulatlat.com/2026/12/30/the-redemption-in-romano-memory-as-a-counter-narrative/",
+          "domain": "bulatlat.com",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "philippines:hub-mindanao-mines": {
+      "id": "philippines:hub-mindanao-mines",
+      "country": "Philippines",
+      "terms": [
+        "hub",
+        "mines",
+        "pax",
+        "silica",
+        "tarlac",
+        "mindanao"
+      ],
+      "domains": [
+        "davaotoday.com"
+      ],
+      "daysSeen": [
+        "2026-12-29"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "samples": [
+        {
+          "title": "Pax Silica : A hub in Tarlac , mines in Mindanao",
+          "url": "https://davaotoday.com/headline/pax-silica-a-hub-in-tarlac-mines-in-mindanao/",
+          "domain": "davaotoday.com",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "philippines:airline-bjp-chadha": {
+      "id": "philippines:airline-bjp-chadha",
+      "country": "Philippines",
+      "terms": [
+        "airline",
+        "bjp",
+        "chadha",
+        "charges",
+        "concerns",
+        "distribution",
+        "equal",
+        "free"
+      ],
+      "domains": [
+        "philippinetimes.com"
+      ],
+      "daysSeen": [
+        "2026-12-29"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "samples": [
+        {
+          "title": "BJP Raghav Chadha raises concerns over airline seat selection charges , seeks equal distribution of free seats",
+          "url": "http://www.philippinetimes.com/news/279531829/bjp-raghav-chadha-raises-concerns-over-airline-seat-selection-charges-seeks-equal-distribution-of-free-seats",
+          "domain": "philippinetimes.com",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "philippines:abu-apex-collection": {
+      "id": "philippines:abu-apex-collection",
+      "country": "Philippines",
+      "terms": [
+        "abu",
+        "apex",
+        "collection",
+        "dhabi",
+        "grand",
+        "hawas",
+        "kenz",
+        "launch"
+      ],
+      "domains": [
+        "starmometer.com"
+      ],
+      "daysSeen": [
+        "2026-12-27"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "samples": [
+        {
+          "title": "Kenz De Rasasi Unveils the Hawas APEX Collection at Yas Marina During the Abu Dhabi Grand Prix 1 Weekend Ahead of Its U . S . Launch",
+          "url": "https://starmometer.com/kenz-de-rasasi-unveils-the-hawas-apex-collection-at-yas-marina-during-the-abu-dhabi-grand-prix-1-weekend-ahead-of-its-u-s-launch/",
+          "domain": "starmometer.com",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "philippines:action-horror-movies": {
+      "id": "philippines:action-horror-movies",
+      "country": "Philippines",
+      "terms": [
+        "horror",
+        "movies",
+        "watch",
+        "action",
+        "top"
+      ],
+      "domains": [
+        "tribune.net.ph"
+      ],
+      "daysSeen": [
+        "2026-12-30"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "samples": [
+        {
+          "title": "Top Horror and Action Movies to Watch in 2027",
+          "url": "https://tribune.net.ph/2026/12/30/from-the-conjuring-to-the-beekeeper-horror-and-action-movies-to-watch-in-2027",
+          "domain": "tribune.net.ph",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "philippines:celebrates-championship-finale": {
+      "id": "philippines:celebrates-championship-finale",
+      "country": "Philippines",
+      "terms": [
+        "celebrates",
+        "championship",
+        "finale",
+        "hanoi",
+        "lion",
+        "mma",
+        "vietnamese",
+        "vantage"
+      ],
+      "domains": [
+        "philippinetimes.com"
+      ],
+      "daysSeen": [
+        "2026-12-28"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "samples": [
+        {
+          "title": "Vantage News Celebrates Vietnamese MMA at LION Championship Hanoi Finale",
+          "url": "http://www.philippinetimes.com/news/279529405/vantage-news-celebrates-vietnamese-mma-at-lion-championship-hanoi-finale",
+          "domain": "philippinetimes.com",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    "philippines:antilles-course-history": {
+      "id": "philippines:antilles-course-history",
+      "country": "Philippines",
+      "terms": [
+        "antilles",
+        "course",
+        "influenced",
+        "past",
+        "star",
+        "twice",
+        "history"
+      ],
+      "domains": [
+        "philippinetimes.com"
+      ],
+      "daysSeen": [
+        "2026-12-29"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "samples": [
+        {
+          "title": "Star of the Antilles : How Cuba has influenced the course of US history twice in the past",
+          "url": "http://www.philippinetimes.com/news/279531003/star-of-the-antilles-how-cuba-has-influenced-the-course-of-us-history-twice-in-the-past",
+          "domain": "philippinetimes.com",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "philippines:daily-hang-high": {
+      "id": "philippines:daily-hang-high",
+      "country": "Philippines",
+      "terms": [
+        "daily",
+        "hang",
+        "high",
+        "tribune"
+      ],
+      "domains": [
+        "tribune.net.ph"
+      ],
+      "daysSeen": [
+        "2026-12-30"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "samples": [
+        {
+          "title": "Hang  em high | Daily Tribune",
+          "url": "https://tribune.net.ph/2026/12/30/hang-em-high",
+          "domain": "tribune.net.ph",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "philippines:attacks-coruna-crypto": {
+      "id": "philippines:attacks-coruna-crypto",
+      "country": "Philippines",
+      "terms": [
+        "coruna",
+        "crypto",
+        "darksword",
+        "finds",
+        "iphone",
+        "kaspersky",
+        "wallets",
+        "attacks"
+      ],
+      "domains": [
+        "gadgetsmagazine.com.ph"
+      ],
+      "daysSeen": [
+        "2026-12-30"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "samples": [
+        {
+          "title": "KASPERSKY FINDS CORUNA AND DARKSWORD ATTACKS ON IPHONE CRYPTO WALLETS",
+          "url": "https://gadgetsmagazine.com.ph/technology/cybersecurity/kaspersky-coruna-darksword",
+          "domain": "gadgetsmagazine.com.ph",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "philippines:ang-await-combatants": {
+      "id": "philippines:ang-await-combatants",
+      "country": "Philippines",
+      "terms": [
+        "decommissioned",
+        "ang",
+        "await",
+        "combatants",
+        "fulfillment",
+        "marami",
+        "pangako",
+        "promises",
+        "milf"
+      ],
+      "domains": [
+        "mindanews.com"
+      ],
+      "daysSeen": [
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "articleCount": 2,
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-30",
+      "samples": [
+        {
+          "title": "Marami ang pangako : Decommissioned combatants await fulfillment of promises ( 2 )",
+          "url": "https://mindanews.com/peace-process/2026/12/marami-ang-pangako-decommissioned-combatants-await-fulfillment-of-promises-2/",
+          "domain": "mindanews.com",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "Marami ang pangako : MILF ex - combatants await fulfillment of promises ( 3 )",
+          "url": "https://mindanews.com/peace-process/2026/12/marami-ang-pangako-milfs-ex-combatants-await-fulfillment-of-promises-3/",
+          "domain": "mindanews.com",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "united-kingdom:cancels-destinations-easyjet": {
+      "id": "united-kingdom:cancels-destinations-easyjet",
+      "country": "United Kingdom",
+      "terms": [
+        "cancels",
+        "destinations",
+        "easyjet",
+        "three",
+        "flights"
+      ],
+      "domains": [
+        "mirror.co.uk"
+      ],
+      "daysSeen": [
+        "2026-12-30"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "samples": [
+        {
+          "title": "EasyJet cancels 280 flights in three destinations over New Year",
+          "url": "https://www.mirror.co.uk/travel/cheap-flights/easyjet-cancels-280-flights-three-38022627",
+          "domain": "mirror.co.uk",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "united-kingdom:before-canel-condemned": {
+      "id": "united-kingdom:before-canel-condemned",
+      "country": "United Kingdom",
+      "terms": [
+        "canel",
+        "condemned",
+        "diaz",
+        "empire",
+        "kneel",
+        "rounds",
+        "widely",
+        "before"
+      ],
+      "domains": [
+        "lbc.co.uk"
+      ],
+      "daysSeen": [
+        "2026-12-30"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "samples": [
+        {
+          "title": "Cuba  will not kneel before empire , vows president Díaz - Canel as world rounds on Trump following widely condemned strikes",
+          "url": "https://www.lbc.co.uk/article/cuba-president-diaz-canel-trump-attack-5Hjdq84_2/",
+          "domain": "lbc.co.uk",
+          "date": "2026-12-30"
         }
       ]
     }
