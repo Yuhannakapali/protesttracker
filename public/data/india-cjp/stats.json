@@ -188,6 +188,10 @@
     {
       "start": "2026-12-01",
       "count": 284
+    },
+    {
+      "start": "2027-01-01",
+      "count": 4
     }
   ],
   "sources": [
@@ -210,16 +214,16 @@
       "last": "2026-12-31"
     },
     {
+      "name": "The New Indian Express",
+      "count": 233,
+      "first": "2026-07-22",
+      "last": "2027-01-01"
+    },
+    {
       "name": "Hindustan Times",
       "count": 232,
       "first": "2026-06-06",
       "last": "2026-12-21"
-    },
-    {
-      "name": "The New Indian Express",
-      "count": 232,
-      "first": "2026-07-22",
-      "last": "2026-12-23"
     },
     {
       "name": "The Indian Express",
@@ -558,6 +562,12 @@
       "last": "2026-12-16"
     },
     {
+      "name": "The Shillong Times",
+      "count": 13,
+      "first": "2026-07-22",
+      "last": "2026-12-01"
+    },
+    {
       "name": "Udayavani",
       "count": 13,
       "first": "2026-07-18",
@@ -592,12 +602,6 @@
       "count": 12,
       "first": "2026-08-12",
       "last": "2026-12-09"
-    },
-    {
-      "name": "The Shillong Times",
-      "count": 12,
-      "first": "2026-08-11",
-      "last": "2026-12-01"
     },
     {
       "name": "theweek.in",
@@ -786,6 +790,12 @@
       "last": "2026-10-16"
     },
     {
+      "name": "FlipItMoney",
+      "count": 6,
+      "first": "2026-11-26",
+      "last": "2027-01-01"
+    },
+    {
       "name": "Hindusthan Samachar English",
       "count": 6,
       "first": "2026-08-18",
@@ -856,12 +866,6 @@
       "count": 5,
       "first": "2026-10-10",
       "last": "2026-12-31"
-    },
-    {
-      "name": "FlipItMoney",
-      "count": 5,
-      "first": "2026-11-26",
-      "last": "2026-12-26"
     },
     {
       "name": "Free Press Journal",
@@ -1116,12 +1120,6 @@
       "last": "2026-10-16"
     },
     {
-      "name": "www.thehawk.in",
-      "count": 4,
-      "first": "2026-07-22",
-      "last": "2026-09-27"
-    },
-    {
       "name": "AFP.com",
       "count": 3,
       "first": "2026-10-10",
@@ -1284,6 +1282,12 @@
       "last": "2026-11-05"
     },
     {
+      "name": "The Hitavada",
+      "count": 3,
+      "first": "2026-10-08",
+      "last": "2027-01-01"
+    },
+    {
       "name": "The Observer Post",
       "count": 3,
       "first": "2026-10-13",
@@ -1294,6 +1298,12 @@
       "count": 3,
       "first": "2026-08-17",
       "last": "2026-11-24"
+    },
+    {
+      "name": "thehawk.in",
+      "count": 3,
+      "first": "2026-08-25",
+      "last": "2026-09-27"
     },
     {
       "name": "Türkiye Today",
@@ -1600,12 +1610,6 @@
       "count": 2,
       "first": "2026-09-24",
       "last": "2026-10-02"
-    },
-    {
-      "name": "The Hitavada",
-      "count": 2,
-      "first": "2026-10-08",
-      "last": "2026-10-22"
     },
     {
       "name": "The Law Advice",
@@ -1936,6 +1940,12 @@
       "count": 1,
       "first": "2026-10-10",
       "last": "2026-10-10"
+    },
+    {
+      "name": "Exchange4Media",
+      "count": 1,
+      "first": "2027-01-01",
+      "last": "2027-01-01"
     },
     {
       "name": "Fact Check AFP",
@@ -2779,5 +2789,5 @@
     }
   ],
   "firstDate": "2023-02-06",
-  "lastDate": "2026-12-31"
+  "lastDate": "2027-01-01"
 }
