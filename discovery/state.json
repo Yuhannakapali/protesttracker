@@ -11385,7 +11385,7 @@
         "2026-12-29",
         "2026-12-30"
       ],
-      "articleCount": 1467,
+      "articleCount": 1491,
       "firstSeen": "2026-09-05",
       "lastSeen": "2026-12-30",
       "samples": [
@@ -14246,10 +14246,16 @@
       "daysSeen": [
         "2026-12-27"
       ],
-      "articleCount": 3,
+      "articleCount": 4,
       "firstSeen": "2026-12-27",
       "lastSeen": "2026-12-27",
       "samples": [
+        {
+          "title": "Mark Levin Shares  Pro - Netanyahu Rally  Video , but Fans Spot It Is Actually Lady Gaga Rio Concert",
+          "url": "https://www.ibtimes.co.uk/mark-levin-lady-gaga-concert-israel-protest-footage-1841114",
+          "domain": "ibtimes.co.uk",
+          "date": "2026-12-27"
+        },
         {
           "title": "Mark Levin Shares  Pro - Netanyahu Rally  Video , but Fans Spot It Is Actually Lady Gaga Rio Concert",
           "url": "https://www.ibtimes.co.uk/mark-levin-lady-gaga-concert-israel-protest-footage-1841114",
@@ -14753,10 +14759,16 @@
       "daysSeen": [
         "2026-12-29"
       ],
-      "articleCount": 2,
+      "articleCount": 3,
       "firstSeen": "2026-12-29",
       "lastSeen": "2026-12-29",
       "samples": [
+        {
+          "title": "Punches thrown as masked thugs clash with protesters at  Hands off Cuba  demo in Glasgow",
+          "url": "https://www.dailyrecord.co.uk/news/scottish-news/punches-thrown-masked-thugs-clash-38022007",
+          "domain": "dailyrecord.co.uk",
+          "date": "2026-12-29"
+        },
         {
           "title": "Punches thrown as masked thugs clash with protesters at  Hands off Cuba  demo in Glasgow",
           "url": "https://www.dailyrecord.co.uk/news/scottish-news/punches-thrown-masked-thugs-clash-38022007",
@@ -16947,10 +16959,16 @@
       "daysSeen": [
         "2026-12-30"
       ],
-      "articleCount": 1,
+      "articleCount": 2,
       "firstSeen": "2026-12-30",
       "lastSeen": "2026-12-30",
       "samples": [
+        {
+          "title": "EasyJet cancels 280 flights in three destinations over New Year",
+          "url": "https://www.mirror.co.uk/travel/cheap-flights/easyjet-cancels-280-flights-three-38022627",
+          "domain": "mirror.co.uk",
+          "date": "2026-12-30"
+        },
         {
           "title": "EasyJet cancels 280 flights in three destinations over New Year",
           "url": "https://www.mirror.co.uk/travel/cheap-flights/easyjet-cancels-280-flights-three-38022627",
@@ -16970,10 +16988,41 @@
         "kneel",
         "rounds",
         "widely",
-        "before"
+        "before",
+        "following"
       ],
       "domains": [
         "lbc.co.uk"
+      ],
+      "daysSeen": [
+        "2026-12-30"
+      ],
+      "articleCount": 2,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "samples": [
+        {
+          "title": "Cuba  will not kneel before empire , vows president Díaz - Canel as world rounds on Trump following widely condemned strikes",
+          "url": "https://www.lbc.co.uk/article/cuba-president-diaz-canel-trump-attack-5Hjdq84_2/",
+          "domain": "lbc.co.uk",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Cuba  will not kneel before empire , vows president Díaz - Canel as world rounds on Trump following widely condemned strikes",
+          "url": "https://www.lbc.co.uk/article/cuba-president-diaz-canel-trump-attack-5Hjdq84_2/",
+          "domain": "lbc.co.uk",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "united-kingdom:airstrike": {
+      "id": "united-kingdom:airstrike",
+      "country": "United Kingdom",
+      "terms": [
+        "airstrike"
+      ],
+      "domains": [
+        "independent.co.uk"
       ],
       "daysSeen": [
         "2026-12-30"
@@ -16983,9 +17032,132 @@
       "lastSeen": "2026-12-30",
       "samples": [
         {
-          "title": "Cuba  will not kneel before empire , vows president Díaz - Canel as world rounds on Trump following widely condemned strikes",
-          "url": "https://www.lbc.co.uk/article/cuba-president-diaz-canel-trump-attack-5Hjdq84_2/",
-          "domain": "lbc.co.uk",
+          "title": "Rival demonstrators clash at protest over US airstrike on Cuba",
+          "url": "https://www.independent.co.uk/news/uk/home-news/us-cuba-strikes-protests-glasgow-edinburgh-b3109838.html",
+          "domain": "independent.co.uk",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "united-kingdom:blows": {
+      "id": "united-kingdom:blows",
+      "country": "United Kingdom",
+      "terms": [
+        "blows"
+      ],
+      "domains": [
+        "kentonline.co.uk",
+        "independent.co.uk",
+        "aol.co.uk",
+        "bournemouthecho.co.uk",
+        "theargus.co.uk",
+        "echo-news.co.uk",
+        "lancashiretelegraph.co.uk",
+        "ipswichstar.co.uk",
+        "bucksfreepress.co.uk",
+        "eveningnews24.co.uk",
+        "oxfordmail.co.uk",
+        "newarkadvertiser.co.uk",
+        "dissexpress.co.uk",
+        "nwemail.co.uk",
+        "messengernewspapers.co.uk",
+        "thecomet.net",
+        "wiltshiretimes.co.uk",
+        "hackneygazette.co.uk",
+        "milfordmercury.co.uk",
+        "guardian-series.co.uk",
+        "whtimes.co.uk",
+        "denbighshirefreepress.co.uk",
+        "tivysideadvertiser.co.uk",
+        "newsshopper.co.uk",
+        "wisbechstandard.co.uk",
+        "brentwoodlive.co.uk",
+        "midweekherald.co.uk",
+        "maldonandburnhamstandard.co.uk",
+        "halsteadgazette.co.uk",
+        "hertsad.co.uk",
+        "thurrockgazette.co.uk",
+        "basingstokegazette.co.uk",
+        "burytimes.co.uk",
+        "clactonandfrintongazette.co.uk",
+        "readingchronicle.co.uk",
+        "southwalesargus.co.uk",
+        "heraldseries.co.uk",
+        "keighleynews.co.uk",
+        "kidderminstershuttle.co.uk",
+        "thewestmorlandgazette.co.uk",
+        "northwichguardian.co.uk",
+        "stroudnewsandjournal.co.uk",
+        "royston-crow.co.uk",
+        "redditchadvertiser.co.uk",
+        "halesowennews.co.uk",
+        "cravenherald.co.uk",
+        "sloughobserver.co.uk",
+        "gazetteherald.co.uk",
+        "dailyecho.co.uk",
+        "eveshamjournal.co.uk",
+        "enfieldindependent.co.uk",
+        "wandsworthguardian.co.uk",
+        "leaderlive.co.uk",
+        "bracknellnews.co.uk",
+        "dudleynews.co.uk",
+        "cotswoldjournal.co.uk",
+        "ealingtimes.co.uk",
+        "hampshirechronicle.co.uk",
+        "cambstimes.co.uk",
+        "gazette-news.co.uk",
+        "ludlowadvertiser.co.uk",
+        "northsomersettimes.co.uk",
+        "gazetteseries.co.uk",
+        "romfordrecorder.co.uk",
+        "somersetcountygazette.co.uk",
+        "times-series.co.uk",
+        "malverngazette.co.uk",
+        "penarthtimes.co.uk",
+        "ledburyreporter.co.uk",
+        "northwaleschronicle.co.uk",
+        "watfordobserver.co.uk",
+        "stourbridgenews.co.uk"
+      ],
+      "daysSeen": [
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "samples": [
+        {
+          "title": "Rival protesters come to blows at Cuba demonstration in Glasgow",
+          "url": "https://www.kentonline.co.uk/news/national/rival-protesters-come-to-blows-at-cuba-demonstration-in-glasgow-175997/",
+          "domain": "kentonline.co.uk",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "united-kingdom:investigate": {
+      "id": "united-kingdom:investigate",
+      "country": "United Kingdom",
+      "terms": [
+        "investigate"
+      ],
+      "domains": [
+        "echo-news.co.uk",
+        "thenorthernecho.co.uk",
+        "dorsetecho.co.uk",
+        "yourlocalguardian.co.uk"
+      ],
+      "daysSeen": [
+        "2026-12-30"
+      ],
+      "articleCount": 1,
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "samples": [
+        {
+          "title": "Police investigate after woman assaulted during demonstrations over Cuba",
+          "url": "https://www.echo-news.co.uk/news/national/26854366.police-investigate-woman-assaulted-demonstrations-cuba/",
+          "domain": "echo-news.co.uk",
           "date": "2026-12-30"
         }
       ]
