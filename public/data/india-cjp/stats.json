@@ -191,7 +191,7 @@
     },
     {
       "start": "2027-01-01",
-      "count": 4
+      "count": 6
     }
   ],
   "sources": [
@@ -275,9 +275,9 @@
     },
     {
       "name": "News18",
-      "count": 80,
+      "count": 81,
       "first": "2026-07-20",
-      "last": "2026-12-16"
+      "last": "2027-01-01"
     },
     {
       "name": "The News Mill",
@@ -400,6 +400,12 @@
       "last": "2026-12-15"
     },
     {
+      "name": "Bhaskar English",
+      "count": 27,
+      "first": "2026-07-19",
+      "last": "2027-01-01"
+    },
+    {
       "name": "EdexLive",
       "count": 27,
       "first": "2024-06-18",
@@ -410,12 +416,6 @@
       "count": 27,
       "first": "2026-09-01",
       "last": "2026-12-06"
-    },
-    {
-      "name": "Bhaskar English",
-      "count": 26,
-      "first": "2026-07-19",
-      "last": "2026-10-20"
     },
     {
       "name": "Mathrubhumi English",
