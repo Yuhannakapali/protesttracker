@@ -155,7 +155,7 @@
     },
     {
       "start": "2026-12-01",
-      "count": 37
+      "count": 39
     }
   ],
   "sources": [
@@ -209,13 +209,13 @@
     },
     {
       "name": "The Standard",
-      "count": 16,
+      "count": 17,
       "first": "2026-08-07",
-      "last": "2026-12-30"
+      "last": "2026-12-31"
     },
     {
       "name": "The Star, Kenya",
-      "count": 16,
+      "count": 15,
       "first": "2026-05-25",
       "last": "2026-11-23"
     },
@@ -232,16 +232,16 @@
       "last": "2026-10-21"
     },
     {
+      "name": "the-star.co.ke",
+      "count": 13,
+      "first": "2024-12-31",
+      "last": "2026-10-26"
+    },
+    {
       "name": "DW.com",
       "count": 12,
       "first": "2024-06-21",
       "last": "2026-06-25"
-    },
-    {
-      "name": "the-star.co.ke",
-      "count": 12,
-      "first": "2024-12-31",
-      "last": "2026-10-26"
     },
     {
       "name": "Capital FM Africa",
@@ -406,6 +406,12 @@
       "last": "2024-07-30"
     },
     {
+      "name": "Howl.link",
+      "count": 3,
+      "first": "2024-07-07",
+      "last": "2026-12-31"
+    },
+    {
       "name": "Human Rights Watch",
       "count": 3,
       "first": "2024-11-05",
@@ -506,12 +512,6 @@
       "count": 2,
       "first": "2025-11-10",
       "last": "2026-10-14"
-    },
-    {
-      "name": "Howl.link",
-      "count": 2,
-      "first": "2024-07-07",
-      "last": "2026-12-23"
     },
     {
       "name": "Sifa FM Kenya",
@@ -1013,5 +1013,5 @@
     }
   ],
   "firstDate": "2023-10-20",
-  "lastDate": "2026-12-30"
+  "lastDate": "2026-12-31"
 }

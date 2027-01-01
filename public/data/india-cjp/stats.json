@@ -187,7 +187,7 @@
     },
     {
       "start": "2026-12-01",
-      "count": 283
+      "count": 284
     }
   ],
   "sources": [
@@ -456,6 +456,12 @@
       "last": "2026-11-25"
     },
     {
+      "name": "Reuters Connect",
+      "count": 20,
+      "first": "2026-08-29",
+      "last": "2026-12-28"
+    },
+    {
       "name": "DNA India",
       "count": 19,
       "first": "2026-07-24",
@@ -466,12 +472,6 @@
       "count": 19,
       "first": "2026-08-16",
       "last": "2026-12-29"
-    },
-    {
-      "name": "Reuters Connect",
-      "count": 19,
-      "first": "2026-08-29",
-      "last": "2026-12-09"
     },
     {
       "name": "The Guardian",

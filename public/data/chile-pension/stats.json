@@ -655,15 +655,15 @@
     },
     {
       "start": "2026-12-01",
-      "count": 20
+      "count": 21
     }
   ],
   "sources": [
     {
       "name": "El Ciudadano",
-      "count": 102,
+      "count": 103,
       "first": "2016-08-10",
-      "last": "2026-12-11"
+      "last": "2026-12-31"
     },
     {
       "name": "The Clinic",
@@ -2005,5 +2005,5 @@
     }
   ],
   "firstDate": "2013-05-01",
-  "lastDate": "2026-12-29"
+  "lastDate": "2026-12-31"
 }
