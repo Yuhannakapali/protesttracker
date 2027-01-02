@@ -187,11 +187,11 @@
     },
     {
       "start": "2026-12-01",
-      "count": 284
+      "count": 286
     },
     {
       "start": "2027-01-01",
-      "count": 6
+      "count": 7
     }
   ],
   "sources": [
@@ -209,9 +209,9 @@
     },
     {
       "name": "NDTV",
-      "count": 272,
+      "count": 274,
       "first": "2026-05-12",
-      "last": "2026-12-31"
+      "last": "2027-01-02"
     },
     {
       "name": "The New Indian Express",
@@ -461,9 +461,9 @@
     },
     {
       "name": "Reuters Connect",
-      "count": 20,
+      "count": 21,
       "first": "2026-08-29",
-      "last": "2026-12-28"
+      "last": "2026-12-31"
     },
     {
       "name": "DNA India",
@@ -2783,5 +2783,5 @@
     }
   ],
   "firstDate": "2023-02-06",
-  "lastDate": "2027-01-01"
+  "lastDate": "2027-01-02"
 }

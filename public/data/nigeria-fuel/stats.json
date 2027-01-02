@@ -111,7 +111,7 @@
     },
     {
       "start": "2012-01-01",
-      "count": 41
+      "count": 42
     },
     {
       "start": "2012-02-01",
@@ -527,7 +527,7 @@
     },
     {
       "start": "2020-09-01",
-      "count": 36
+      "count": 37
     },
     {
       "start": "2020-10-01",
@@ -839,7 +839,7 @@
     },
     {
       "name": "Vanguard",
-      "count": 126,
+      "count": 125,
       "first": "2026-09-02",
       "last": "2026-12-31"
     },
@@ -857,7 +857,7 @@
     },
     {
       "name": "Vanguard News",
-      "count": 59,
+      "count": 60,
       "first": "2012-03-08",
       "last": "2026-12-02"
     },
@@ -875,7 +875,7 @@
     },
     {
       "name": "Punch Newspapers",
-      "count": 42,
+      "count": 43,
       "first": "2020-09-04",
       "last": "2026-11-13"
     },
@@ -1252,6 +1252,12 @@
       "last": "2024-06-03"
     },
     {
+      "name": "Proshare",
+      "count": 2,
+      "first": "2012-01-19",
+      "last": "2022-08-16"
+    },
+    {
       "name": "Pulse Nigeria",
       "count": 2,
       "first": "2026-06-09",
@@ -1276,6 +1282,12 @@
       "last": "2025-07-16"
     },
     {
+      "name": "The Eagle Online",
+      "count": 2,
+      "first": "2026-10-15",
+      "last": "2026-12-02"
+    },
+    {
       "name": "The ICIR",
       "count": 2,
       "first": "2023-10-01",
@@ -1286,12 +1298,6 @@
       "count": 2,
       "first": "2026-10-18",
       "last": "2026-11-03"
-    },
-    {
-      "name": "theeagleonline.com.ng",
-      "count": 2,
-      "first": "2026-06-08",
-      "last": "2026-10-15"
     },
     {
       "name": "TheNiche",
@@ -1612,12 +1618,6 @@
       "last": "2026-11-08"
     },
     {
-      "name": "Proshare",
-      "count": 1,
-      "first": "2022-08-16",
-      "last": "2022-08-16"
-    },
-    {
       "name": "Rufai slams Tinubu over fuel subsidy comment",
       "count": 1,
       "first": "2026-10-20",
@@ -1660,16 +1660,16 @@
       "last": "2024-03-19"
     },
     {
-      "name": "The Eagle Online",
-      "count": 1,
-      "first": "2026-12-02",
-      "last": "2026-12-02"
-    },
-    {
       "name": "The Nigerian Post",
       "count": 1,
       "first": "2026-10-23",
       "last": "2026-10-23"
+    },
+    {
+      "name": "theeagleonline.com.ng",
+      "count": 1,
+      "first": "2026-06-08",
+      "last": "2026-06-08"
     },
     {
       "name": "thenationonlineng.net",
